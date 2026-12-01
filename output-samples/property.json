@@ -1,0 +1,1153 @@
+{
+  "property_id": 11212905,
+  "name": "Radisson Collection Hotel, Roma Antica",
+  "slug": "radisson-collection-roma-antica",
+  "url": "https://www.booking.com/hotel/it/radisson-collection-roma-antica.html",
+  "accommodation_type": "HOTEL",
+  "accommodation_type_id": 204,
+  "star_rating": 5.0,
+  "star_rating_symbol": "NONE",
+  "description": "Radisson Collection Hotel, Roma Antica features a garden, terrace, a restaurant and bar in Rome. With free WiFi, this 5-star hotel offers room service and a 24-hour front desk. The property is 400 yards from the city center and a 5-minute walk from Piazza Venezia.\n\nThe hotel will provide guests with air-conditioned rooms with a desk, a coffee machine, a minibar, a safety deposit box, a flat-screen TV and a private bathroom with a bidet. All guest rooms feature a closet.\n\nThe breakfast offers buffet, Italian or vegetarian options.\n\nRadisson Collection Hotel, Roma Antica offers a sauna.\n\nPopular points of interest near the accommodation include Pantheon, Roman Forum and Campo de' Fiori. Rome Ciampino Airport is 9.3 miles away.",
+  "summary": "The 5-star hotel features family rooms, a child-friendly buffet, and amenities like a baby cot for convenience. Families appreciate the terrace and the excellent service. Piazza Venezia is just a 5-minute walk away.",
+  "fine_print": null,
+  "address": "Via Delle Botteghe Oscure 46",
+  "formatted_address": "Via Delle Botteghe Oscure 46, Pantheon, 00186 Rome, Italy",
+  "city": "Rome",
+  "district": "Pantheon",
+  "country": "Italy",
+  "country_code": "it",
+  "latitude": 41.89505,
+  "longitude": 12.4790572,
+  "ufi": -126693,
+  "is_city_centre": false,
+  "is_old_town": true,
+  "review_score": 9.0,
+  "review_count": 1770,
+  "score_breakdown": {
+    "hotel_staff": 9.3,
+    "hotel_services": 9.0,
+    "hotel_clean": 9.2,
+    "hotel_comfort": 9.2,
+    "hotel_value": 8.4,
+    "hotel_location": 9.5,
+    "total": 9.0,
+    "hotel_breakfast": 8.3,
+    "hotel_free_wifi": 9.1,
+    "hotel_paid_wifi": 8.4
+  },
+  "currency": "EUR",
+  "languages_spoken": [
+    "en",
+    "es",
+    "it"
+  ],
+  "meal_plans": [
+    "BREAKFAST",
+    "LUNCH",
+    "DINNER",
+    "COCKTAIL_HOUR"
+  ],
+  "house_rules": {
+    "checkin_from": "3:00 PM",
+    "checkin_until": null,
+    "checkout_from": null,
+    "checkout_until": "12:00 PM",
+    "min_checkin_age": null,
+    "age_restriction": "There's no age requirement for check-in",
+    "group_limit": "When booking more than 9 rooms, different policies and additional fees may apply.",
+    "smoking": null,
+    "quiet_hours": null,
+    "quiet_hours_from": null,
+    "quiet_hours_until": null,
+    "parties": null,
+    "curfew": null,
+    "city_regulations": "",
+    "pets_allowed": "YES",
+    "pets_charge_mode": "CHARGES_MAY_APPLY",
+    "children_allowed": true,
+    "min_children_age": 0,
+    "cribs_allowed": true,
+    "extra_beds_allowed": false
+  },
+  "facilities_count": 91,
+  "facilities": [
+    {
+      "name": "Air conditioning",
+      "facility_id": 109,
+      "group_id": 1,
+      "slug": "airconditioning",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Smoke-free property",
+      "facility_id": 108,
+      "group_id": 1,
+      "slug": "all_public_and_private_spaces_nonsmoking",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Wake-up service",
+      "facility_id": 83,
+      "group_id": 1,
+      "slug": "wake_up_service",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Heating",
+      "facility_id": 80,
+      "group_id": 1,
+      "slug": "heating",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Soundproofing",
+      "facility_id": 79,
+      "group_id": 1,
+      "slug": "soundproofing",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Packed lunches",
+      "facility_id": 73,
+      "group_id": 1,
+      "slug": "packed_lunches",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Elevator",
+      "facility_id": 48,
+      "group_id": 1,
+      "slug": "elevator",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Family rooms",
+      "facility_id": 28,
+      "group_id": 1,
+      "slug": "family_rooms",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Ironing facilities",
+      "facility_id": 25,
+      "group_id": 1,
+      "slug": "ironing_facilities",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Non-smoking rooms",
+      "facility_id": 16,
+      "group_id": 1,
+      "slug": "non_smoking_rooms",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Iron",
+      "facility_id": 15,
+      "group_id": 1,
+      "slug": "clothing_iron",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Wake-up service/Alarm clock",
+      "facility_id": 13,
+      "group_id": 1,
+      "slug": "wake_up_servicealarmclock",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Room service",
+      "facility_id": 5,
+      "group_id": 1,
+      "slug": "roomservice",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Socket near the bed",
+      "facility_id": 184,
+      "group_id": 4,
+      "slug": "socket_near_the_bed",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Toilet paper",
+      "facility_id": 141,
+      "group_id": 5,
+      "slug": "toilet_paper",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Towels",
+      "facility_id": 124,
+      "group_id": 5,
+      "slug": "towels",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Bidet",
+      "facility_id": 100,
+      "group_id": 5,
+      "slug": "bidet",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Bath or shower",
+      "facility_id": 69,
+      "group_id": 5,
+      "slug": "bath_or_shower",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Slippers",
+      "facility_id": 43,
+      "group_id": 5,
+      "slug": "slippers",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Private bathroom",
+      "facility_id": 38,
+      "group_id": 5,
+      "slug": "private_bathroom",
+      "is_offsite": false,
+      "charge_mode": null
+    },
+    {
+      "name": "Toilet",
+      "facility_id": 31,
+      "group_id": 5,
+      "slug": "toilet",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Free toiletries",
+      "facility_id": 27,
+      "group_id": 5,
+      "slug": "free_toiletries",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Bathrobe",
+      "facility_id": 19,
+      "group_id": 5,
+      "slug": "bathrobe",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Hairdryer",
+      "facility_id": 12,
+      "group_id": 5,
+      "slug": "hair_dryer",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Shower",
+      "facility_id": 4,
+      "group_id": 5,
+      "slug": "shower",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Flat-screen TV",
+      "facility_id": 75,
+      "group_id": 6,
+      "slug": "flatscreen_tv",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Satellite channels",
+      "facility_id": 44,
+      "group_id": 6,
+      "slug": "satellite_channels",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Telephone",
+      "facility_id": 9,
+      "group_id": 6,
+      "slug": "telephone",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "TV",
+      "facility_id": 8,
+      "group_id": 6,
+      "slug": "tv",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Fruit",
+      "facility_id": 205,
+      "group_id": 7,
+      "slug": "fruits",
+      "is_offsite": false,
+      "charge_mode": "PAID"
+    },
+    {
+      "name": "Wine/Champagne",
+      "facility_id": 203,
+      "group_id": 7,
+      "slug": "winechampagne",
+      "is_offsite": false,
+      "charge_mode": "PAID"
+    },
+    {
+      "name": "Kid-friendly buffet",
+      "facility_id": 177,
+      "group_id": 7,
+      "slug": "child_friendly_buffet",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Kids' meals",
+      "facility_id": 176,
+      "group_id": 7,
+      "slug": "kid_meals",
+      "is_offsite": false,
+      "charge_mode": "PAID"
+    },
+    {
+      "name": "Special diet meals (on request)",
+      "facility_id": 133,
+      "group_id": 7,
+      "slug": "special_diet_menus_on_request",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Snack bar",
+      "facility_id": 117,
+      "group_id": 7,
+      "slug": "snack_bar",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Breakfast in the room",
+      "facility_id": 43,
+      "group_id": 7,
+      "slug": "breakfast_in_the_room",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Bar",
+      "facility_id": 7,
+      "group_id": 7,
+      "slug": "bar",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Minibar",
+      "facility_id": 3,
+      "group_id": 7,
+      "slug": "minibar",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Restaurant",
+      "facility_id": 3,
+      "group_id": 7,
+      "slug": "restaurant",
+      "is_offsite": false,
+      "charge_mode": null
+    },
+    {
+      "name": "Restaurant",
+      "facility_id": 3,
+      "group_id": 7,
+      "slug": "restaurant",
+      "is_offsite": false,
+      "charge_mode": null
+    },
+    {
+      "name": "Tea/Coffee maker",
+      "facility_id": 1,
+      "group_id": 7,
+      "slug": "coffeetea_maker",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Internet",
+      "facility_id": 47,
+      "group_id": 11,
+      "slug": "internet_services",
+      "is_offsite": false,
+      "charge_mode": "FREE"
+    },
+    {
+      "name": "Coffee machine",
+      "facility_id": 120,
+      "group_id": 12,
+      "slug": "coffee_machine",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Terrace",
+      "facility_id": 15,
+      "group_id": 13,
+      "slug": "terrace",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Garden",
+      "facility_id": 14,
+      "group_id": 13,
+      "slug": "garden",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "View",
+      "facility_id": 81,
+      "group_id": 14,
+      "slug": "view",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Desk",
+      "facility_id": 23,
+      "group_id": 15,
+      "slug": "desk",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Linens",
+      "facility_id": 125,
+      "group_id": 17,
+      "slug": "linen",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Wardrobe or closet",
+      "facility_id": 95,
+      "group_id": 17,
+      "slug": "wardrobecloset",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Alarm clock",
+      "facility_id": 84,
+      "group_id": 17,
+      "slug": "alarm_clock",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Upper floors accessible by elevator",
+      "facility_id": 132,
+      "group_id": 19,
+      "slug": "upper_floor_reachable_by_lift",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Fitness",
+      "facility_id": 253,
+      "group_id": 21,
+      "slug": "fitness",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Fitness center",
+      "facility_id": 11,
+      "group_id": 21,
+      "slug": "fitness_room",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Sauna",
+      "facility_id": 10,
+      "group_id": 21,
+      "slug": "sauna",
+      "is_offsite": false,
+      "charge_mode": "FREE"
+    },
+    {
+      "name": "Invoice provided",
+      "facility_id": 465,
+      "group_id": 23,
+      "slug": "invoices_provided",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Private check-in/out",
+      "facility_id": 127,
+      "group_id": 23,
+      "slug": "private_checkinout",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Concierge",
+      "facility_id": 124,
+      "group_id": 23,
+      "slug": "concierge_service",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Baggage storage",
+      "facility_id": 91,
+      "group_id": 23,
+      "slug": "luggage_storage",
+      "is_offsite": false,
+      "charge_mode": "FREE"
+    },
+    {
+      "name": "Express check-in/out",
+      "facility_id": 49,
+      "group_id": 23,
+      "slug": "express_checkincheckout",
+      "is_offsite": false,
+      "charge_mode": "FREE"
+    },
+    {
+      "name": "24-hour front desk",
+      "facility_id": 8,
+      "group_id": 23,
+      "slug": "hour_front_desk",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Daily housekeeping",
+      "facility_id": 158,
+      "group_id": 26,
+      "slug": "daily_maid_service",
+      "is_offsite": false,
+      "charge_mode": "FREE"
+    },
+    {
+      "name": "Ironing service",
+      "facility_id": 44,
+      "group_id": 26,
+      "slug": "ironing_service",
+      "is_offsite": false,
+      "charge_mode": "PAID"
+    },
+    {
+      "name": "Dry cleaning",
+      "facility_id": 23,
+      "group_id": 26,
+      "slug": "dry_cleaning",
+      "is_offsite": false,
+      "charge_mode": "PAID"
+    },
+    {
+      "name": "Laundry",
+      "facility_id": 22,
+      "group_id": 26,
+      "slug": "laundry",
+      "is_offsite": false,
+      "charge_mode": "PAID"
+    },
+    {
+      "name": "Fax/Photocopying",
+      "facility_id": 81,
+      "group_id": 27,
+      "slug": "shops_on_the_premises",
+      "is_offsite": false,
+      "charge_mode": "PAID"
+    },
+    {
+      "name": "Fire extinguishers",
+      "facility_id": 425,
+      "group_id": 34,
+      "slug": "fire_extinguishers",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "CCTV outside property",
+      "facility_id": 424,
+      "group_id": 34,
+      "slug": "cctv_outside_public_areas_of_a_property",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "CCTV in common areas",
+      "facility_id": 423,
+      "group_id": 34,
+      "slug": "cctv_inside_public_areas_of_a_property",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Smoke alarms",
+      "facility_id": 422,
+      "group_id": 34,
+      "slug": "fire_alarmssmoke_detectors_in_public_areas_of_a_property",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Security alarm",
+      "facility_id": 421,
+      "group_id": 34,
+      "slug": "security_alarm",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Key card access",
+      "facility_id": 420,
+      "group_id": 34,
+      "slug": "electronic_key_card_access",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "24-hour security",
+      "facility_id": 418,
+      "group_id": 34,
+      "slug": "hour_security",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Safe",
+      "facility_id": 51,
+      "group_id": 34,
+      "slug": "safe_deposit_box",
+      "is_offsite": false,
+      "charge_mode": "FREE"
+    },
+    {
+      "name": "Thermometers for guests provided by property",
+      "facility_id": 487,
+      "group_id": 37,
+      "slug": "thermometers_available",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "First aid kits available",
+      "facility_id": 459,
+      "group_id": 37,
+      "slug": "first_aid_kit_available",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Hand sanitizer in guest accommodation and common areas",
+      "facility_id": 457,
+      "group_id": 37,
+      "slug": "hand_sanitizers_available",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Shared stationery (e.g. printed menus, magazines, pens, paper) removed",
+      "facility_id": 456,
+      "group_id": 37,
+      "slug": "stationery_removed",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Staff follow all safety protocols as directed by local authorities",
+      "facility_id": 455,
+      "group_id": 37,
+      "slug": "staff_follows_safety_measures",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Mobile app for room service",
+      "facility_id": 463,
+      "group_id": 39,
+      "slug": "room_service_app",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Physical distancing rules followed",
+      "facility_id": 462,
+      "group_id": 39,
+      "slug": "social_distancing",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Cashless payment available",
+      "facility_id": 461,
+      "group_id": 39,
+      "slug": "cashless_payments",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Guests have the option to cancel any cleaning services for their accommodation during their stay",
+      "facility_id": 468,
+      "group_id": 40,
+      "slug": "optional_cleaning",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Property cleaned by professional cleaning companies",
+      "facility_id": 466,
+      "group_id": 40,
+      "slug": "professional_cleaning",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Guest accommodation sealed after cleaning",
+      "facility_id": 452,
+      "group_id": 40,
+      "slug": "rooms_sealed_after_cleaning",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Guest accommodation disinfected between stays",
+      "facility_id": 451,
+      "group_id": 40,
+      "slug": "rooms_disinfected",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Linens, towels, and laundry washed in accordance with local authority guidelines",
+      "facility_id": 450,
+      "group_id": 40,
+      "slug": "linens_legal_wash",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Use of cleaning chemicals that are effective against coronavirus",
+      "facility_id": 449,
+      "group_id": 40,
+      "slug": "cleaning_chemicals",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Hand sanitizer",
+      "facility_id": 231,
+      "group_id": 40,
+      "slug": "hand_sanitizer_in_room",
+      "is_offsite": null,
+      "charge_mode": null
+    },
+    {
+      "name": "Delivered food covered securely",
+      "facility_id": 485,
+      "group_id": 41,
+      "slug": "covered_food_delivery",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "All plates, cutlery, glasses, and other tableware sanitized",
+      "facility_id": 467,
+      "group_id": 41,
+      "slug": "sanitized_dinnerware",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Food can be delivered to guest accommodation",
+      "facility_id": 454,
+      "group_id": 41,
+      "slug": "in_room_dining",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    },
+    {
+      "name": "Physical distancing in dining areas",
+      "facility_id": 453,
+      "group_id": 41,
+      "slug": "social_distancing_in_dining_areas",
+      "is_offsite": false,
+      "charge_mode": "UNKNOWN_CHARGE_MODE"
+    }
+  ],
+  "highlights": [
+    "Non-smoking rooms",
+    "Restaurant",
+    "Restaurant",
+    "Room service",
+    "Fitness center",
+    "Internet",
+    "Family rooms",
+    "24-hour front desk",
+    "Terrace",
+    "Garden",
+    "Elevator",
+    "Heating",
+    "Bar",
+    "Laundry",
+    "Daily housekeeping",
+    "Air conditioning",
+    "Baggage storage",
+    "Tea/Coffee maker"
+  ],
+  "rooms": [
+    {
+      "room_id": 1121290501,
+      "room_type_id": 9,
+      "name": "Collection Room",
+      "description": "Offering free toiletries and bathrobes, this double room includes a private bathroom with a shower, a bidet and a hairdryer. The air-conditioned double room offers a flat-screen TV with satellite channels, soundproof walls, a mini-bar, a tea and coffee maker as well as an inner courtyard view.",
+      "size_m2": 16.0,
+      "bathrooms": 0,
+      "is_smoking": false,
+      "max_persons": 2,
+      "max_guests": 2,
+      "max_children": 0,
+      "beds": [
+        {
+          "count": 2,
+          "type_id": null,
+          "bed_type": "SINGLE_BED"
+        },
+        {
+          "count": 1,
+          "type_id": null,
+          "bed_type": "LARGE_DOUBLE_BED"
+        }
+      ],
+      "photos": [
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514983409.jpg?k=a578797631e8b74e10007c6f0469e3c70c96fcaec9285c63b079b667a2e871a4&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514982550.jpg?k=96a4d84e23f27dfae41fd8bb54938c9c5c8df41c0fd865f00dbf9f5a0b7014d5&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514983344.jpg?k=07d4c1c4b832d9380b6b23f856e243479c105ce958e0032ddc05526f375b03d3&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514982623.jpg?k=0a426569a2051eead5f972ba76e9e80647be2e9fd43673ab2d08f5786fd24076&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514983415.jpg?k=ce191730885be19b945a667738a950952f191a8ed1141660c9919c293386b146&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514982649.jpg?k=e80b955408751a65d30a20c87508db40324643316476cdfb4dc3f1d894765038&o="
+      ]
+    },
+    {
+      "room_id": 1121290502,
+      "room_type_id": 9,
+      "name": "Collection Room with Balcony",
+      "description": "This air-conditioned double room includes a flat-screen TV with satellite channels, a private bathroom as well as a balcony with an inner courtyard view.",
+      "size_m2": 18.0,
+      "bathrooms": 0,
+      "is_smoking": false,
+      "max_persons": 2,
+      "max_guests": 2,
+      "max_children": 0,
+      "beds": [
+        {
+          "count": 2,
+          "type_id": null,
+          "bed_type": "SINGLE_BED"
+        },
+        {
+          "count": 1,
+          "type_id": null,
+          "bed_type": "EXTRA_LARGE_DOUBLE_BED"
+        }
+      ],
+      "photos": [
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/873081092.jpg?k=8c2ff25f2c6f8ab1c76dfcacf84e34418a6ccbf56ee5b4e8c2a33b6e79edf243&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514982623.jpg?k=0a426569a2051eead5f972ba76e9e80647be2e9fd43673ab2d08f5786fd24076&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514982649.jpg?k=e80b955408751a65d30a20c87508db40324643316476cdfb4dc3f1d894765038&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514984041.jpg?k=144fa7d0a9e8af514269a83a84e267a21d1b1c1ba227bbca4c197ab88f07ecf5&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514984033.jpg?k=d8366eaaf76ffabe83930a72722b4c0d48d703a961371972d8ef0ee0cbce4310&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514984030.jpg?k=41b50c304ca6742263294c19409733ef9d35d88253788f16a62353b93520844e&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514984024.jpg?k=11091a9269fd302e1ce16162fc00978df66b391f9e439c73c5739e03424da65a&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514984014.jpg?k=58dd4296b2760a2930a778bd2c5094bf7377261c92ad2b2b6bd848b882dca355&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514984011.jpg?k=06fadc998f2189aa03159fa3eb073d8c6e3bbfd2fd82877b99bd9b15abc9c3bb&o="
+      ]
+    },
+    {
+      "room_id": 1121290503,
+      "room_type_id": 9,
+      "name": "Collection Room with Courtyard View",
+      "description": "Providing free toiletries and bathrobes, this double room includes a private bathroom with a shower, a bidet and a hairdryer. The air-conditioned double room provides a flat-screen TV with satellite channels, soundproof walls, a mini-bar, a tea and coffee maker as well as an inner courtyard view.",
+      "size_m2": 17.0,
+      "bathrooms": 0,
+      "is_smoking": false,
+      "max_persons": 2,
+      "max_guests": 2,
+      "max_children": 0,
+      "beds": [
+        {
+          "count": 2,
+          "type_id": null,
+          "bed_type": "SINGLE_BED"
+        },
+        {
+          "count": 1,
+          "type_id": null,
+          "bed_type": "EXTRA_LARGE_DOUBLE_BED"
+        }
+      ],
+      "photos": [
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514983409.jpg?k=a578797631e8b74e10007c6f0469e3c70c96fcaec9285c63b079b667a2e871a4&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514982550.jpg?k=96a4d84e23f27dfae41fd8bb54938c9c5c8df41c0fd865f00dbf9f5a0b7014d5&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514983344.jpg?k=07d4c1c4b832d9380b6b23f856e243479c105ce958e0032ddc05526f375b03d3&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514982623.jpg?k=0a426569a2051eead5f972ba76e9e80647be2e9fd43673ab2d08f5786fd24076&o="
+      ]
+    },
+    {
+      "room_id": 1121290504,
+      "room_type_id": 9,
+      "name": "Collection Premium - Corner Room",
+      "description": "Offering free toiletries and bathrobes, this double room includes a private bathroom with a shower, a bidet and a hairdryer. The spacious air-conditioned double room offers a flat-screen TV with satellite channels, soundproof walls, a mini-bar, a tea and coffee maker as well as city views. The unit has 1 bed.",
+      "size_m2": 26.0,
+      "bathrooms": 0,
+      "is_smoking": false,
+      "max_persons": 2,
+      "max_guests": 2,
+      "max_children": 0,
+      "beds": [
+        {
+          "count": 1,
+          "type_id": null,
+          "bed_type": "LARGE_DOUBLE_BED"
+        }
+      ],
+      "photos": [
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514985376.jpg?k=a07aa776bee8819d829146bc4a3e2705b40b6e6f7caa59df2832ff9a5a4433b2&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514985317.jpg?k=2f0cc0424d602a41bde91a052b052f280d12c368f464a72b4fe7ef281dc08374&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514985426.jpg?k=46a5dd3556603838c18f72a7f167d96f3821ed8d699527a6e861b3e4c8e8b668&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514985471.jpg?k=3389deb42b8010cd840595c33721b6ac531048c2f2947eeb299f88c74f164dc2&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514985449.jpg?k=c821a5cfeb6be68854c61c7204a1e81f26bb0002b91a03772b15a5f69315ea2c&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514985446.jpg?k=39ea7f71ee2818c4302afc21be1c6c9dffd1e3aa0f0884db8486ab21848cab76&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514985439.jpg?k=28305ec64e47239842e128bf04229986c21fb20d6c8852ff45a4450cce778d24&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/873081383.jpg?k=3e6f17a82fd5252c8531f30a28fcf24e827419e99d70998ab7ca217119ac73b3&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514985431.jpg?k=b18f623a9c28f780e010fb380bf05b013731eb0d1335a0c2859828977cf2f08c&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514985480.jpg?k=d0ef22d391815d93dec3eb0c6443c812a8cbef9f2a557313193cac5fc31d1721&o="
+      ]
+    },
+    {
+      "room_id": 1121290505,
+      "room_type_id": 9,
+      "name": "Panoramic Room with City View and Terrace",
+      "description": "This air-conditioned double room is consisted of of a flat-screen TV with satellite channels, a private bathroom as well as a terrace with city views. The unit has 1 bed.",
+      "size_m2": 25.0,
+      "bathrooms": 0,
+      "is_smoking": false,
+      "max_persons": 2,
+      "max_guests": 2,
+      "max_children": 0,
+      "beds": [
+        {
+          "count": 1,
+          "type_id": null,
+          "bed_type": "LARGE_DOUBLE_BED"
+        }
+      ],
+      "photos": [
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514984505.jpg?k=34ed3ba31f173957f6c3af3a3b972d7a471ad95476a832ae7779983dca75d866&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514984605.jpg?k=1fd70211d10da85e2063c61cd8f30c299016675f6ec89b1ad3af666de64d18ed&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514984668.jpg?k=249e123df869f3b03e8e9f9f14a3c01b3fe79883ecb310e3ae95a125a8ace2b9&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514984662.jpg?k=e62f326cccd83df38368958d511dc6176260de9ec41f7e49ff574dfe4c41fd98&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514984658.jpg?k=9efff7d90327a941fbe13bc29618c78f77b44067e536c3f2b9efbefac5932be8&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514984651.jpg?k=6eadfa5710fed3f62f40108aa2fe3d2ee17d8ce50a33c3cf36e26f9f341e66b6&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514984629.jpg?k=cc3dc82425841dde34a246cb6a5c6b96d2d7f18a6261fed1d21ddbae1ae23c2f&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514984618.jpg?k=3ae31ca1dc2f141af98e62193702e05ab1ba0826cefa78af938267ec94382acf&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514984597.jpg?k=ee60e35b69496826201e592dd8dbc1576e88032528715d55fccb0c806ac66e75&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/724202584.jpg?k=eb3e1da4ea5f2ca5ed563cce049c58f13ba552f3e58a44c659f2dc0378c25ea3&o="
+      ]
+    },
+    {
+      "room_id": 1121290506,
+      "room_type_id": 9,
+      "name": "Collection Superior Room",
+      "description": "Featuring free toiletries and bathrobes, this double room includes a private bathroom with a shower, a bidet and a hairdryer. The air-conditioned double room features a flat-screen TV with satellite channels, soundproof walls, a mini-bar, a tea and coffee maker as well as city views. The unit has 1 bed.",
+      "size_m2": 20.0,
+      "bathrooms": 0,
+      "is_smoking": false,
+      "max_persons": 2,
+      "max_guests": 2,
+      "max_children": 0,
+      "beds": [
+        {
+          "count": 1,
+          "type_id": null,
+          "bed_type": "LARGE_DOUBLE_BED"
+        }
+      ],
+      "photos": [
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514985480.jpg?k=d0ef22d391815d93dec3eb0c6443c812a8cbef9f2a557313193cac5fc31d1721&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514983344.jpg?k=07d4c1c4b832d9380b6b23f856e243479c105ce958e0032ddc05526f375b03d3&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514982550.jpg?k=96a4d84e23f27dfae41fd8bb54938c9c5c8df41c0fd865f00dbf9f5a0b7014d5&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514983409.jpg?k=a578797631e8b74e10007c6f0469e3c70c96fcaec9285c63b079b667a2e871a4&o="
+      ]
+    },
+    {
+      "room_id": 1121290507,
+      "room_type_id": 5,
+      "name": "Junior Suite with Terrace and City View",
+      "description": "The air-conditioned suite features 1 bedroom and 1 bathroom with a shower and a bidet. Featuring a terrace with city views, this suite also provides soundproof walls and a flat-screen TV with satellite channels. The unit offers 1 bed.",
+      "size_m2": 25.0,
+      "bathrooms": 1,
+      "is_smoking": false,
+      "max_persons": 2,
+      "max_guests": 2,
+      "max_children": 0,
+      "beds": [],
+      "photos": [
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/757293473.jpg?k=c07002d4698e8575c7463cc08897ce1eec2a01f430cbf682fa88fef0bad84633&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/757293642.jpg?k=44535547976ce6d9bc1c3935f6d4a7d125add04521541e42bc8213faa1d8e9c2&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/534335907.jpg?k=5976bc64079e291abdbf97510a3d917bc349e2e9579d41782b334d97c64fb2ec&o=",
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/757293940.jpg?k=6c4bbea3bd07f899fbccbb50726222a8aad45152eef92985e6efe2955d4c3d0b&o="
+      ]
+    }
+  ],
+  "photos": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/724570154.jpg?k=faa99eac586062f9ce9851962b3b6a1165fd3486272b1b526626873d93d55848&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/534335882.jpg?k=bc2f3249da20e1947acb88d503ca6f4802c0ddeb9ee1665de236e274fcb2d793&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/534335881.jpg?k=d462c06948684e80b64c9cae6bb21662bca677accd622186481d82a51119a935&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/534335891.jpg?k=608fc8721885e23f2f979c25c608dfc6721728eec447066fa4324abf66045c30&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/538630633.jpg?k=4eee22032cf9ae90fabcb54674c301c051c6a6b89aa49920fa2ba86a5182b689&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/724570153.jpg?k=7996deaa20ae2c9c861ac0ea3bf791914d9eebae6f846bf5221f28cf31d8438b&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/724570156.jpg?k=4017a3d964a1d3cbdaffe3a52e99ba0b2b33872ba14f772c3f5ce7731b10eba7&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/528036147.jpg?k=61f2dd2c3509cda166a35f4cb19b44732ff51f69f1ccebe9c8798960761cb53c&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/724570155.jpg?k=9927a8c3ffccc8c0f44013bfc567a9669ca67c94d7db657524fff99a3a658136&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/538630648.jpg?k=b2118da7e50601f8567d33e0538c02e06f563230ecc376bc31b0f0f1e1aff8e8&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/538630652.jpg?k=bd760721132f41c37f76354c9aad3b17aec441ffd6730b91516434a17ebe00d3&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/538630654.jpg?k=6974a164f24cdc66bcb1fa5d91582a6100d25e626c2abfe93eec48371c2b0a32&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/538630656.jpg?k=b39088baf332cceec2de950280b9ccb4aa8d303d646821e3f950bb2621a0b393&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/538630659.jpg?k=db3526ecb1549dda1cbb4adbc36bc84b0c9f07bce851039e8ae8455b5030cc60&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/538630661.jpg?k=7e4b2be3d69185465a36f7d6b43a97379e0655f0225a07884fefd2d647574ef9&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/538630663.jpg?k=9810a359cdff79bbf7343320af088aabed20385321614dd04bfd539a663d01a1&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/538630666.jpg?k=2513cd9052d37c054062828c00366e15705f4d965bb193233743f855a4c1feee&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/538630667.jpg?k=e1f61d42a55883e6b391f0c658561c49800d376edee7f6087be5a8876d8b82d5&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/538630670.jpg?k=df63d5e81e529da42ef72bcf552abb7ad2b668911c82ed6b3c8ce3ac8679bb8f&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/538630674.jpg?k=faf0f6f206a6515d074d8205a493966156ae53c37d14db17965616f3c90724c3&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/724570158.jpg?k=20cac785418f4be4eebeae34491f53db941edfc93727f4ebe55d494d00e4c99b&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/724570165.jpg?k=06e0667ce59ecb3a188982972390533e4e80a71a9a17b8afa4c29f5b7b38e589&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/724570166.jpg?k=0623d261daecaee25f543aced54407a42b8c75c8b8f37425cc58a8c4d5b19cb3&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/538630678.jpg?k=7006d501f5d9947b2b45a100ca8eefd765bf8372f7a9ee132eecc4d01cb5f966&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/538630680.jpg?k=216b9cc66568d48401880343d15b345783bdca5d71f2fc7538a499dd16c9469a&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/724570164.jpg?k=8ddb8d847992ca0322fab0dd004b42ce98fe57ab09a05e59ad91fa5a710cd023&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/538630682.jpg?k=1655c75455d370361750bba289c2dfbd668dded031d2a65df0e2512c9e444121&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/538630684.jpg?k=69b2eb6913841be61384354445766a45d9b2ec92b53c3605136b27a83c06d697&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/538630686.jpg?k=e05efa1633b7f68f5ecf7d63e228d9252f91b24387933bac7d159a6770faecb7&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/538630687.jpg?k=f4f6a697bb1a3663c82dcc057e774fbbc362664680fc8c21a8c9006d5dbd743c&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/538630688.jpg?k=ab953436a511e5255b03b366d494c5f5666aed11031d2735412d6487d7c00f7a&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/534335890.jpg?k=80ec45a14fae25a9c1d375ec2a98ccb908ee3a2532309eab01b5a79c64ea0c28&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/534335893.jpg?k=98b62431ac66c5a5209f8ba7d678036df0ac0249b333f36b578e313fec09f0f9&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/534335897.jpg?k=97ba2818360345c3928ee2090496b95efdd925c62bbcaa6c1c979786ceb05e3f&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/534335899.jpg?k=239d3b1230a7455aff24ee2201717fbf45a2a5e9f10e23a4c73c2b36ba6eaee4&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/534335903.jpg?k=444b72dd4b2ec96cee3845333959a00b8b5c8fc035a5c31da8dcde6dab87736b&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/534335900.jpg?k=ddbc5dd1428d623e0c15719709ef8ad8e02a115e674151a546f7257f87177fde&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/534335901.jpg?k=17a882c99f64d7062c56fe5cc19367fa8d38f55c53a540215b72f72870a158de&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/534335905.jpg?k=4e55d9d6a813a054ab69991ab735567012d9d55ec54852238ff18253b7b2e4f2&o=",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/534335904.jpg?k=4fb178c183024da667eef922209d8bbb7dd400f53255c2612c3e735bd278d3cb&o="
+  ],
+  "questions": [
+    {
+      "question_id": 44386832,
+      "question": "Hi \nIs your hotel pet friendly?!",
+      "answer": "Yes, sure we are pet friendly",
+      "asked_at": "April 29, 2024",
+      "answered_at": "May 1, 2024"
+    },
+    {
+      "question_id": 43765892,
+      "question": "Can you please suggest the closest parking to your hotel so that I can make a reservation",
+      "answer": " We recommend a car park closest to our facility which is located 15 minutes from us called \"Sant'Agata Parking\" located in Via di San'Agata de Goti 19. ",
+      "asked_at": "April 1, 2024",
+      "answered_at": "April 1, 2024"
+    },
+    {
+      "question_id": 43622032,
+      "question": "Hi can we check in at 00:30am? Our flight doesn’t get into FCO until 22:45pm",
+      "answer": "Dear Guest,\n\nreception is open 24h and we can welcome you anytime without problem.\nThank you\nFront Office",
+      "asked_at": "March 25, 2024",
+      "answered_at": "March 25, 2024"
+    },
+    {
+      "question_id": 44187603,
+      "question": "Hi, can 2 adults and 1 child stay in the same room, child is 13",
+      "answer": "Maximum occupancy for all our rooms is 2 people!",
+      "asked_at": "April 20, 2024",
+      "answered_at": "April 21, 2024"
+    },
+    {
+      "question_id": 43352572,
+      "question": "Hello. \nWe arrive at 1 am on April 11th which means 12/04; can we have the room or we should book the whole day? \nWhat are the airport pick up fees ?",
+      "answer": "Dear Guest,\n\ncheck-in start at 3pm. So if you reserve from 12/04 you can have the room at 3pm of 12/04. In case you would like to have the room at 1am of 12/04 you should reserve from 11/04. Thank you so much.",
+      "asked_at": "March 12, 2024",
+      "answered_at": "March 15, 2024"
+    },
+    {
+      "question_id": 43218989,
+      "question": "Hello,I would like to know is it possible to book a room for 2 and after the booking to add one more person and add additional bed to the room.Thanks.",
+      "answer": "Hello from Radisson Collection Roma Antica.\nThank you for your question. \nAll our rooms are available for 2 people, so it's not possible to add an additional bed in the room. We can add 1 crib for a child until 3 y.o.\n",
+      "asked_at": "March 6, 2024",
+      "answered_at": "March 15, 2024"
+    },
+    {
+      "question_id": 53466958,
+      "question": "1) Does the elevator is big enough to fit a mobility electric scooter 70x120cm?\n4) Can the rental scooter de dropped off at the hotel?\n2) Does the elevator serve all floors?\n3) Is the hotel in a ZTL area?\n",
+      "answer": "Dear Guest,\nI hope this message find syou well.\nRegarding your questions I should acknowledge you that the elevator is big enough for this purpose. However you are not allowed to take scooter to the floors . you will leave it in our back office . ",
+      "asked_at": "September 25, 2025",
+      "answered_at": "October 7, 2025"
+    },
+    {
+      "question_id": 50585535,
+      "question": "Hi! Is the terrace with the view of the Piaza Venezia common area for breakfast? Or is it a bar?",
+      "answer": "Dear Guest,\n\nour Terrace is open for lunch and aperitif everyday, and for dinner also, according to the seasons. Breakfast is served at the ground floor, but you can take your plate and coffe and bring it up to the terrace, but there is no service. ",
+      "asked_at": "March 14, 2025",
+      "answered_at": "March 15, 2025"
+    },
+    {
+      "question_id": 48684797,
+      "question": "Do you offer free cancellation for a fee?",
+      "answer": "For this type of things the Management will check",
+      "asked_at": "November 29, 2024",
+      "answered_at": "November 30, 2024"
+    },
+    {
+      "question_id": 47573104,
+      "question": "Hello! Is it allowed for taxi/private transfers drop off/ pick up us near your entrance? I heard that some streets in the centre are closed to traffic",
+      "answer": "Dear Guest ,\nYes, we have been located in a kind of limit traffic zoon . but taxis and public transportation are excluded .",
+      "asked_at": "September 26, 2024",
+      "answered_at": "September 26, 2024"
+    }
+  ],
+  "is_newly_opened": false,
+  "is_sustainable": false,
+  "sustainability_certifications": []
+}

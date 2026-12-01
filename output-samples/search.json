@@ -1,0 +1,2608 @@
+{
+  "query": "Rome",
+  "destination": {
+    "dest_id": -126693,
+    "dest_type": "CITY",
+    "name": "Rome",
+    "label": "in Rome",
+    "city": null,
+    "region": null,
+    "country": null,
+    "country_code": "it",
+    "latitude": null,
+    "longitude": null,
+    "property_count": null,
+    "hotel_count": null,
+    "home_count": null,
+    "image_url": null
+  },
+  "checkin": "2026-12-31",
+  "checkout": "2027-01-03",
+  "currency": "EUR",
+  "total_results": 4758,
+  "offset": 0,
+  "count": 25,
+  "properties": [
+    {
+      "property_id": 235422,
+      "name": "Residenza Gens Julia",
+      "slug": "residenza-gens-julia",
+      "url": "https://www.booking.com/hotel/it/residenza-gens-julia.html",
+      "accommodation_type_id": 208,
+      "description": null,
+      "generated_title": null,
+      "address": "Via Florida 24",
+      "city": "Rome",
+      "country_code": "it",
+      "latitude": 41.8948417837535,
+      "longitude": 12.4767907708883,
+      "ufi": -126693,
+      "display_location": "Pantheon, Rome",
+      "distance_to_centre": "0.3 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 9.8,
+      "review_count": 422,
+      "review_score_word": "Exceptional",
+      "star_rating": 4.0,
+      "star_rating_symbol": "NONE",
+      "is_preferred": true,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": true,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 736.36",
+        "amount": 736.3636,
+        "currency": "EUR",
+        "rounded": "€ 736"
+      },
+      "price_before_discount": {
+        "display": "€ 818.18",
+        "amount": 818.181818181818,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 245.45",
+        "amount": 245.454533333333,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 2,
+            "bed_type": null
+          },
+          {
+            "count": 2,
+            "type_id": 1,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 2,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 23542205,
+          "occupancy": 0,
+          "meal_plan_id": 1,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 736.3636,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 736.3636,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2026-12-25T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/926147495.jpg?k=2c89273fb3d945157822daf80bf3e44b70ee55fc195171eacb307b224185f7f0&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/926147495.jpg?k=2c89273fb3d945157822daf80bf3e44b70ee55fc195171eacb307b224185f7f0&o="
+    },
+    {
+      "property_id": 13070760,
+      "name": "New Luxury Rooms",
+      "slug": "new-luxury-rooms",
+      "url": "https://www.booking.com/hotel/it/new-luxury-rooms.html",
+      "accommodation_type_id": 208,
+      "description": null,
+      "generated_title": null,
+      "address": "3 Via Pasquale Leonardi Cattolica",
+      "city": "Roma",
+      "country_code": "it",
+      "latitude": 41.9140728,
+      "longitude": 12.4551989,
+      "ufi": -126693,
+      "display_location": "Vaticano Prati, Rome",
+      "distance_to_centre": "1.9 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": false,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 9.7,
+      "review_count": 940,
+      "review_score_word": "Exceptional",
+      "star_rating": 4.0,
+      "star_rating_symbol": "NONE",
+      "is_preferred": true,
+      "is_preferred_plus": true,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 463.68",
+        "amount": 463.68,
+        "currency": "EUR",
+        "rounded": "€ 464"
+      },
+      "price_before_discount": {
+        "display": "€ 720",
+        "amount": 720.0,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 154.56",
+        "amount": 154.56,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 1307076002,
+          "occupancy": 2,
+          "meal_plan_id": 1,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 463.68,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 463.68,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2026-12-25T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/612252114.jpg?k=e76bd3bf24e1b09514826480d25ff837c69a3bcf3f64129dfd3603a4c022419f&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/612252114.jpg?k=e76bd3bf24e1b09514826480d25ff837c69a3bcf3f64129dfd3603a4c022419f&o="
+    },
+    {
+      "property_id": 13498150,
+      "name": "Guest House VB Luxury Suites",
+      "slug": "villa-borgheses-luxury-suites-guest-house",
+      "url": "https://www.booking.com/hotel/it/villa-borgheses-luxury-suites-guest-house.html",
+      "accommodation_type_id": 216,
+      "description": null,
+      "generated_title": null,
+      "address": "Via Alberto Ferrero, 7",
+      "city": "ROMA",
+      "country_code": "it",
+      "latitude": 41.9124972,
+      "longitude": 12.476221,
+      "ufi": -126693,
+      "display_location": "Villa Borghese Parioli, Rome",
+      "distance_to_centre": "1.2 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": "Flaminio station is within 100 yards",
+      "beach_distance": null,
+      "review_score": 9.4,
+      "review_count": 181,
+      "review_score_word": "Wonderful",
+      "star_rating": 4.0,
+      "star_rating_symbol": "NONE",
+      "is_preferred": true,
+      "is_preferred_plus": true,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": null,
+      "charges_info": null,
+      "price": {
+        "display": "€ 493.41",
+        "amount": 493.4082,
+        "currency": "EUR",
+        "rounded": "€ 493"
+      },
+      "price_before_discount": {
+        "display": "€ 595.91",
+        "amount": 595.909090909091,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 164.47",
+        "amount": 164.4694,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 1349815001,
+          "occupancy": 2,
+          "meal_plan_id": 0,
+          "meal_plan": null,
+          "price": {
+            "display": null,
+            "amount": 493.4082,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 493.4082,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2026-12-16T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/810980344.jpg?k=ece647ba1d91312ce2c612602add065044eb6de732347ca1c11b87a65143974b&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/810980344.jpg?k=ece647ba1d91312ce2c612602add065044eb6de732347ca1c11b87a65143974b&o="
+    },
+    {
+      "property_id": 29813,
+      "name": "Hotel Navona",
+      "slug": "navona-roma",
+      "url": "https://www.booking.com/hotel/it/navona-roma.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "Via Dei Sediari 8",
+      "city": "Rome",
+      "country_code": "it",
+      "latitude": 41.8978769825702,
+      "longitude": 12.4747878313065,
+      "ufi": -126693,
+      "display_location": "Pantheon, Rome",
+      "distance_to_centre": "0.4 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 8.9,
+      "review_count": 1886,
+      "review_score_word": "Excellent",
+      "star_rating": 3.0,
+      "star_rating_symbol": "NONE",
+      "is_preferred": true,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": null,
+      "charges_info": null,
+      "price": {
+        "display": "€ 785.01",
+        "amount": 785.0091,
+        "currency": "EUR",
+        "rounded": "€ 785"
+      },
+      "price_before_discount": {
+        "display": "€ 872.23",
+        "amount": 872.227272727273,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 261.67",
+        "amount": 261.6697,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 2,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 2981305,
+          "occupancy": 0,
+          "meal_plan_id": 2,
+          "meal_plan": null,
+          "price": {
+            "display": null,
+            "amount": 785.0091,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 785.0091,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2026-12-27T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/345944634.jpg?k=5e40c7175ee6e75472a77953117a8816f157a9e03eef8fb35432aff6a216cdee&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/345944634.jpg?k=5e40c7175ee6e75472a77953117a8816f157a9e03eef8fb35432aff6a216cdee&o="
+    },
+    {
+      "property_id": 16354335,
+      "name": "Ciao Termini",
+      "slug": "ciao-termini",
+      "url": "https://www.booking.com/hotel/it/ciao-termini.html",
+      "accommodation_type_id": 219,
+      "description": null,
+      "generated_title": null,
+      "address": "Via Bixio, 71 10",
+      "city": "Roma",
+      "country_code": "it",
+      "latitude": 41.8932819,
+      "longitude": 12.5082257,
+      "ufi": -126693,
+      "display_location": "Central Station, Rome",
+      "distance_to_centre": "1.3 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": false,
+      "public_transport_distance": "Manzoni station is within 400 yards",
+      "beach_distance": null,
+      "review_score": 8.8,
+      "review_count": 110,
+      "review_score_word": "Excellent",
+      "star_rating": 4.0,
+      "star_rating_symbol": "NONE",
+      "is_preferred": true,
+      "is_preferred_plus": true,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": null,
+      "charges_info": null,
+      "price": {
+        "display": "€ 497.64",
+        "amount": 497.6391,
+        "currency": "EUR",
+        "rounded": "€ 498"
+      },
+      "price_before_discount": {
+        "display": "€ 772.73",
+        "amount": 772.727272727273,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 165.88",
+        "amount": 165.8797,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 2,
+            "type_id": 1,
+            "bed_type": null
+          },
+          {
+            "count": 1,
+            "type_id": 3,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 2,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 1635433502,
+          "occupancy": 0,
+          "meal_plan_id": 0,
+          "meal_plan": null,
+          "price": {
+            "display": null,
+            "amount": 497.6391,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 497.6391,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2026-12-16T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/883927868.jpg?k=c382b69ee4b9b3ccc2eccdd612f300c28c520d8070d2d43ca4a994c3d0b07ea6&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/883927868.jpg?k=c382b69ee4b9b3ccc2eccdd612f300c28c520d8070d2d43ca4a994c3d0b07ea6&o="
+    },
+    {
+      "property_id": 12075042,
+      "name": "Vatican 23 Museum Suites",
+      "slug": "tacito-23-suites",
+      "url": "https://www.booking.com/hotel/it/tacito-23-suites.html",
+      "accommodation_type_id": 216,
+      "description": null,
+      "generated_title": null,
+      "address": "23 Via Tacito",
+      "city": "Roma",
+      "country_code": "it",
+      "latitude": 41.9077462,
+      "longitude": 12.4668783,
+      "ufi": -126693,
+      "display_location": "Vaticano Prati, Rome",
+      "distance_to_centre": "1.2 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": "Lepanto station is within 500 yards",
+      "beach_distance": null,
+      "review_score": 9.2,
+      "review_count": 494,
+      "review_score_word": "Wonderful",
+      "star_rating": 4.0,
+      "star_rating_symbol": "NONE",
+      "is_preferred": true,
+      "is_preferred_plus": true,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": null,
+      "charges_info": null,
+      "price": {
+        "display": "€ 466.69",
+        "amount": 466.6927,
+        "currency": "EUR",
+        "rounded": "€ 467"
+      },
+      "price_before_discount": {
+        "display": "€ 845.45",
+        "amount": 845.454545454545,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 155.56",
+        "amount": 155.564233333333,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 1207504201,
+          "occupancy": 2,
+          "meal_plan_id": 0,
+          "meal_plan": null,
+          "price": {
+            "display": null,
+            "amount": 466.6927,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 466.6927,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2026-12-16T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/557550895.jpg?k=8a1dea1bf8f60de1eb753d10af29378c45f61fcf3eb26ffb9c0f60cd15d8f73a&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/557550895.jpg?k=8a1dea1bf8f60de1eb753d10af29378c45f61fcf3eb26ffb9c0f60cd15d8f73a&o="
+    },
+    {
+      "property_id": 240064,
+      "name": "HT Residence Maximus",
+      "slug": "residence-maximus",
+      "url": "https://www.booking.com/hotel/it/residence-maximus.html",
+      "accommodation_type_id": 216,
+      "description": null,
+      "generated_title": null,
+      "address": "Via Capo D'Africa 20-30 (Check-in at Piazza del Colosseo, 9)",
+      "city": "Rome",
+      "country_code": "it",
+      "latitude": 41.889206742617,
+      "longitude": 12.4938824772835,
+      "ufi": -126693,
+      "display_location": "Colosseo, Rome",
+      "distance_to_centre": "0.7 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": "Colosseo station is within 400 yards",
+      "beach_distance": null,
+      "review_score": 7.8,
+      "review_count": 942,
+      "review_score_word": "Good",
+      "star_rating": 4.0,
+      "star_rating_symbol": "NONE",
+      "is_preferred": true,
+      "is_preferred_plus": true,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": null,
+      "charges_info": null,
+      "price": {
+        "display": "€ 539.93",
+        "amount": 539.9318,
+        "currency": "EUR",
+        "rounded": "€ 540"
+      },
+      "price_before_discount": {
+        "display": "€ 652.09",
+        "amount": 652.090909090909,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 179.98",
+        "amount": 179.977266666667,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 24006401,
+          "occupancy": 0,
+          "meal_plan_id": 0,
+          "meal_plan": null,
+          "price": {
+            "display": null,
+            "amount": 539.9318,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 539.9318,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2026-12-28T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/792149636.jpg?k=58544000c87f2815c283e399d4e6cd459418d9b96ff74b1de51742de73d658f5&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/792149636.jpg?k=58544000c87f2815c283e399d4e6cd459418d9b96ff74b1de51742de73d658f5&o="
+    },
+    {
+      "property_id": 16146207,
+      "name": "Vatican 44 Museum Apartment",
+      "slug": "vatican-44-museum-apartment",
+      "url": "https://www.booking.com/hotel/it/vatican-44-museum-apartment.html",
+      "accommodation_type_id": 201,
+      "description": null,
+      "generated_title": null,
+      "address": "Via Nicolò V, 44",
+      "city": "Roma",
+      "country_code": "it",
+      "latitude": 41.8991068,
+      "longitude": 12.4492108,
+      "ufi": -126693,
+      "display_location": "Vaticano Prati, Rome",
+      "distance_to_centre": "1.7 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": false,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 9.7,
+      "review_count": 23,
+      "review_score_word": "Exceptional",
+      "star_rating": 4.0,
+      "star_rating_symbol": "NONE",
+      "is_preferred": false,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": true,
+      "pets_allowed_free": false,
+      "meal_plan": null,
+      "charges_info": null,
+      "price": {
+        "display": "€ 1,053",
+        "amount": 1053.0,
+        "currency": "EUR",
+        "rounded": "€ 1,053"
+      },
+      "price_before_discount": {
+        "display": "€ 1,755",
+        "amount": 1755.0,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 351",
+        "amount": 351.0,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [
+          "Entire apartment"
+        ],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 5,
+            "bed_type": null
+          },
+          {
+            "count": 2,
+            "type_id": 6,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 3,
+        "bedrooms": 2,
+        "bathrooms": 2,
+        "kitchens": 1,
+        "living_rooms": 1,
+        "area": "1,076",
+        "area_unit": "ft²"
+      },
+      "blocks": [
+        {
+          "room_id": 1614620701,
+          "occupancy": 4,
+          "meal_plan_id": 0,
+          "meal_plan": null,
+          "price": {
+            "display": null,
+            "amount": 1053.0,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 1053.0,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2026-12-16T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/849731047.jpg?k=70671843f1f6a07ffe6787eee8691d11dab69b2a7998e04874fb97994cff5dc8&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/849731047.jpg?k=70671843f1f6a07ffe6787eee8691d11dab69b2a7998e04874fb97994cff5dc8&o="
+    },
+    {
+      "property_id": 8577910,
+      "name": "Navona Central Relais",
+      "slug": "navona-relais",
+      "url": "https://www.booking.com/hotel/it/navona-relais.html",
+      "accommodation_type_id": 208,
+      "description": null,
+      "generated_title": null,
+      "address": "44 Via di Parione",
+      "city": "Roma",
+      "country_code": "it",
+      "latitude": 41.899214,
+      "longitude": 12.4710974,
+      "ufi": -126693,
+      "display_location": "Navona, Rome",
+      "distance_to_centre": "0.6 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 8.9,
+      "review_count": 364,
+      "review_score_word": "Excellent",
+      "star_rating": 4.0,
+      "star_rating_symbol": "NONE",
+      "is_preferred": true,
+      "is_preferred_plus": true,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": false,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": null,
+      "charges_info": null,
+      "price": {
+        "display": "€ 680.88",
+        "amount": 680.8809,
+        "currency": "EUR",
+        "rounded": "€ 681"
+      },
+      "price_before_discount": {
+        "display": "€ 1,057.27",
+        "amount": 1057.27272727273,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 226.96",
+        "amount": 226.9603,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 857791001,
+          "occupancy": 0,
+          "meal_plan_id": 0,
+          "meal_plan": null,
+          "price": {
+            "display": null,
+            "amount": 680.8809,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 680.8809,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": null
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/538145678.jpg?k=5191dcc4cbb2378992471041d8675ab998a6e6a2d7ff038a2cebae59a1aad9cf&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/538145678.jpg?k=5191dcc4cbb2378992471041d8675ab998a6e6a2d7ff038a2cebae59a1aad9cf&o="
+    },
+    {
+      "property_id": 17482390,
+      "name": "Velantia Palatino - Guest House",
+      "slug": "velantia-palatino-guest-house",
+      "url": "https://www.booking.com/hotel/it/velantia-palatino-guest-house.html",
+      "accommodation_type_id": 216,
+      "description": null,
+      "generated_title": null,
+      "address": "Via Cavour, 325 2 floor",
+      "city": "Roma",
+      "country_code": "it",
+      "latitude": 41.8936803,
+      "longitude": 12.4888546,
+      "ufi": -126693,
+      "display_location": "Rione Monti, Rome",
+      "distance_to_centre": "0.4 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": "Colosseo station is within 400 yards",
+      "beach_distance": null,
+      "review_score": 9.7,
+      "review_count": 7,
+      "review_score_word": "Exceptional",
+      "star_rating": 4.0,
+      "star_rating_symbol": "NONE",
+      "is_preferred": true,
+      "is_preferred_plus": true,
+      "is_genius_rate_available": false,
+      "is_newly_opened": true,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": null,
+      "charges_info": null,
+      "price": {
+        "display": "€ 761.17",
+        "amount": 761.1736,
+        "currency": "EUR",
+        "rounded": "€ 761"
+      },
+      "price_before_discount": {
+        "display": "€ 1,378.95",
+        "amount": 1378.94545454545,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 253.72",
+        "amount": 253.724533333333,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 3,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 1748239001,
+          "occupancy": 2,
+          "meal_plan_id": 2,
+          "meal_plan": null,
+          "price": {
+            "display": null,
+            "amount": 761.1736,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 761.1736,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2026-12-16T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/933211728.jpg?k=5b86369b013ba94db5671845865924df63a5cf35bdd36934fc6da502062d668a&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/933211728.jpg?k=5b86369b013ba94db5671845865924df63a5cf35bdd36934fc6da502062d668a&o="
+    },
+    {
+      "property_id": 12202655,
+      "name": "Trastevere New Luxury Rooms",
+      "slug": "trastevere-new-luxury-rooms",
+      "url": "https://www.booking.com/hotel/it/trastevere-new-luxury-rooms.html",
+      "accommodation_type_id": 208,
+      "description": null,
+      "generated_title": null,
+      "address": "25 Viale Aurelio Saffi",
+      "city": "Roma",
+      "country_code": "it",
+      "latitude": 41.8832936,
+      "longitude": 12.4677591,
+      "ufi": -126693,
+      "display_location": "Gianicolense, Rome",
+      "distance_to_centre": "1.2 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": false,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 9.4,
+      "review_count": 590,
+      "review_score_word": "Wonderful",
+      "star_rating": 4.0,
+      "star_rating_symbol": "NONE",
+      "is_preferred": true,
+      "is_preferred_plus": true,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 557.36",
+        "amount": 557.3582,
+        "currency": "EUR",
+        "rounded": "€ 557"
+      },
+      "price_before_discount": {
+        "display": "€ 865.45",
+        "amount": 865.454545454545,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 185.79",
+        "amount": 185.786066666667,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 1220265503,
+          "occupancy": 2,
+          "meal_plan_id": 1,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 557.3582,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 557.3582,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2026-12-25T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/565644007.jpg?k=83ee9213471b3371ecacbf59de2cc0be82e260322806cbdd5f5b7b28c2f01b55&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/565644007.jpg?k=83ee9213471b3371ecacbf59de2cc0be82e260322806cbdd5f5b7b28c2f01b55&o="
+    },
+    {
+      "property_id": 802018,
+      "name": "Dulcis In Pantheon",
+      "slug": "dulcis-in-pantheon",
+      "url": "https://www.booking.com/hotel/it/dulcis-in-pantheon.html",
+      "accommodation_type_id": 216,
+      "description": null,
+      "generated_title": null,
+      "address": "Via Della Scrofa 41",
+      "city": "Roma",
+      "country_code": "it",
+      "latitude": 41.9014474194529,
+      "longitude": 12.4750265032162,
+      "ufi": -126693,
+      "display_location": "Pantheon, Rome",
+      "distance_to_centre": "0.5 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 8.7,
+      "review_count": 362,
+      "review_score_word": "Excellent",
+      "star_rating": 4.0,
+      "star_rating_symbol": "NONE",
+      "is_preferred": true,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": null,
+      "charges_info": null,
+      "price": {
+        "display": "€ 646.80",
+        "amount": 646.8,
+        "currency": "EUR",
+        "rounded": "€ 647"
+      },
+      "price_before_discount": {
+        "display": "€ 924",
+        "amount": 924.0,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 215.60",
+        "amount": 215.6,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 80201803,
+          "occupancy": 0,
+          "meal_plan_id": 0,
+          "meal_plan": null,
+          "price": {
+            "display": null,
+            "amount": 646.8,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 646.8,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2026-12-25T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/596610383.jpg?k=df87745a9e08ed848a39e254d10f195b4087e61377c17d785832c01a5b148c79&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/596610383.jpg?k=df87745a9e08ed848a39e254d10f195b4087e61377c17d785832c01a5b148c79&o="
+    },
+    {
+      "property_id": 7418078,
+      "name": "Nikis Collection Navona",
+      "slug": "nikis-collection-navona",
+      "url": "https://www.booking.com/hotel/it/nikis-collection-navona.html",
+      "accommodation_type_id": 216,
+      "description": null,
+      "generated_title": null,
+      "address": "15 Vicolo dei Chiodaroli",
+      "city": "Roma",
+      "country_code": "it",
+      "latitude": 41.894751,
+      "longitude": 12.474512,
+      "ufi": -126693,
+      "display_location": "Pantheon, Rome",
+      "distance_to_centre": "0.4 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 8.9,
+      "review_count": 980,
+      "review_score_word": "Excellent",
+      "star_rating": 4.0,
+      "star_rating_symbol": "NONE",
+      "is_preferred": true,
+      "is_preferred_plus": true,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": null,
+      "charges_info": null,
+      "price": {
+        "display": "€ 886.59",
+        "amount": 886.5909,
+        "currency": "EUR",
+        "rounded": "€ 887"
+      },
+      "price_before_discount": {
+        "display": "€ 985.10",
+        "amount": 985.1,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 295.53",
+        "amount": 295.5303,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 3,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 741807801,
+          "occupancy": 2,
+          "meal_plan_id": 2,
+          "meal_plan": null,
+          "price": {
+            "display": null,
+            "amount": 886.5909,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 886.5909,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2026-12-29T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/303890276.jpg?k=d78cf317c94d12128faef9e798d90b20d5688483299e623088503379dcb44d02&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/303890276.jpg?k=d78cf317c94d12128faef9e798d90b20d5688483299e623088503379dcb44d02&o="
+    },
+    {
+      "property_id": 3412962,
+      "name": "Farnese 48",
+      "slug": "farnese-suite-dream-s-amp-ar",
+      "url": "https://www.booking.com/hotel/it/farnese-suite-dream-s-amp-ar.html",
+      "accommodation_type_id": 216,
+      "description": null,
+      "generated_title": null,
+      "address": "48 Piazza Farnese",
+      "city": "Roma",
+      "country_code": "it",
+      "latitude": 41.894927,
+      "longitude": 12.471619,
+      "ufi": -126693,
+      "display_location": "Navona, Rome",
+      "distance_to_centre": "0.6 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 8.7,
+      "review_count": 216,
+      "review_score_word": "Excellent",
+      "star_rating": 4.0,
+      "star_rating_symbol": "NONE",
+      "is_preferred": true,
+      "is_preferred_plus": true,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": null,
+      "charges_info": null,
+      "price": {
+        "display": "€ 666.16",
+        "amount": 666.1609,
+        "currency": "EUR",
+        "rounded": "€ 666"
+      },
+      "price_before_discount": {
+        "display": "€ 804.55",
+        "amount": 804.545454545455,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 222.05",
+        "amount": 222.053633333333,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [
+          "Private suite"
+        ],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 1,
+        "bathrooms": 1,
+        "kitchens": 0,
+        "living_rooms": 1,
+        "area": "312",
+        "area_unit": "ft²"
+      },
+      "blocks": [
+        {
+          "room_id": 341296203,
+          "occupancy": 0,
+          "meal_plan_id": 0,
+          "meal_plan": null,
+          "price": {
+            "display": null,
+            "amount": 666.1609,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 666.1609,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2026-12-29T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/296858928.jpg?k=e9fe8a521a3766e23dfdaa0a147686f9cedc8ef4e5c41e2d39b80b8005ab03b3&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/296858928.jpg?k=e9fe8a521a3766e23dfdaa0a147686f9cedc8ef4e5c41e2d39b80b8005ab03b3&o="
+    },
+    {
+      "property_id": 84507,
+      "name": "Hotel Diocleziano",
+      "slug": "diocleziano",
+      "url": "https://www.booking.com/hotel/it/diocleziano.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "Via Gaeta 71",
+      "city": "Rome",
+      "country_code": "it",
+      "latitude": 41.9039783887916,
+      "longitude": 12.4995935708284,
+      "ufi": -126693,
+      "display_location": "Central Station, Rome",
+      "distance_to_centre": "1 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": "Termini station is within 350 yards",
+      "beach_distance": null,
+      "review_score": 8.9,
+      "review_count": 2162,
+      "review_score_word": "Excellent",
+      "star_rating": 4.0,
+      "star_rating_symbol": "NONE",
+      "is_preferred": true,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": null,
+      "charges_info": null,
+      "price": {
+        "display": "€ 614.76",
+        "amount": 614.7636,
+        "currency": "EUR",
+        "rounded": "€ 615"
+      },
+      "price_before_discount": {
+        "display": "€ 878.23",
+        "amount": 878.227272727273,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 204.92",
+        "amount": 204.9212,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          },
+          {
+            "count": 2,
+            "type_id": 1,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 2,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 8450701,
+          "occupancy": 2,
+          "meal_plan_id": 2,
+          "meal_plan": null,
+          "price": {
+            "display": null,
+            "amount": 614.7636,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 614.7636,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2026-12-28T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/889934028.jpg?k=2613288666d53bb8bbd8257a07e6189c25cda051b543ba77dec1fa2ff4845a68&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/889934028.jpg?k=2613288666d53bb8bbd8257a07e6189c25cda051b543ba77dec1fa2ff4845a68&o="
+    },
+    {
+      "property_id": 3474542,
+      "name": "The Hive Hotel",
+      "slug": "the-hive",
+      "url": "https://www.booking.com/hotel/it/the-hive.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "Via Torino 6",
+      "city": "Roma",
+      "country_code": "it",
+      "latitude": 41.899558,
+      "longitude": 12.496689,
+      "ufi": -126693,
+      "display_location": "Central Station, Rome",
+      "distance_to_centre": "0.8 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": "Repubblica station is within 450 yards",
+      "beach_distance": null,
+      "review_score": 8.7,
+      "review_count": 5838,
+      "review_score_word": "Excellent",
+      "star_rating": 4.0,
+      "star_rating_symbol": "NONE",
+      "is_preferred": true,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": null,
+      "charges_info": null,
+      "price": {
+        "display": "€ 799.75",
+        "amount": 799.7455,
+        "currency": "EUR",
+        "rounded": "€ 800"
+      },
+      "price_before_discount": {
+        "display": "€ 888.61",
+        "amount": 888.609090909091,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 266.58",
+        "amount": 266.5818,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          },
+          {
+            "count": 2,
+            "type_id": 1,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 2,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 347454201,
+          "occupancy": 0,
+          "meal_plan_id": 2,
+          "meal_plan": null,
+          "price": {
+            "display": null,
+            "amount": 799.7455,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 799.7455,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2026-12-25T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/149003506.jpg?k=e5237ab8282656ae90c6891c24825769d72bb81ed5daa213d699a52481397503&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/149003506.jpg?k=e5237ab8282656ae90c6891c24825769d72bb81ed5daa213d699a52481397503&o="
+    },
+    {
+      "property_id": 8965120,
+      "name": "Palazzetto Trevi",
+      "slug": "palazzetto-trevi",
+      "url": "https://www.booking.com/hotel/it/palazzetto-trevi.html",
+      "accommodation_type_id": 216,
+      "description": null,
+      "generated_title": null,
+      "address": "Via di San Vincenzo, 12",
+      "city": "Roma",
+      "country_code": "it",
+      "latitude": 41.9005245,
+      "longitude": 12.4837018,
+      "ufi": -126693,
+      "display_location": "Trevi, Rome",
+      "distance_to_centre": "0.3 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 9.1,
+      "review_count": 1002,
+      "review_score_word": "Wonderful",
+      "star_rating": 4.0,
+      "star_rating_symbol": "NONE",
+      "is_preferred": true,
+      "is_preferred_plus": true,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": false,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": null,
+      "charges_info": null,
+      "price": {
+        "display": "€ 894.70",
+        "amount": 894.7049055138,
+        "currency": "EUR",
+        "rounded": "€ 895"
+      },
+      "price_before_discount": {
+        "display": "",
+        "amount": 0.0,
+        "currency": "",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 286.23",
+        "amount": 286.2290851168,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 2,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 0,
+          "occupancy": 2,
+          "meal_plan_id": 0,
+          "meal_plan": null,
+          "price": {
+            "display": null,
+            "amount": 894.7049055138,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 894.7049055138,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": null
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/402221223.jpg?k=17d603e79f1e9506d3f9f665157fbe202695692611d0d3b034dd876d27013cb8&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/402221223.jpg?k=17d603e79f1e9506d3f9f665157fbe202695692611d0d3b034dd876d27013cb8&o="
+    },
+    {
+      "property_id": 566033,
+      "name": "Profumo Maison Colosseo",
+      "slug": "profumo-maison-d-htes",
+      "url": "https://www.booking.com/hotel/it/profumo-maison-d-htes.html",
+      "accommodation_type_id": 216,
+      "description": null,
+      "generated_title": null,
+      "address": "Via Di San Giovanni In Laterano 108",
+      "city": "Roma",
+      "country_code": "it",
+      "latitude": 41.8890971548114,
+      "longitude": 12.4974349067459,
+      "ufi": -126693,
+      "display_location": "Rione Monti, Rome",
+      "distance_to_centre": "0.9 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 8.4,
+      "review_count": 359,
+      "review_score_word": "Very Good",
+      "star_rating": 4.0,
+      "star_rating_symbol": "NONE",
+      "is_preferred": true,
+      "is_preferred_plus": true,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": null,
+      "charges_info": null,
+      "price": {
+        "display": "€ 745.17",
+        "amount": 745.1727,
+        "currency": "EUR",
+        "rounded": "€ 745"
+      },
+      "price_before_discount": {
+        "display": "€ 1,157.10",
+        "amount": 1157.1,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 248.39",
+        "amount": 248.3909,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 56603301,
+          "occupancy": 2,
+          "meal_plan_id": 2,
+          "meal_plan": null,
+          "price": {
+            "display": null,
+            "amount": 745.1727,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 745.1727,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2026-12-25T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/365812891.jpg?k=3776b49b14225b98382d603f2217cd70bcb643564aa3e2750d66cb9dc271c9a5&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/365812891.jpg?k=3776b49b14225b98382d603f2217cd70bcb643564aa3e2750d66cb9dc271c9a5&o="
+    },
+    {
+      "property_id": 85787,
+      "name": "Hotel Canova",
+      "slug": "canova",
+      "url": "https://www.booking.com/hotel/it/canova.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "Via Urbana 10",
+      "city": "Rome",
+      "country_code": "it",
+      "latitude": 41.897866002009,
+      "longitude": 12.4957513064146,
+      "ufi": -126693,
+      "display_location": "Rione Monti, Rome",
+      "distance_to_centre": "0.7 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": "Cavour station is within 450 yards",
+      "beach_distance": null,
+      "review_score": 8.4,
+      "review_count": 1575,
+      "review_score_word": "Very Good",
+      "star_rating": 3.0,
+      "star_rating_symbol": "NONE",
+      "is_preferred": true,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": false,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": null,
+      "charges_info": null,
+      "price": {
+        "display": "€ 586.58",
+        "amount": 586.5784128704,
+        "currency": "EUR",
+        "rounded": "€ 587"
+      },
+      "price_before_discount": {
+        "display": "",
+        "amount": 0.0,
+        "currency": "",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 195.53",
+        "amount": 195.526137623467,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 1,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 0,
+          "occupancy": 2,
+          "meal_plan_id": 0,
+          "meal_plan": null,
+          "price": {
+            "display": null,
+            "amount": 586.5784128704,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 586.5784128704,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": null
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/41061346.jpg?k=4dba3561ac103dad7989df016c7b8f47c6e9da46aac7e8491e84793182b984f5&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/41061346.jpg?k=4dba3561ac103dad7989df016c7b8f47c6e9da46aac7e8491e84793182b984f5&o="
+    },
+    {
+      "property_id": 2445802,
+      "name": "Ronda St. Angelo Suites",
+      "slug": "b-amp-b-ronda-st-angelo-suites",
+      "url": "https://www.booking.com/hotel/it/b-amp-b-ronda-st-angelo-suites.html",
+      "accommodation_type_id": 216,
+      "description": null,
+      "generated_title": null,
+      "address": "3 Via dell'Arco dei Banchi",
+      "city": "Roma",
+      "country_code": "it",
+      "latitude": 41.9004952,
+      "longitude": 12.4659932,
+      "ufi": -126693,
+      "display_location": "Navona, Rome",
+      "distance_to_centre": "0.9 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 8.6,
+      "review_count": 609,
+      "review_score_word": "Excellent",
+      "star_rating": 4.0,
+      "star_rating_symbol": "NONE",
+      "is_preferred": true,
+      "is_preferred_plus": true,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": null,
+      "charges_info": null,
+      "price": {
+        "display": "€ 677.45",
+        "amount": 677.4536,
+        "currency": "EUR",
+        "rounded": "€ 677"
+      },
+      "price_before_discount": {
+        "display": "€ 736.36",
+        "amount": 736.363636363636,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 225.82",
+        "amount": 225.817866666667,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 2,
+            "type_id": 1,
+            "bed_type": null
+          },
+          {
+            "count": 1,
+            "type_id": 2,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 3,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 244580204,
+          "occupancy": 2,
+          "meal_plan_id": 0,
+          "meal_plan": null,
+          "price": {
+            "display": null,
+            "amount": 677.4536,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 677.4536,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2026-12-29T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/300472969.jpg?k=daeb9862e66ecbcaa0d299d1ef5dc7c0afda0d8b14244e532a9fe04e1f04af53&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/300472969.jpg?k=daeb9862e66ecbcaa0d299d1ef5dc7c0afda0d8b14244e532a9fe04e1f04af53&o="
+    },
+    {
+      "property_id": 85939,
+      "name": "Duca d'Alba Hotel - Chateaux & Hotels Collection",
+      "slug": "duca-d-alba",
+      "url": "https://www.booking.com/hotel/it/duca-d-alba.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "Via Leonina 14",
+      "city": "Rome",
+      "country_code": "it",
+      "latitude": 41.8947983585501,
+      "longitude": 12.4917769432068,
+      "ufi": -126693,
+      "display_location": "Rione Monti, Rome",
+      "distance_to_centre": "0.5 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": "Cavour station is within 150 yards",
+      "beach_distance": null,
+      "review_score": 8.5,
+      "review_count": 1323,
+      "review_score_word": "Very Good",
+      "star_rating": 4.0,
+      "star_rating_symbol": "NONE",
+      "is_preferred": true,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": false,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": null,
+      "charges_info": null,
+      "price": {
+        "display": "€ 657.37",
+        "amount": 657.3726762467,
+        "currency": "EUR",
+        "rounded": "€ 657"
+      },
+      "price_before_discount": {
+        "display": "",
+        "amount": 0.0,
+        "currency": "",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 219.12",
+        "amount": 219.124225415567,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 2,
+            "bed_type": null
+          },
+          {
+            "count": 2,
+            "type_id": 1,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 2,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 8593912,
+          "occupancy": 2,
+          "meal_plan_id": 0,
+          "meal_plan": null,
+          "price": {
+            "display": null,
+            "amount": 657.3726762467,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 657.3726762467,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": null
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/43718349.jpg?k=739446ff278d2dd051623fb18e97faba0ffbb1e1e46799290d6c0f4dcdcb4bae&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/43718349.jpg?k=739446ff278d2dd051623fb18e97faba0ffbb1e1e46799290d6c0f4dcdcb4bae&o="
+    },
+    {
+      "property_id": 568970,
+      "name": "Moderno Hotel Roma - Adults Only",
+      "slug": "smart-roma",
+      "url": "https://www.booking.com/hotel/it/smart-roma.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "Via Magenta 2",
+      "city": "Roma",
+      "country_code": "it",
+      "latitude": 41.9037681058305,
+      "longitude": 12.502264380455,
+      "ufi": -126693,
+      "display_location": "Central Station, Rome",
+      "distance_to_centre": "1.1 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": "Termini station is within 350 yards",
+      "beach_distance": null,
+      "review_score": 8.2,
+      "review_count": 2175,
+      "review_score_word": "Very Good",
+      "star_rating": 4.0,
+      "star_rating_symbol": "NONE",
+      "is_preferred": true,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": false,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": null,
+      "charges_info": null,
+      "price": {
+        "display": "€ 454.17",
+        "amount": 454.1735595515,
+        "currency": "EUR",
+        "rounded": "€ 454"
+      },
+      "price_before_discount": {
+        "display": "",
+        "amount": 0.0,
+        "currency": "",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 151.39",
+        "amount": 151.391186517167,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 1,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 0,
+          "occupancy": 2,
+          "meal_plan_id": 0,
+          "meal_plan": null,
+          "price": {
+            "display": null,
+            "amount": 454.1735595515,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 454.1735595515,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": null
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/848220038.jpg?k=c9543dcfcd009736f8469de9162f3b94967891b2abb0e6107e9ff50e099ee18f&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/848220038.jpg?k=c9543dcfcd009736f8469de9162f3b94967891b2abb0e6107e9ff50e099ee18f&o="
+    },
+    {
+      "property_id": 290294,
+      "name": "Hotel Gravina San Pietro",
+      "slug": "gravina-san-pietro",
+      "url": "https://www.booking.com/hotel/it/gravina-san-pietro.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "Via Della Cava Aurelia 17",
+      "city": "Rome",
+      "country_code": "it",
+      "latitude": 41.8962408581262,
+      "longitude": 12.4504736065865,
+      "ufi": -126693,
+      "display_location": "Aurelio, Rome",
+      "distance_to_centre": "1.7 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": false,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 8.3,
+      "review_count": 1776,
+      "review_score_word": "Very Good",
+      "star_rating": 3.0,
+      "star_rating_symbol": "NONE",
+      "is_preferred": true,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": false,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": null,
+      "charges_info": null,
+      "price": {
+        "display": "€ 499.31",
+        "amount": 499.3105330845,
+        "currency": "EUR",
+        "rounded": "€ 499"
+      },
+      "price_before_discount": {
+        "display": "",
+        "amount": 0.0,
+        "currency": "",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 166.44",
+        "amount": 166.4368443615,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          },
+          {
+            "count": 2,
+            "type_id": 1,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 2,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 29029402,
+          "occupancy": 2,
+          "meal_plan_id": 0,
+          "meal_plan": null,
+          "price": {
+            "display": null,
+            "amount": 499.3105330845,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 499.3105330845,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": null
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/9204225.jpg?k=360876d06b5812aa8182e3ffd322e6832ea7b9f102f5d439409d2aa094a2c2f5&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/9204225.jpg?k=360876d06b5812aa8182e3ffd322e6832ea7b9f102f5d439409d2aa094a2c2f5&o="
+    },
+    {
+      "property_id": 80732,
+      "name": "FH55 Grand Hotel Palatino",
+      "slug": "gandhtelplatino",
+      "url": "https://www.booking.com/hotel/it/gandhtelplatino.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "Via Cavour 213",
+      "city": "Roma",
+      "country_code": "it",
+      "latitude": 41.8944629352949,
+      "longitude": 12.4922811985016,
+      "ufi": -126693,
+      "display_location": "Rione Monti, Rome",
+      "distance_to_centre": "0.5 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": "Cavour station is within 150 yards",
+      "beach_distance": null,
+      "review_score": 9.3,
+      "review_count": 3239,
+      "review_score_word": "Wonderful",
+      "star_rating": 4.0,
+      "star_rating_symbol": "NONE",
+      "is_preferred": true,
+      "is_preferred_plus": true,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": true,
+      "sustainability_certifications": [
+        "ISO 14001:2015 Environmental management system"
+      ],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 1,178.69",
+        "amount": 1178.6909312534,
+        "currency": "EUR",
+        "rounded": "€ 1,179"
+      },
+      "price_before_discount": {
+        "display": "",
+        "amount": 0.0,
+        "currency": "",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 392.90",
+        "amount": 392.896977084467,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          },
+          {
+            "count": 2,
+            "type_id": 1,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 2,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 8073207,
+          "occupancy": 2,
+          "meal_plan_id": 1,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 1178.6909312534,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 1178.6909312534,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2026-12-23T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/550183464.jpg?k=57318cd5c27425a88999013447feb86b418b11207ec8fcee03cc64a3e1206430&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/550183464.jpg?k=57318cd5c27425a88999013447feb86b418b11207ec8fcee03cc64a3e1206430&o="
+    },
+    {
+      "property_id": 276939,
+      "name": "Hotel Albergo Santa Chiara",
+      "slug": "albergo-santa-chiara",
+      "url": "https://www.booking.com/hotel/it/albergo-santa-chiara.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "Via Di Santa Chiara 21",
+      "city": "Rome",
+      "country_code": "it",
+      "latitude": 41.8976733427634,
+      "longitude": 12.4769423156977,
+      "ufi": -126693,
+      "display_location": "Pantheon, Rome",
+      "distance_to_centre": "0.3 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 9.0,
+      "review_count": 1295,
+      "review_score_word": "Wonderful",
+      "star_rating": 3.0,
+      "star_rating_symbol": "NONE",
+      "is_preferred": true,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": false,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": null,
+      "charges_info": null,
+      "price": {
+        "display": "€ 748.80",
+        "amount": 748.7957316002,
+        "currency": "EUR",
+        "rounded": "€ 749"
+      },
+      "price_before_discount": {
+        "display": "",
+        "amount": 0.0,
+        "currency": "",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 249.60",
+        "amount": 249.598577200067,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          },
+          {
+            "count": 2,
+            "type_id": 1,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 2,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 27693903,
+          "occupancy": 2,
+          "meal_plan_id": 0,
+          "meal_plan": null,
+          "price": {
+            "display": null,
+            "amount": 748.7957316002,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 748.7957316002,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": null
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/149958740.jpg?k=4d4d99acca9533eb52a8be927b2c33303f127d4984f6e1494c77c38ae4a810e4&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/149958740.jpg?k=4d4d99acca9533eb52a8be927b2c33303f127d4984f6e1494c77c38ae4a810e4&o="
+    }
+  ]
+}

@@ -1,0 +1,2627 @@
+{
+  "query": "Amsterdam",
+  "destination": {
+    "dest_id": -2140479,
+    "dest_type": "CITY",
+    "name": "Amsterdam",
+    "label": "in Amsterdam",
+    "city": null,
+    "region": null,
+    "country": null,
+    "country_code": "nl",
+    "latitude": null,
+    "longitude": null,
+    "property_count": null,
+    "hotel_count": null,
+    "home_count": null,
+    "image_url": null
+  },
+  "checkin": "2027-01-15",
+  "checkout": "2027-01-17",
+  "currency": "EUR",
+  "total_results": 146,
+  "offset": 0,
+  "count": 25,
+  "properties": [
+    {
+      "property_id": 6538028,
+      "name": "B&B Zunderdorp",
+      "slug": "b-amp-b-zunderdorp",
+      "url": "https://www.booking.com/hotel/nl/b-amp-b-zunderdorp.html",
+      "accommodation_type_id": 208,
+      "description": null,
+      "generated_title": null,
+      "address": "Termietergouw 10",
+      "city": "Amsterdam",
+      "country_code": "nl",
+      "latitude": 52.411376,
+      "longitude": 4.954092,
+      "ufi": -2140479,
+      "display_location": "Amsterdam Noord, Amsterdam",
+      "distance_to_centre": "3.7 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": false,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 9.6,
+      "review_count": 690,
+      "review_score_word": "Exceptional",
+      "star_rating": 4.0,
+      "star_rating_symbol": "TILES",
+      "is_preferred": false,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 214.22",
+        "amount": 214.2168,
+        "currency": "EUR",
+        "rounded": "€ 214"
+      },
+      "price_before_discount": {
+        "display": "€ 238.02",
+        "amount": 238.0186,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 107.11",
+        "amount": 107.1084,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 5,
+            "bed_type": null
+          },
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 2,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 653802803,
+          "occupancy": 2,
+          "meal_plan_id": 1,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 214.2168,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 214.2168,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2026-12-31T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/322755616.jpg?k=ef0c6581c380a9f9f39e77e8b9fdafbc6f1004e7fee1167c1482b57942e137a3&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/322755616.jpg?k=ef0c6581c380a9f9f39e77e8b9fdafbc6f1004e7fee1167c1482b57942e137a3&o="
+    },
+    {
+      "property_id": 3691690,
+      "name": "Milkhouse Luxury Stay Amsterdam",
+      "slug": "milkhouse",
+      "url": "https://www.booking.com/hotel/nl/milkhouse.html",
+      "accommodation_type_id": 208,
+      "description": null,
+      "generated_title": null,
+      "address": "Keizersgracht 472 A",
+      "city": "Amsterdam",
+      "country_code": "nl",
+      "latitude": 52.366488,
+      "longitude": 4.884911,
+      "ufi": -2140479,
+      "display_location": "Amsterdam City Center, Amsterdam",
+      "distance_to_centre": "0.6 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 9.7,
+      "review_count": 193,
+      "review_score_word": "Exceptional",
+      "star_rating": 4.0,
+      "star_rating_symbol": "TILES",
+      "is_preferred": false,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 528.93",
+        "amount": 528.9256,
+        "currency": "EUR",
+        "rounded": "€ 529"
+      },
+      "price_before_discount": {
+        "display": "",
+        "amount": 0.0,
+        "currency": "",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 264.46",
+        "amount": 264.4628,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 3,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 369169001,
+          "occupancy": 2,
+          "meal_plan_id": 1,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 528.9256,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 528.9256,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2026-12-17T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/149264472.jpg?k=79940398b3aa4041cf0e9a3c0c224a16eee839575a54b41e0b359392a34c4392&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/149264472.jpg?k=79940398b3aa4041cf0e9a3c0c224a16eee839575a54b41e0b359392a34c4392&o="
+    },
+    {
+      "property_id": 4925782,
+      "name": "The July - Boat & Co",
+      "slug": "boat-amp-co",
+      "url": "https://www.booking.com/hotel/nl/boat-amp-co.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "500 Revaleiland",
+      "city": "Amsterdam",
+      "country_code": "nl",
+      "latitude": 52.394036005692,
+      "longitude": 4.88258942460629,
+      "ufi": -2140479,
+      "display_location": "Westerpark, Amsterdam",
+      "distance_to_centre": "1.5 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": false,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 9.3,
+      "review_count": 1744,
+      "review_score_word": "Wonderful",
+      "star_rating": 4.0,
+      "star_rating_symbol": "STARS",
+      "is_preferred": true,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": true,
+      "sustainability_certifications": [
+        "BREEAM In-Use",
+        "BREEAM New Construction",
+        "Green Globe Certification"
+      ],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 333.22",
+        "amount": 333.2232,
+        "currency": "EUR",
+        "rounded": "€ 333"
+      },
+      "price_before_discount": {
+        "display": "€ 370.25",
+        "amount": 370.247933884298,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 166.61",
+        "amount": 166.61155,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [
+          "Entire studio"
+        ],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 3,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 1,
+        "kitchens": 1,
+        "living_rooms": 0,
+        "area": "366",
+        "area_unit": "ft²"
+      },
+      "blocks": [
+        {
+          "room_id": 492578201,
+          "occupancy": 2,
+          "meal_plan_id": 1,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 333.2232,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 333.2232,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2026-12-31T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/257042335.jpg?k=acfca04ea038d73262c3dc83d66074f876e618d65ee8e01263b1a39e4ef7af59&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/257042335.jpg?k=acfca04ea038d73262c3dc83d66074f876e618d65ee8e01263b1a39e4ef7af59&o="
+    },
+    {
+      "property_id": 5277180,
+      "name": "Boutique Hotel The Craftsmen",
+      "slug": "the-craftsmen",
+      "url": "https://www.booking.com/hotel/nl/the-craftsmen.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "83 Singel",
+      "city": "Amsterdam",
+      "country_code": "nl",
+      "latitude": 52.376266,
+      "longitude": 4.891706,
+      "ufi": -2140479,
+      "display_location": "Amsterdam City Center, Amsterdam",
+      "distance_to_centre": "0.2 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 9.4,
+      "review_count": 480,
+      "review_score_word": "Wonderful",
+      "star_rating": 4.0,
+      "star_rating_symbol": "STARS",
+      "is_preferred": false,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": false,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 496.04",
+        "amount": 496.0413,
+        "currency": "EUR",
+        "rounded": "€ 496"
+      },
+      "price_before_discount": {
+        "display": "€ 551.16",
+        "amount": 551.157024793389,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 248.02",
+        "amount": 248.02065,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 527718014,
+          "occupancy": 0,
+          "meal_plan_id": 1,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 496.0413,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 496.0413,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": null
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/215521955.jpg?k=fb969af60e8e88d89502026b93c8342e8a2694f87c24064891a0fd7d8a4bb43c&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/215521955.jpg?k=fb969af60e8e88d89502026b93c8342e8a2694f87c24064891a0fd7d8a4bb43c&o="
+    },
+    {
+      "property_id": 4554326,
+      "name": "Spinoza Suites",
+      "slug": "spinoza-suites",
+      "url": "https://www.booking.com/hotel/nl/spinoza-suites.html",
+      "accommodation_type_id": 208,
+      "description": null,
+      "generated_title": null,
+      "address": "Spinozastraat 45HS",
+      "city": "Amsterdam",
+      "country_code": "nl",
+      "latitude": 52.361257,
+      "longitude": 4.910969,
+      "ufi": -2140479,
+      "display_location": "Amsterdam City Center, Amsterdam",
+      "distance_to_centre": "1.1 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": "Weesperplein station is within 250 yards",
+      "beach_distance": null,
+      "review_score": 9.7,
+      "review_count": 167,
+      "review_score_word": "Exceptional",
+      "star_rating": 4.0,
+      "star_rating_symbol": "TILES",
+      "is_preferred": false,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 585.12",
+        "amount": 585.124,
+        "currency": "EUR",
+        "rounded": "€ 585"
+      },
+      "price_before_discount": {
+        "display": "",
+        "amount": 0.0,
+        "currency": "",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 292.56",
+        "amount": 292.562,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [
+          "Private suite"
+        ],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 455432602,
+          "occupancy": 0,
+          "meal_plan_id": 1,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 585.124,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 585.124,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2027-01-11T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/185644628.jpg?k=582d47e4380395d5e5d57e62d68356ec86cf8540ad83f0570c969e344cbb0d4a&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/185644628.jpg?k=582d47e4380395d5e5d57e62d68356ec86cf8540ad83f0570c969e344cbb0d4a&o="
+    },
+    {
+      "property_id": 2444513,
+      "name": "The Hendrick's Hotel",
+      "slug": "the-hendrick-39-s",
+      "url": "https://www.booking.com/hotel/nl/the-hendrick-39-s.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "139 Prins Hendrikkade",
+      "city": "Amsterdam",
+      "country_code": "nl",
+      "latitude": 52.373505,
+      "longitude": 4.9060356,
+      "ufi": -2140479,
+      "display_location": "Amsterdam City Center, Amsterdam",
+      "distance_to_centre": "0.6 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": "Nieuwmarkt station is within 500 yards",
+      "beach_distance": null,
+      "review_score": 9.3,
+      "review_count": 1092,
+      "review_score_word": "Wonderful",
+      "star_rating": 4.0,
+      "star_rating_symbol": "STARS",
+      "is_preferred": false,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 521.78",
+        "amount": 521.7769,
+        "currency": "EUR",
+        "rounded": "€ 522"
+      },
+      "price_before_discount": {
+        "display": "€ 579.75",
+        "amount": 579.752066115703,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 260.89",
+        "amount": 260.8884,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 244451303,
+          "occupancy": 0,
+          "meal_plan_id": 1,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 521.7769,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 521.7769,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2027-01-13T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/102171148.jpg?k=5b826e7f6a417972654a55542301db2290b6902b665e4632fc8e40c2e329b824&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/102171148.jpg?k=5b826e7f6a417972654a55542301db2290b6902b665e4632fc8e40c2e329b824&o="
+    },
+    {
+      "property_id": 10975,
+      "name": "Ambassade Hotel",
+      "slug": "ambassadehotelam",
+      "url": "https://www.booking.com/hotel/nl/ambassadehotelam.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "Herengracht 341",
+      "city": "Amsterdam",
+      "country_code": "nl",
+      "latitude": 52.3693846480905,
+      "longitude": 4.88709345459938,
+      "ufi": -2140479,
+      "display_location": "Amsterdam City Center, Amsterdam",
+      "distance_to_centre": "0.3 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": "Rokin station is within 450 yards",
+      "beach_distance": null,
+      "review_score": 9.1,
+      "review_count": 844,
+      "review_score_word": "Wonderful",
+      "star_rating": 4.0,
+      "star_rating_symbol": "STARS",
+      "is_preferred": true,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": true,
+      "sustainability_certifications": [
+        "Green Globe Certification"
+      ],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": true,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 587.98",
+        "amount": 587.9752,
+        "currency": "EUR",
+        "rounded": "€ 588"
+      },
+      "price_before_discount": {
+        "display": "€ 653.31",
+        "amount": 653.305785123967,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 293.99",
+        "amount": 293.9876,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          },
+          {
+            "count": 2,
+            "type_id": 1,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 2,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 1097510,
+          "occupancy": 0,
+          "meal_plan_id": 41,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 587.9752,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 587.9752,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2027-01-07T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/68146936.jpg?k=b14f712f96cbe21a90e50c43a00207702a0fe0270b46cf6fa9b5d924fa7f7ad9&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/68146936.jpg?k=b14f712f96cbe21a90e50c43a00207702a0fe0270b46cf6fa9b5d924fa7f7ad9&o="
+    },
+    {
+      "property_id": 2089903,
+      "name": "The July - Twenty Eight",
+      "slug": "twenty-eight-by-city-id-suites",
+      "url": "https://www.booking.com/hotel/nl/twenty-eight-by-city-id-suites.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "260 Stadionplein",
+      "city": "Amsterdam",
+      "country_code": "nl",
+      "latitude": 52.3432309277564,
+      "longitude": 4.85753103547779,
+      "ufi": -2140479,
+      "display_location": "Oud Zuid, Amsterdam",
+      "distance_to_centre": "2.5 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": false,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 9.1,
+      "review_count": 1095,
+      "review_score_word": "Wonderful",
+      "star_rating": 4.0,
+      "star_rating_symbol": "STARS",
+      "is_preferred": true,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": true,
+      "sustainability_certifications": [
+        "Green Globe Certification"
+      ],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 391.98",
+        "amount": 391.9835,
+        "currency": "EUR",
+        "rounded": "€ 392"
+      },
+      "price_before_discount": {
+        "display": "€ 435.54",
+        "amount": 435.537190082645,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 195.99",
+        "amount": 195.99175,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [
+          "Entire studio"
+        ],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 3,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 1,
+        "kitchens": 1,
+        "living_rooms": 0,
+        "area": "334",
+        "area_unit": "ft²"
+      },
+      "blocks": [
+        {
+          "room_id": 208990301,
+          "occupancy": 2,
+          "meal_plan_id": 1,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 391.9835,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 391.9835,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2026-12-31T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/115269954.jpg?k=7ddcc43818de5f5dd50bb11c7dc2ff9bee30b37f1301859d1a559c2f89b078a8&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/115269954.jpg?k=7ddcc43818de5f5dd50bb11c7dc2ff9bee30b37f1301859d1a559c2f89b078a8&o="
+    },
+    {
+      "property_id": 10344,
+      "name": "Apollofirst Boutique Hotel",
+      "slug": "first",
+      "url": "https://www.booking.com/hotel/nl/first.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "Apollolaan 123-125",
+      "city": "Amsterdam",
+      "country_code": "nl",
+      "latitude": 52.3504687615484,
+      "longitude": 4.87564578652382,
+      "ufi": -2140479,
+      "display_location": "Oud Zuid, Amsterdam",
+      "distance_to_centre": "1.7 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": false,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 9.1,
+      "review_count": 1976,
+      "review_score_word": "Wonderful",
+      "star_rating": 4.0,
+      "star_rating_symbol": "STARS",
+      "is_preferred": true,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 313.88",
+        "amount": 313.8843,
+        "currency": "EUR",
+        "rounded": "€ 314"
+      },
+      "price_before_discount": {
+        "display": "€ 348.76",
+        "amount": 348.760330578513,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 156.94",
+        "amount": 156.94215,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 2,
+            "type_id": 1,
+            "bed_type": null
+          },
+          {
+            "count": 1,
+            "type_id": 2,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 2,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 1034402,
+          "occupancy": 2,
+          "meal_plan_id": 1,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 313.8843,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 313.8843,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2027-01-12T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/779490498.jpg?k=2a476fcb8f97c9f5f6c0018329a594815faa5e37656477da058ddbdc04093c27&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/779490498.jpg?k=2a476fcb8f97c9f5f6c0018329a594815faa5e37656477da058ddbdc04093c27&o="
+    },
+    {
+      "property_id": 2742213,
+      "name": "Monet Garden Hotel Amsterdam",
+      "slug": "monet-garden-amsterdam",
+      "url": "https://www.booking.com/hotel/nl/monet-garden-amsterdam.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "Valkenburgerstraat 76",
+      "city": "Amsterdam",
+      "country_code": "nl",
+      "latitude": 52.3697879175963,
+      "longitude": 4.90726228255619,
+      "ufi": -2140479,
+      "display_location": "Amsterdam City Center, Amsterdam",
+      "distance_to_centre": "0.6 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": "Waterlooplein station is within 500 yards",
+      "beach_distance": null,
+      "review_score": 9.1,
+      "review_count": 3746,
+      "review_score_word": "Wonderful",
+      "star_rating": 4.0,
+      "star_rating_symbol": "STARS",
+      "is_preferred": true,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": true,
+      "sustainability_certifications": [
+        "Green Key (FEE)"
+      ],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 444.63",
+        "amount": 444.6281,
+        "currency": "EUR",
+        "rounded": "€ 445"
+      },
+      "price_before_discount": {
+        "display": "",
+        "amount": 0.0,
+        "currency": "",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 222.31",
+        "amount": 222.31405,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 2,
+            "type_id": 1,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 2,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 274221301,
+          "occupancy": 0,
+          "meal_plan_id": 1,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 444.6281,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 444.6281,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2027-01-12T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/918553239.jpg?k=61ad124a769899e2670636117baa29bd8a4d5b52a23631994e4b60084c86acaf&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/918553239.jpg?k=61ad124a769899e2670636117baa29bd8a4d5b52a23631994e4b60084c86acaf&o="
+    },
+    {
+      "property_id": 1292107,
+      "name": "Morgan & Mees Amsterdam",
+      "slug": "morgan-amp-mees",
+      "url": "https://www.booking.com/hotel/nl/morgan-amp-mees.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "2e Hugo de Grootstraat 2-6",
+      "city": "Amsterdam",
+      "country_code": "nl",
+      "latitude": 52.3743254,
+      "longitude": 4.87461831349185,
+      "ufi": -2140479,
+      "display_location": "Westerpark, Amsterdam",
+      "distance_to_centre": "0.8 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": false,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 9.2,
+      "review_count": 555,
+      "review_score_word": "Wonderful",
+      "star_rating": 4.0,
+      "star_rating_symbol": "STARS",
+      "is_preferred": true,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 575.65",
+        "amount": 575.6529,
+        "currency": "EUR",
+        "rounded": "€ 576"
+      },
+      "price_before_discount": {
+        "display": "€ 822.36",
+        "amount": 822.355371900827,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 287.83",
+        "amount": 287.82645,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 129210701,
+          "occupancy": 2,
+          "meal_plan_id": 1,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 575.6529,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 575.6529,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2027-01-12T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/215924840.jpg?k=4acb1f7e983f9b3bf12b9c0a6ceb3b9d164d22d67320e87d968995e0a3908634&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/215924840.jpg?k=4acb1f7e983f9b3bf12b9c0a6ceb3b9d164d22d67320e87d968995e0a3908634&o="
+    },
+    {
+      "property_id": 7886254,
+      "name": "Tribe Amsterdam City",
+      "slug": "tribe-amsterdam-city",
+      "url": "https://www.booking.com/hotel/nl/tribe-amsterdam-city.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "Termini 9",
+      "city": "Amsterdam",
+      "country_code": "nl",
+      "latitude": 52.402493,
+      "longitude": 4.931046,
+      "ufi": -2140479,
+      "display_location": "Amsterdam Noord, Amsterdam",
+      "distance_to_centre": "2.6 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": false,
+      "public_transport_distance": "Noord station is within 100 yards",
+      "beach_distance": null,
+      "review_score": 9.0,
+      "review_count": 5469,
+      "review_score_word": "Wonderful",
+      "star_rating": 4.0,
+      "star_rating_symbol": "STARS",
+      "is_preferred": true,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": true,
+      "sustainability_certifications": [
+        "Green Key (FEE)"
+      ],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": true,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 381.98",
+        "amount": 381.9835,
+        "currency": "EUR",
+        "rounded": "€ 382"
+      },
+      "price_before_discount": {
+        "display": "",
+        "amount": 0.0,
+        "currency": "",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 180.99",
+        "amount": 180.99175,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 788625401,
+          "occupancy": 2,
+          "meal_plan_id": 1,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 381.9835,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 381.9835,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2027-01-14T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/880172813.jpg?k=cc0f76ff21dfa50b79903f651b230859a319273cf5667e6c26ae45ee418e047d&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/880172813.jpg?k=cc0f76ff21dfa50b79903f651b230859a319273cf5667e6c26ae45ee418e047d&o="
+    },
+    {
+      "property_id": 7835846,
+      "name": "Mercure Amsterdam North Station",
+      "slug": "mercure-amsterdam-north-station",
+      "url": "https://www.booking.com/hotel/nl/mercure-amsterdam-north-station.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "Termini 11",
+      "city": "Amsterdam",
+      "country_code": "nl",
+      "latitude": 52.402437,
+      "longitude": 4.931234,
+      "ufi": -2140479,
+      "display_location": "Amsterdam Noord, Amsterdam",
+      "distance_to_centre": "2.6 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": false,
+      "public_transport_distance": "Noord station is within 100 yards",
+      "beach_distance": null,
+      "review_score": 9.0,
+      "review_count": 2734,
+      "review_score_word": "Wonderful",
+      "star_rating": 4.0,
+      "star_rating_symbol": "STARS",
+      "is_preferred": true,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": true,
+      "sustainability_certifications": [
+        "Green Key (FEE)"
+      ],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": true,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 381.98",
+        "amount": 381.9835,
+        "currency": "EUR",
+        "rounded": "€ 382"
+      },
+      "price_before_discount": {
+        "display": "",
+        "amount": 0.0,
+        "currency": "",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 180.99",
+        "amount": 180.99175,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 2,
+            "type_id": 1,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 2,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 783584607,
+          "occupancy": 2,
+          "meal_plan_id": 1,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 381.9835,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 381.9835,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2027-01-14T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/874445073.jpg?k=70ed3cd46eef256e0e0843f5f406c9b3eb84574ccb06b41a2b3393f0336aa110&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/874445073.jpg?k=70ed3cd46eef256e0e0843f5f406c9b3eb84574ccb06b41a2b3393f0336aa110&o="
+    },
+    {
+      "property_id": 4958616,
+      "name": "nhow Amsterdam Rai",
+      "slug": "nhow-amsterdam-rai",
+      "url": "https://www.booking.com/hotel/nl/nhow-amsterdam-rai.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "Europaboulevard 2B",
+      "city": "Amsterdam",
+      "country_code": "nl",
+      "latitude": 52.338489,
+      "longitude": 4.891107,
+      "ufi": -2140479,
+      "display_location": "Zuideramstel, Amsterdam",
+      "distance_to_centre": "2.4 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": false,
+      "public_transport_distance": "Station RAI station is within 150 yards",
+      "beach_distance": null,
+      "review_score": 9.0,
+      "review_count": 8921,
+      "review_score_word": "Wonderful",
+      "star_rating": 4.0,
+      "star_rating_symbol": "STARS",
+      "is_preferred": true,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": true,
+      "sustainability_certifications": [
+        "BREEAM New Construction",
+        "Bioscore",
+        "Green Key (FEE)"
+      ],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": true,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 315.07",
+        "amount": 315.0744,
+        "currency": "EUR",
+        "rounded": "€ 315"
+      },
+      "price_before_discount": {
+        "display": "€ 350.08",
+        "amount": 350.082644628099,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 157.54",
+        "amount": 157.5372,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 2,
+            "type_id": 1,
+            "bed_type": null
+          },
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 2,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 495861602,
+          "occupancy": 0,
+          "meal_plan_id": 1,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 315.0744,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 315.0744,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2027-01-07T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/895479327.jpg?k=62d7b712eccf95e1f0305ceed1b51942a2b3eca19bd3a48a96434a51ccad5169&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/895479327.jpg?k=62d7b712eccf95e1f0305ceed1b51942a2b3eca19bd3a48a96434a51ccad5169&o="
+    },
+    {
+      "property_id": 1634357,
+      "name": "Element by Marriott Amsterdam",
+      "slug": "element-amsterdam",
+      "url": "https://www.booking.com/hotel/nl/element-amsterdam.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "Arent Janszoon Ernststraat 577",
+      "city": "Amsterdam",
+      "country_code": "nl",
+      "latitude": 52.3318032874812,
+      "longitude": 4.87750001904908,
+      "ufi": -2140479,
+      "display_location": "Zuideramstel, Amsterdam",
+      "distance_to_centre": "2.9 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": false,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 9.0,
+      "review_count": 2284,
+      "review_score_word": "Wonderful",
+      "star_rating": 4.0,
+      "star_rating_symbol": "STARS",
+      "is_preferred": true,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": true,
+      "sustainability_certifications": [
+        "LEED"
+      ],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": true,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 279.34",
+        "amount": 279.3389,
+        "currency": "EUR",
+        "rounded": "€ 279"
+      },
+      "price_before_discount": {
+        "display": "",
+        "amount": 0.0,
+        "currency": "",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 139.67",
+        "amount": 139.6694,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 3,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 163435710,
+          "occupancy": 2,
+          "meal_plan_id": 41,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 279.3389,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 279.3389,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2027-01-14T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/607361179.jpg?k=72faf981bb9b28c76a6263b75dec628cd03e1bdaec8038ef89fbfbd0647c4ded&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/607361179.jpg?k=72faf981bb9b28c76a6263b75dec628cd03e1bdaec8038ef89fbfbd0647c4ded&o="
+    },
+    {
+      "property_id": 3217195,
+      "name": "Hotel Jakarta Amsterdam",
+      "slug": "jakarta-amsterdam",
+      "url": "https://www.booking.com/hotel/nl/jakarta-amsterdam.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "Javakade 766",
+      "city": "Amsterdam",
+      "country_code": "nl",
+      "latitude": 52.379111,
+      "longitude": 4.922304,
+      "ufi": -2140479,
+      "display_location": "Zeeburg, Amsterdam",
+      "distance_to_centre": "1.3 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": false,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 9.0,
+      "review_count": 4195,
+      "review_score_word": "Wonderful",
+      "star_rating": 4.0,
+      "star_rating_symbol": "STARS",
+      "is_preferred": true,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": true,
+      "sustainability_certifications": [
+        "BREEAM New Construction",
+        "Green Key (FEE)"
+      ],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": false,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 365.63",
+        "amount": 365.6278713499,
+        "currency": "EUR",
+        "rounded": "€ 366"
+      },
+      "price_before_discount": {
+        "display": "",
+        "amount": 0.0,
+        "currency": "",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 182.81",
+        "amount": 182.81393567495,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 321719501,
+          "occupancy": 2,
+          "meal_plan_id": 1,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 365.6278713499,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 365.6278713499,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": null
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/362132237.jpg?k=052c3f92d765545c32f28ad1eff4fa45e7815289b9b22378ad86121ea151866e&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/362132237.jpg?k=052c3f92d765545c32f28ad1eff4fa45e7815289b9b22378ad86121ea151866e&o="
+    },
+    {
+      "property_id": 5948531,
+      "name": "De Ware Jacob Boutique Hotel",
+      "slug": "de-ware-jacob-boutique",
+      "url": "https://www.booking.com/hotel/nl/de-ware-jacob-boutique.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "Jacob Obrechtstraat 69",
+      "city": "Amsterdam",
+      "country_code": "nl",
+      "latitude": 52.354108,
+      "longitude": 4.876936,
+      "ufi": -2140479,
+      "display_location": "Oud Zuid, Amsterdam",
+      "distance_to_centre": "1.5 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": false,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 9.1,
+      "review_count": 658,
+      "review_score_word": "Wonderful",
+      "star_rating": 4.0,
+      "star_rating_symbol": "STARS",
+      "is_preferred": false,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 406.93",
+        "amount": 406.9256,
+        "currency": "EUR",
+        "rounded": "€ 407"
+      },
+      "price_before_discount": {
+        "display": "€ 452.14",
+        "amount": 452.140495867769,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 203.46",
+        "amount": 203.4628,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 4,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 594853109,
+          "occupancy": 2,
+          "meal_plan_id": 1,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 406.9256,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 406.9256,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2027-01-11T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/348997244.jpg?k=0c229d28582fcfe8a05148306c90c9d27bcb5e11fcb30ff0f3a4a54f9a20c222&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/348997244.jpg?k=0c229d28582fcfe8a05148306c90c9d27bcb5e11fcb30ff0f3a4a54f9a20c222&o="
+    },
+    {
+      "property_id": 6105413,
+      "name": "Met Hotel Amsterdam",
+      "slug": "met-amsterdam-amsterdam",
+      "url": "https://www.booking.com/hotel/nl/met-amsterdam-amsterdam.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "Marius Bauerstraat 401",
+      "city": "Amsterdam",
+      "country_code": "nl",
+      "latitude": 52.362654,
+      "longitude": 4.835317,
+      "ufi": -2140479,
+      "display_location": "Slotervaart, Amsterdam",
+      "distance_to_centre": "2.5 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": false,
+      "public_transport_distance": "Postjesweg station is within 200 yards",
+      "beach_distance": null,
+      "review_score": 9.1,
+      "review_count": 1169,
+      "review_score_word": "Wonderful",
+      "star_rating": 4.0,
+      "star_rating_symbol": "STARS",
+      "is_preferred": true,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 272.56",
+        "amount": 272.562,
+        "currency": "EUR",
+        "rounded": "€ 273"
+      },
+      "price_before_discount": {
+        "display": "",
+        "amount": 0.0,
+        "currency": "",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 136.28",
+        "amount": 136.281,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 610541304,
+          "occupancy": 2,
+          "meal_plan_id": 1,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 272.562,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 272.562,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2027-01-12T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/239948524.jpg?k=8ae56af007655832c6b798c763f2f953f56a2cea4b7a4be5c5ce616cfedd24d1&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/239948524.jpg?k=8ae56af007655832c6b798c763f2f953f56a2cea4b7a4be5c5ce616cfedd24d1&o="
+    },
+    {
+      "property_id": 3962161,
+      "name": "Boutique B&B Jo Amsterdam",
+      "slug": "jo-amsterdam",
+      "url": "https://www.booking.com/hotel/nl/jo-amsterdam.html",
+      "accommodation_type_id": 208,
+      "description": null,
+      "generated_title": null,
+      "address": "Burgemeester de Kievietstraat 63",
+      "city": "Diemen",
+      "country_code": "nl",
+      "latitude": 52.338366,
+      "longitude": 4.965857,
+      "ufi": -2140479,
+      "display_location": "Amsterdam",
+      "distance_to_centre": "3.9 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": false,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 9.8,
+      "review_count": 66,
+      "review_score_word": "Exceptional",
+      "star_rating": 4.0,
+      "star_rating_symbol": "TILES",
+      "is_preferred": false,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 417.27",
+        "amount": 417.2727,
+        "currency": "EUR",
+        "rounded": "€ 417"
+      },
+      "price_before_discount": {
+        "display": "€ 463.64",
+        "amount": 463.636363636364,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 208.64",
+        "amount": 208.63635,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 396216101,
+          "occupancy": 2,
+          "meal_plan_id": 41,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 417.2727,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 417.2727,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2027-01-07T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/384103021.jpg?k=b97e10ca29eb46da11f955fd790c013e5aa4ba7588cf97dc2ee52b3ea252ab5a&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/384103021.jpg?k=b97e10ca29eb46da11f955fd790c013e5aa4ba7588cf97dc2ee52b3ea252ab5a&o="
+    },
+    {
+      "property_id": 3968461,
+      "name": "City B&B Villa Nicola",
+      "slug": "city-b-amp-b-villa-nicola",
+      "url": "https://www.booking.com/hotel/nl/city-b-amp-b-villa-nicola.html",
+      "accommodation_type_id": 208,
+      "description": null,
+      "generated_title": null,
+      "address": "Nicolaas Witsenkade 21",
+      "city": "Amsterdam",
+      "country_code": "nl",
+      "latitude": 52.358361,
+      "longitude": 4.895234,
+      "ufi": -2140479,
+      "display_location": "Amsterdam City Center, Amsterdam",
+      "distance_to_centre": "1 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": "Vijzelgracht station is within 400 yards",
+      "beach_distance": null,
+      "review_score": 10.0,
+      "review_count": 64,
+      "review_score_word": "Exceptional",
+      "star_rating": 4.0,
+      "star_rating_symbol": "TILES",
+      "is_preferred": false,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": true,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 630",
+        "amount": 630.0,
+        "currency": "EUR",
+        "rounded": "€ 630"
+      },
+      "price_before_discount": {
+        "display": "€ 700",
+        "amount": 700.0,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 315",
+        "amount": 315.0,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 3,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 396846101,
+          "occupancy": 2,
+          "meal_plan_id": 1,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 630.0,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 630.0,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2027-01-07T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/214882538.jpg?k=b5a012d4d9ed51f1c6ca1d6ae264808ad50c8d0f721e0b0177f0a7127ebbc141&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/214882538.jpg?k=b5a012d4d9ed51f1c6ca1d6ae264808ad50c8d0f721e0b0177f0a7127ebbc141&o="
+    },
+    {
+      "property_id": 1707393,
+      "name": "Zoku Amsterdam",
+      "slug": "zoku-amsterdam",
+      "url": "https://www.booking.com/hotel/nl/zoku-amsterdam.html",
+      "accommodation_type_id": 219,
+      "description": null,
+      "generated_title": null,
+      "address": "Weesperstraat 105",
+      "city": "Amsterdam",
+      "country_code": "nl",
+      "latitude": 52.3637632152704,
+      "longitude": 4.90661769999997,
+      "ufi": -2140479,
+      "display_location": "Amsterdam City Center, Amsterdam",
+      "distance_to_centre": "0.9 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": true,
+      "public_transport_distance": "Weesperplein station is within 350 yards",
+      "beach_distance": null,
+      "review_score": 9.0,
+      "review_count": 3163,
+      "review_score_word": "Wonderful",
+      "star_rating": 4.0,
+      "star_rating_symbol": "STARS",
+      "is_preferred": false,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": false,
+      "sustainability_certifications": [],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": true,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 389.17",
+        "amount": 389.1736,
+        "currency": "EUR",
+        "rounded": "€ 389"
+      },
+      "price_before_discount": {
+        "display": "€ 555.97",
+        "amount": 555.96694214876,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 194.59",
+        "amount": 194.58675,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [
+          "Entire studio"
+        ],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 3,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 1,
+        "kitchens": 1,
+        "living_rooms": 0,
+        "area": "258",
+        "area_unit": "ft²"
+      },
+      "blocks": [
+        {
+          "room_id": 170739304,
+          "occupancy": 2,
+          "meal_plan_id": 41,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 389.1736,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 389.1736,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2027-01-13T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/64768746.jpg?k=b0a62a2eb299aaa31553ffcb9887d54cb5ea112e81a7a942a45aa25f88c84921&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/64768746.jpg?k=b0a62a2eb299aaa31553ffcb9887d54cb5ea112e81a7a942a45aa25f88c84921&o="
+    },
+    {
+      "property_id": 1842623,
+      "name": "Hotel V Fizeaustraat",
+      "slug": "v-fizeaustraat",
+      "url": "https://www.booking.com/hotel/nl/v-fizeaustraat.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "Fizeaustraat 2",
+      "city": "Amsterdam",
+      "country_code": "nl",
+      "latitude": 52.345400073286,
+      "longitude": 4.92563683068852,
+      "ufi": -2140479,
+      "display_location": "Oost, Amsterdam",
+      "distance_to_centre": "2.3 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": false,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 8.9,
+      "review_count": 2871,
+      "review_score_word": "Excellent",
+      "star_rating": 4.0,
+      "star_rating_symbol": "STARS",
+      "is_preferred": true,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": true,
+      "sustainability_certifications": [
+        "Green Key (FEE)"
+      ],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": true,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 305.20",
+        "amount": 305.1984,
+        "currency": "EUR",
+        "rounded": "€ 305"
+      },
+      "price_before_discount": {
+        "display": "€ 339.11",
+        "amount": 339.107438016529,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 152.60",
+        "amount": 152.59915,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          },
+          {
+            "count": 2,
+            "type_id": 1,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 2,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 184262301,
+          "occupancy": 2,
+          "meal_plan_id": 1,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 305.1984,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 305.1984,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2027-01-12T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/257044924.jpg?k=230da3ffced37d96e5106bb842937f34072f90a45acf905683452ef23cbe451f&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/257044924.jpg?k=230da3ffced37d96e5106bb842937f34072f90a45acf905683452ef23cbe451f&o="
+    },
+    {
+      "property_id": 10082,
+      "name": "Jan Luyken Amsterdam",
+      "slug": "luyken",
+      "url": "https://www.booking.com/hotel/nl/luyken.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "Jan Luykenstraat 58",
+      "city": "Amsterdam",
+      "country_code": "nl",
+      "latitude": 52.3597614573926,
+      "longitude": 4.88107189536095,
+      "ufi": -2140479,
+      "display_location": "Oud Zuid, Amsterdam",
+      "distance_to_centre": "1 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": false,
+      "public_transport_distance": null,
+      "beach_distance": null,
+      "review_score": 9.0,
+      "review_count": 1769,
+      "review_score_word": "Wonderful",
+      "star_rating": 4.0,
+      "star_rating_symbol": "STARS",
+      "is_preferred": true,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": true,
+      "sustainability_certifications": [
+        "Green Key (FEE)"
+      ],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": false,
+      "no_prepayment": false,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 422",
+        "amount": 421.9985275015,
+        "currency": "EUR",
+        "rounded": "€ 422"
+      },
+      "price_before_discount": {
+        "display": "",
+        "amount": 0.0,
+        "currency": "",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 211",
+        "amount": 210.99926375075,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 1,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 1008215,
+          "occupancy": 2,
+          "meal_plan_id": 1,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 421.9985275015,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 421.9985275015,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": null
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/838970669.jpg?k=4143f26c492d6b2b9ef26dfbe0886f4a307141df23a2b0811b69079fcafc73d8&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/838970669.jpg?k=4143f26c492d6b2b9ef26dfbe0886f4a307141df23a2b0811b69079fcafc73d8&o="
+    },
+    {
+      "property_id": 10627,
+      "name": "Avani Museum Quarter Amsterdam Hotel",
+      "slug": "nhmuseumquarter",
+      "url": "https://www.booking.com/hotel/nl/nhmuseumquarter.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "Hobbemakade 50",
+      "city": "Amsterdam",
+      "country_code": "nl",
+      "latitude": 52.3557710388443,
+      "longitude": 4.88620162010193,
+      "ufi": -2140479,
+      "display_location": "Oud Zuid, Amsterdam",
+      "distance_to_centre": "1.2 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": false,
+      "public_transport_distance": "De Pijp station is within 450 yards",
+      "beach_distance": null,
+      "review_score": 8.9,
+      "review_count": 1885,
+      "review_score_word": "Excellent",
+      "star_rating": 4.0,
+      "star_rating_symbol": "STARS",
+      "is_preferred": true,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": true,
+      "sustainability_certifications": [
+        "Bioscore",
+        "Green Key (FEE)"
+      ],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": true,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 405.82",
+        "amount": 405.8182,
+        "currency": "EUR",
+        "rounded": "€ 406"
+      },
+      "price_before_discount": {
+        "display": "€ 450.91",
+        "amount": 450.909090909091,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 202.91",
+        "amount": 202.9091,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 2,
+            "type_id": 1,
+            "bed_type": null
+          },
+          {
+            "count": 1,
+            "type_id": 2,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 2,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 1062710,
+          "occupancy": 0,
+          "meal_plan_id": 1,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 405.8182,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 405.8182,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2027-01-07T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/563806316.jpg?k=b47453e2308df4c78976d8db2afced9fdd1a2c35a2163bedea4a6328843214bb&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/563806316.jpg?k=b47453e2308df4c78976d8db2afced9fdd1a2c35a2163bedea4a6328843214bb&o="
+    },
+    {
+      "property_id": 6745031,
+      "name": "INNSiDE by Meliá Amsterdam",
+      "slug": "innside-by-melia-amsterdam",
+      "url": "https://www.booking.com/hotel/nl/innside-by-melia-amsterdam.html",
+      "accommodation_type_id": 204,
+      "description": null,
+      "generated_title": null,
+      "address": "40 Eduard van Beinumstraat",
+      "city": "Amsterdam",
+      "country_code": "nl",
+      "latitude": 52.3399845540409,
+      "longitude": 4.87108765145111,
+      "ufi": -2140479,
+      "display_location": "Zuideramstel, Amsterdam",
+      "distance_to_centre": "2.5 miles from downtown",
+      "distance_to_centre_metres": null,
+      "is_centrally_located": false,
+      "public_transport_distance": "Zuid station is within 250 yards",
+      "beach_distance": null,
+      "review_score": 8.9,
+      "review_count": 5323,
+      "review_score_word": "Excellent",
+      "star_rating": 4.0,
+      "star_rating_symbol": "STARS",
+      "is_preferred": true,
+      "is_preferred_plus": false,
+      "is_genius_rate_available": false,
+      "is_newly_opened": false,
+      "is_closed": false,
+      "is_sold_out": false,
+      "sold_out_messages": [],
+      "is_sustainable": true,
+      "sustainability_certifications": [
+        "Ecostars"
+      ],
+      "badges": [],
+      "wishlist_count": 0,
+      "free_cancellation": true,
+      "no_prepayment": true,
+      "pets_allowed_free": false,
+      "meal_plan": "Breakfast included",
+      "charges_info": null,
+      "price": {
+        "display": "€ 319.83",
+        "amount": 319.8347,
+        "currency": "EUR",
+        "rounded": "€ 320"
+      },
+      "price_before_discount": {
+        "display": "€ 355.37",
+        "amount": 355.371900826446,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "price_per_night": {
+        "display": "€ 159.92",
+        "amount": 159.91735,
+        "currency": "EUR",
+        "rounded": null
+      },
+      "room": {
+        "name": null,
+        "unit_types": [],
+        "beds": [
+          {
+            "count": 2,
+            "type_id": 1,
+            "bed_type": null
+          },
+          {
+            "count": 1,
+            "type_id": 6,
+            "bed_type": null
+          }
+        ],
+        "total_beds": 2,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "kitchens": 0,
+        "living_rooms": 0,
+        "area": null,
+        "area_unit": null
+      },
+      "blocks": [
+        {
+          "room_id": 674503105,
+          "occupancy": 2,
+          "meal_plan_id": 1,
+          "meal_plan": "Breakfast included",
+          "price": {
+            "display": null,
+            "amount": 319.8347,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "original_price": {
+            "display": null,
+            "amount": 319.8347,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "free_cancellation_until": "2027-01-13T23:00:00Z"
+        }
+      ],
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/909293705.jpg?k=f5b6e2d07cfbbc12f1c95d355c902bfabc9e88e783084bf2a3fa1990973a6ae1&o=",
+      "thumbnail": "https://cf.bstatic.com/xdata/images/hotel/square240/909293705.jpg?k=f5b6e2d07cfbbc12f1c95d355c902bfabc9e88e783084bf2a3fa1990973a6ae1&o="
+    }
+  ]
+}

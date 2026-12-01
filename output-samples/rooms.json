@@ -1,0 +1,1692 @@
+{
+  "property_id": 11212905,
+  "name": "Radisson Collection Hotel, Roma Antica",
+  "slug": "radisson-collection-roma-antica",
+  "url": "https://www.booking.com/hotel/it/radisson-collection-roma-antica.html",
+  "checkin": "2026-12-31",
+  "checkout": "2027-01-03",
+  "adults": 2,
+  "children": 0,
+  "rooms_requested": 1,
+  "currency": "EUR",
+  "is_sold_out": false,
+  "area_unit": "SQUARE_FEET",
+  "rate_count": 24,
+  "rooms": [
+    {
+      "room_id": 1121290501,
+      "room_type_id": 9,
+      "name": "Collection Room",
+      "description": "Offering free toiletries and bathrobes, this double room includes a private bathroom with a shower, a bidet and a hairdryer. The air-conditioned double room offers a flat-screen TV with satellite channels, soundproof walls, a mini-bar, a tea and coffee maker as well as an inner courtyard view.",
+      "size_m2": 16.0,
+      "floors": [],
+      "bathrooms": 0,
+      "is_smoking": false,
+      "is_bigger_than_average": false,
+      "cribs_free": true,
+      "max_persons": 2,
+      "max_guests": 2,
+      "max_children": 0,
+      "privacy_level": "PRIVACY_LEVEL_1",
+      "bed_options": [
+        {
+          "configuration_id": 1,
+          "beds": [
+            {
+              "count": 2,
+              "type_id": null,
+              "bed_type": "SINGLE_BED"
+            }
+          ]
+        },
+        {
+          "configuration_id": 2,
+          "beds": [
+            {
+              "count": 1,
+              "type_id": null,
+              "bed_type": "LARGE_DOUBLE_BED"
+            }
+          ]
+        }
+      ],
+      "facilities": [
+        {
+          "category": "BATHROOM_PRIVATE",
+          "facilities": [
+            "Free toiletries",
+            "Bathrobe",
+            "Bidet",
+            "Toilet",
+            "Bath or shower",
+            "Towels",
+            "Slippers",
+            "Hairdryer",
+            "Toilet paper"
+          ]
+        },
+        {
+          "category": "VIEW",
+          "facilities": [
+            "Inner courtyard view"
+          ]
+        },
+        {
+          "category": "OTHER",
+          "facilities": [
+            "Air conditioning",
+            "Safety deposit box",
+            "Linens",
+            "Socket near the bed",
+            "Desk",
+            "Soundproofing",
+            "TV",
+            "Telephone",
+            "Ironing facilities",
+            "Satellite channels",
+            "Coffee machine",
+            "Tea/Coffee maker",
+            "Iron",
+            "Heating",
+            "Flat-screen TV",
+            "Minibar",
+            "Wake-up service/Alarm clock",
+            "Wake-up service",
+            "Alarm clock",
+            "Wardrobe or closet",
+            "Upper floors accessible by elevator",
+            "Entire unit wheelchair accessible",
+            "Hand sanitizer"
+          ]
+        }
+      ],
+      "highlights": [
+        "172.0",
+        "Inner courtyard view",
+        "Air conditioning",
+        "Private bathroom",
+        "Flat-screen TV",
+        "Soundproofing",
+        "Coffee machine",
+        "Minibar"
+      ],
+      "photos": [],
+      "rates": [
+        {
+          "block_id": "1121290501_384927375_2_2_0",
+          "room_id": 1121290501,
+          "rate_id": "384927375",
+          "occupancy": 2,
+          "meal_plan_index": 2,
+          "price": {
+            "display": "€ 1,392.55",
+            "amount": 1392.545399999,
+            "currency": "EUR",
+            "rounded": "€ 1,393"
+          },
+          "price_before_discount": {
+            "display": null,
+            "amount": 1547.272672726,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "price_per_night": {
+            "display": "€ 464.18",
+            "amount": 464.181799999667,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "charges_info": "",
+          "info_message": "",
+          "discounts": [
+            {
+              "name": "Genius discount",
+              "description": "Get this Genius member rate if you sign in or join Genius for free.",
+              "item_type": "rate",
+              "amount": 154.727272727,
+              "currency": "EUR"
+            }
+          ],
+          "badges": [
+            "10% off",
+            "Genius reward"
+          ]
+        },
+        {
+          "block_id": "1121290501_410897479_2_2_0",
+          "room_id": 1121290501,
+          "rate_id": "410897479",
+          "occupancy": 2,
+          "meal_plan_index": 2,
+          "price": {
+            "display": "€ 1,525.91",
+            "amount": 1525.9091,
+            "currency": "EUR",
+            "rounded": "€ 1,526"
+          },
+          "price_before_discount": {
+            "display": null,
+            "amount": 1695.454554545,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "price_per_night": {
+            "display": "€ 508.64",
+            "amount": 508.636366666667,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "charges_info": "",
+          "info_message": "",
+          "discounts": [
+            {
+              "name": "Genius discount",
+              "description": "Get this Genius member rate if you sign in or join Genius for free.",
+              "item_type": "rate",
+              "amount": 169.545454545,
+              "currency": "EUR"
+            }
+          ],
+          "badges": [
+            "10% off",
+            "Genius reward"
+          ]
+        },
+        {
+          "block_id": "1121290501_384927375_2_1_0",
+          "room_id": 1121290501,
+          "rate_id": "384927375",
+          "occupancy": 2,
+          "meal_plan_index": 1,
+          "price": {
+            "display": "€ 1,528.04",
+            "amount": 1528.036399999,
+            "currency": "EUR",
+            "rounded": "€ 1,528"
+          },
+          "price_before_discount": {
+            "display": null,
+            "amount": 1697.81821818,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "price_per_night": {
+            "display": "€ 509.35",
+            "amount": 509.345466666333,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "charges_info": "",
+          "info_message": "",
+          "discounts": [
+            {
+              "name": "Genius discount",
+              "description": "Get this Genius member rate if you sign in or join Genius for free.",
+              "item_type": "rate",
+              "amount": 169.781818181,
+              "currency": "EUR"
+            }
+          ],
+          "badges": [
+            "10% off",
+            "Genius reward"
+          ]
+        },
+        {
+          "block_id": "1121290501_410897479_2_1_0",
+          "room_id": 1121290501,
+          "rate_id": "410897479",
+          "occupancy": 2,
+          "meal_plan_index": 1,
+          "price": {
+            "display": "€ 1,661.40",
+            "amount": 1661.4,
+            "currency": "EUR",
+            "rounded": "€ 1,661"
+          },
+          "price_before_discount": {
+            "display": null,
+            "amount": 1845.999999999,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "price_per_night": {
+            "display": "€ 553.80",
+            "amount": 553.8,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "charges_info": "",
+          "info_message": "",
+          "discounts": [
+            {
+              "name": "Genius discount",
+              "description": "Get this Genius member rate if you sign in or join Genius for free.",
+              "item_type": "rate",
+              "amount": 184.599999999,
+              "currency": "EUR"
+            }
+          ],
+          "badges": [
+            "10% off",
+            "Genius reward"
+          ]
+        },
+        {
+          "block_id": "1121290501_384927375_1_1_0",
+          "room_id": 1121290501,
+          "rate_id": "384927375",
+          "occupancy": 1,
+          "meal_plan_index": 1,
+          "price": {
+            "display": "€ 1,460.29",
+            "amount": 1460.290899999,
+            "currency": "EUR",
+            "rounded": "€ 1,460"
+          },
+          "price_before_discount": {
+            "display": null,
+            "amount": 1622.545445453,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "price_per_night": {
+            "display": "€ 486.76",
+            "amount": 486.763633333,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "charges_info": "",
+          "info_message": "",
+          "discounts": [
+            {
+              "name": "Genius discount",
+              "description": "Get this Genius member rate if you sign in or join Genius for free.",
+              "item_type": "rate",
+              "amount": 162.254545454,
+              "currency": "EUR"
+            }
+          ],
+          "badges": [
+            "10% off",
+            "Genius reward"
+          ]
+        },
+        {
+          "block_id": "1121290501_410897479_1_1_0",
+          "room_id": 1121290501,
+          "rate_id": "410897479",
+          "occupancy": 1,
+          "meal_plan_index": 1,
+          "price": {
+            "display": "€ 1,593.65",
+            "amount": 1593.6545,
+            "currency": "EUR",
+            "rounded": "€ 1,594"
+          },
+          "price_before_discount": {
+            "display": null,
+            "amount": 1770.727227272,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "price_per_night": {
+            "display": "€ 531.22",
+            "amount": 531.218166666667,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "charges_info": "",
+          "info_message": "",
+          "discounts": [
+            {
+              "name": "Genius discount",
+              "description": "Get this Genius member rate if you sign in or join Genius for free.",
+              "item_type": "rate",
+              "amount": 177.072727272,
+              "currency": "EUR"
+            }
+          ],
+          "badges": [
+            "10% off",
+            "Genius reward"
+          ]
+        }
+      ]
+    },
+    {
+      "room_id": 1121290502,
+      "room_type_id": 9,
+      "name": "Collection Room with Balcony",
+      "description": "This air-conditioned double room includes a flat-screen TV with satellite channels, a private bathroom as well as a balcony with an inner courtyard view.",
+      "size_m2": 18.0,
+      "floors": [],
+      "bathrooms": 0,
+      "is_smoking": false,
+      "is_bigger_than_average": false,
+      "cribs_free": true,
+      "max_persons": 2,
+      "max_guests": 2,
+      "max_children": 0,
+      "privacy_level": "PRIVACY_LEVEL_1",
+      "bed_options": [
+        {
+          "configuration_id": 1,
+          "beds": [
+            {
+              "count": 2,
+              "type_id": null,
+              "bed_type": "SINGLE_BED"
+            }
+          ]
+        },
+        {
+          "configuration_id": 2,
+          "beds": [
+            {
+              "count": 1,
+              "type_id": null,
+              "bed_type": "EXTRA_LARGE_DOUBLE_BED"
+            }
+          ]
+        }
+      ],
+      "facilities": [
+        {
+          "category": "BATHROOM_PRIVATE",
+          "facilities": [
+            "Free toiletries",
+            "Bathrobe",
+            "Bidet",
+            "Toilet",
+            "Bath or shower",
+            "Towels",
+            "Slippers",
+            "Hairdryer",
+            "Toilet paper"
+          ]
+        },
+        {
+          "category": "VIEW",
+          "facilities": [
+            "Inner courtyard view"
+          ]
+        },
+        {
+          "category": "OTHER",
+          "facilities": [
+            "Balcony",
+            "Air conditioning",
+            "Safety deposit box",
+            "Linens",
+            "Socket near the bed",
+            "Desk",
+            "Soundproofing",
+            "TV",
+            "Telephone",
+            "Ironing facilities",
+            "Satellite channels",
+            "Coffee machine",
+            "Tea/Coffee maker",
+            "Iron",
+            "Heating",
+            "Flat-screen TV",
+            "Minibar",
+            "Wake-up service/Alarm clock",
+            "Wake-up service",
+            "Alarm clock",
+            "Wardrobe or closet",
+            "Upper floors accessible by elevator",
+            "Hand sanitizer"
+          ]
+        }
+      ],
+      "highlights": [
+        "194.0",
+        "Balcony",
+        "Inner courtyard view",
+        "Air conditioning",
+        "Private bathroom",
+        "Flat-screen TV",
+        "Soundproofing",
+        "Coffee machine",
+        "Minibar"
+      ],
+      "photos": [],
+      "rates": [
+        {
+          "block_id": "1121290502_384927375_2_2_0",
+          "room_id": 1121290502,
+          "rate_id": "384927375",
+          "occupancy": 2,
+          "meal_plan_index": 2,
+          "price": {
+            "display": "€ 1,505.45",
+            "amount": 1505.4545,
+            "currency": "EUR",
+            "rounded": "€ 1,505"
+          },
+          "price_before_discount": {
+            "display": null,
+            "amount": 1672.727227272,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "price_per_night": {
+            "display": "€ 501.82",
+            "amount": 501.818166666667,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "charges_info": "",
+          "info_message": "",
+          "discounts": [
+            {
+              "name": "Genius discount",
+              "description": "Get this Genius member rate if you sign in or join Genius for free.",
+              "item_type": "rate",
+              "amount": 167.272727272,
+              "currency": "EUR"
+            }
+          ],
+          "badges": [
+            "10% off",
+            "Genius reward"
+          ]
+        },
+        {
+          "block_id": "1121290502_384927375_2_1_0",
+          "room_id": 1121290502,
+          "rate_id": "384927375",
+          "occupancy": 2,
+          "meal_plan_index": 1,
+          "price": {
+            "display": "€ 1,640.95",
+            "amount": 1640.9454,
+            "currency": "EUR",
+            "rounded": "€ 1,641"
+          },
+          "price_before_discount": {
+            "display": null,
+            "amount": 1823.272672727,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "price_per_night": {
+            "display": "€ 546.98",
+            "amount": 546.9818,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "charges_info": "",
+          "info_message": "",
+          "discounts": [
+            {
+              "name": "Genius discount",
+              "description": "Get this Genius member rate if you sign in or join Genius for free.",
+              "item_type": "rate",
+              "amount": 182.327272727,
+              "currency": "EUR"
+            }
+          ],
+          "badges": [
+            "10% off",
+            "Genius reward"
+          ]
+        },
+        {
+          "block_id": "1121290502_410897479_2_2_0",
+          "room_id": 1121290502,
+          "rate_id": "410897479",
+          "occupancy": 2,
+          "meal_plan_index": 2,
+          "price": {
+            "display": "€ 1,648.64",
+            "amount": 1648.6364,
+            "currency": "EUR",
+            "rounded": "€ 1,649"
+          },
+          "price_before_discount": {
+            "display": null,
+            "amount": 1831.818218181,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "price_per_night": {
+            "display": "€ 549.55",
+            "amount": 549.545466666667,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "charges_info": "",
+          "info_message": "",
+          "discounts": [
+            {
+              "name": "Genius discount",
+              "description": "Get this Genius member rate if you sign in or join Genius for free.",
+              "item_type": "rate",
+              "amount": 183.181818181,
+              "currency": "EUR"
+            }
+          ],
+          "badges": [
+            "10% off",
+            "Genius reward"
+          ]
+        },
+        {
+          "block_id": "1121290502_410897479_2_1_0",
+          "room_id": 1121290502,
+          "rate_id": "410897479",
+          "occupancy": 2,
+          "meal_plan_index": 1,
+          "price": {
+            "display": "€ 1,784.13",
+            "amount": 1784.1273,
+            "currency": "EUR",
+            "rounded": "€ 1,784"
+          },
+          "price_before_discount": {
+            "display": null,
+            "amount": 1982.363663636,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "price_per_night": {
+            "display": "€ 594.71",
+            "amount": 594.7091,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "charges_info": "",
+          "info_message": "",
+          "discounts": [
+            {
+              "name": "Genius discount",
+              "description": "Get this Genius member rate if you sign in or join Genius for free.",
+              "item_type": "rate",
+              "amount": 198.236363636,
+              "currency": "EUR"
+            }
+          ],
+          "badges": [
+            "10% off",
+            "Genius reward"
+          ]
+        },
+        {
+          "block_id": "1121290502_384927375_1_1_0",
+          "room_id": 1121290502,
+          "rate_id": "384927375",
+          "occupancy": 1,
+          "meal_plan_index": 1,
+          "price": {
+            "display": "€ 1,573.20",
+            "amount": 1573.2,
+            "currency": "EUR",
+            "rounded": "€ 1,573"
+          },
+          "price_before_discount": {
+            "display": null,
+            "amount": 1748.0,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "price_per_night": {
+            "display": "€ 524.40",
+            "amount": 524.4,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "charges_info": "",
+          "info_message": "",
+          "discounts": [
+            {
+              "name": "Genius discount",
+              "description": "Get this Genius member rate if you sign in or join Genius for free.",
+              "item_type": "rate",
+              "amount": 174.8,
+              "currency": "EUR"
+            }
+          ],
+          "badges": [
+            "10% off",
+            "Genius reward"
+          ]
+        },
+        {
+          "block_id": "1121290502_410897479_1_1_0",
+          "room_id": 1121290502,
+          "rate_id": "410897479",
+          "occupancy": 1,
+          "meal_plan_index": 1,
+          "price": {
+            "display": "€ 1,716.38",
+            "amount": 1716.3818,
+            "currency": "EUR",
+            "rounded": "€ 1,716"
+          },
+          "price_before_discount": {
+            "display": null,
+            "amount": 1907.090890909,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "price_per_night": {
+            "display": "€ 572.13",
+            "amount": 572.127266666667,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "charges_info": "",
+          "info_message": "",
+          "discounts": [
+            {
+              "name": "Genius discount",
+              "description": "Get this Genius member rate if you sign in or join Genius for free.",
+              "item_type": "rate",
+              "amount": 190.709090909,
+              "currency": "EUR"
+            }
+          ],
+          "badges": [
+            "10% off",
+            "Genius reward"
+          ]
+        }
+      ]
+    },
+    {
+      "room_id": 1121290503,
+      "room_type_id": 9,
+      "name": "Collection Room with Courtyard View",
+      "description": "Providing free toiletries and bathrobes, this double room includes a private bathroom with a shower, a bidet and a hairdryer. The air-conditioned double room provides a flat-screen TV with satellite channels, soundproof walls, a mini-bar, a tea and coffee maker as well as an inner courtyard view.",
+      "size_m2": 17.0,
+      "floors": [],
+      "bathrooms": 0,
+      "is_smoking": false,
+      "is_bigger_than_average": false,
+      "cribs_free": true,
+      "max_persons": 2,
+      "max_guests": 2,
+      "max_children": 0,
+      "privacy_level": "PRIVACY_LEVEL_1",
+      "bed_options": [
+        {
+          "configuration_id": 1,
+          "beds": [
+            {
+              "count": 2,
+              "type_id": null,
+              "bed_type": "SINGLE_BED"
+            }
+          ]
+        },
+        {
+          "configuration_id": 2,
+          "beds": [
+            {
+              "count": 1,
+              "type_id": null,
+              "bed_type": "EXTRA_LARGE_DOUBLE_BED"
+            }
+          ]
+        }
+      ],
+      "facilities": [
+        {
+          "category": "BATHROOM_PRIVATE",
+          "facilities": [
+            "Free toiletries",
+            "Bathrobe",
+            "Bidet",
+            "Toilet",
+            "Bath or shower",
+            "Towels",
+            "Slippers",
+            "Hairdryer",
+            "Toilet paper"
+          ]
+        },
+        {
+          "category": "VIEW",
+          "facilities": [
+            "Inner courtyard view"
+          ]
+        },
+        {
+          "category": "OTHER",
+          "facilities": [
+            "Air conditioning",
+            "Safety deposit box",
+            "Linens",
+            "Socket near the bed",
+            "Desk",
+            "Soundproofing",
+            "TV",
+            "Telephone",
+            "Ironing facilities",
+            "Satellite channels",
+            "Coffee machine",
+            "Tea/Coffee maker",
+            "Iron",
+            "Heating",
+            "Flat-screen TV",
+            "Minibar",
+            "Wake-up service/Alarm clock",
+            "Wake-up service",
+            "Alarm clock",
+            "Wardrobe or closet",
+            "Upper floors accessible by elevator",
+            "Hand sanitizer"
+          ]
+        }
+      ],
+      "highlights": [
+        "183.0",
+        "Inner courtyard view",
+        "Air conditioning",
+        "Private bathroom",
+        "Flat-screen TV",
+        "Soundproofing",
+        "Coffee machine",
+        "Minibar"
+      ],
+      "photos": [],
+      "rates": []
+    },
+    {
+      "room_id": 1121290504,
+      "room_type_id": 9,
+      "name": "Collection Premium - Corner Room",
+      "description": "Offering free toiletries and bathrobes, this double room includes a private bathroom with a shower, a bidet and a hairdryer. The spacious air-conditioned double room offers a flat-screen TV with satellite channels, soundproof walls, a mini-bar, a tea and coffee maker as well as city views. The unit has 1 bed.",
+      "size_m2": 26.0,
+      "floors": [],
+      "bathrooms": 0,
+      "is_smoking": false,
+      "is_bigger_than_average": false,
+      "cribs_free": true,
+      "max_persons": 2,
+      "max_guests": 2,
+      "max_children": 0,
+      "privacy_level": "PRIVACY_LEVEL_1",
+      "bed_options": [
+        {
+          "configuration_id": 1,
+          "beds": [
+            {
+              "count": 1,
+              "type_id": null,
+              "bed_type": "LARGE_DOUBLE_BED"
+            }
+          ]
+        }
+      ],
+      "facilities": [
+        {
+          "category": "BATHROOM_PRIVATE",
+          "facilities": [
+            "Free toiletries",
+            "Bathrobe",
+            "Bidet",
+            "Toilet",
+            "Bath or shower",
+            "Towels",
+            "Slippers",
+            "Hairdryer",
+            "Toilet paper"
+          ]
+        },
+        {
+          "category": "VIEW",
+          "facilities": [
+            "City view"
+          ]
+        },
+        {
+          "category": "OTHER",
+          "facilities": [
+            "Air conditioning",
+            "Safety deposit box",
+            "Linens",
+            "Socket near the bed",
+            "Desk",
+            "Soundproofing",
+            "TV",
+            "Telephone",
+            "Ironing facilities",
+            "Satellite channels",
+            "Coffee machine",
+            "Tea/Coffee maker",
+            "Iron",
+            "Heating",
+            "Flat-screen TV",
+            "Minibar",
+            "Wake-up service/Alarm clock",
+            "Wake-up service",
+            "Alarm clock",
+            "Wardrobe or closet",
+            "Upper floors accessible by elevator",
+            "Hand sanitizer"
+          ]
+        }
+      ],
+      "highlights": [
+        "280.0",
+        "City view",
+        "Air conditioning",
+        "Private bathroom",
+        "Flat-screen TV",
+        "Soundproofing",
+        "Coffee machine",
+        "Minibar"
+      ],
+      "photos": [],
+      "rates": []
+    },
+    {
+      "room_id": 1121290505,
+      "room_type_id": 9,
+      "name": "Panoramic Room with City View and Terrace",
+      "description": "This air-conditioned double room is consisted of of a flat-screen TV with satellite channels, a private bathroom as well as a terrace with city views. The unit has 1 bed.",
+      "size_m2": 25.0,
+      "floors": [],
+      "bathrooms": 0,
+      "is_smoking": false,
+      "is_bigger_than_average": false,
+      "cribs_free": true,
+      "max_persons": 2,
+      "max_guests": 2,
+      "max_children": 0,
+      "privacy_level": "PRIVACY_LEVEL_1",
+      "bed_options": [
+        {
+          "configuration_id": 1,
+          "beds": [
+            {
+              "count": 1,
+              "type_id": null,
+              "bed_type": "LARGE_DOUBLE_BED"
+            }
+          ]
+        }
+      ],
+      "facilities": [
+        {
+          "category": "BATHROOM_PRIVATE",
+          "facilities": [
+            "Free toiletries",
+            "Bathrobe",
+            "Bidet",
+            "Toilet",
+            "Bath or shower",
+            "Towels",
+            "Slippers",
+            "Hairdryer",
+            "Toilet paper"
+          ]
+        },
+        {
+          "category": "VIEW",
+          "facilities": [
+            "Landmark view",
+            "City view"
+          ]
+        },
+        {
+          "category": "OTHER",
+          "facilities": [
+            "Balcony",
+            "Terrace",
+            "Air conditioning",
+            "Safety deposit box",
+            "Linens",
+            "Socket near the bed",
+            "Desk",
+            "Soundproofing",
+            "TV",
+            "Telephone",
+            "Ironing facilities",
+            "Satellite channels",
+            "Coffee machine",
+            "Tea/Coffee maker",
+            "Iron",
+            "Heating",
+            "Flat-screen TV",
+            "Minibar",
+            "Wake-up service/Alarm clock",
+            "Wake-up service",
+            "Alarm clock",
+            "Wardrobe or closet",
+            "Upper floors accessible by elevator",
+            "Entire unit wheelchair accessible",
+            "Hand sanitizer"
+          ]
+        }
+      ],
+      "highlights": [
+        "269.0",
+        "Balcony",
+        "Landmark view",
+        "City view",
+        "Air conditioning",
+        "Private bathroom",
+        "Flat-screen TV",
+        "Soundproofing",
+        "Terrace",
+        "Coffee machine",
+        "Minibar"
+      ],
+      "photos": [],
+      "rates": []
+    },
+    {
+      "room_id": 1121290506,
+      "room_type_id": 9,
+      "name": "Collection Superior Room",
+      "description": "Featuring free toiletries and bathrobes, this double room includes a private bathroom with a shower, a bidet and a hairdryer. The air-conditioned double room features a flat-screen TV with satellite channels, soundproof walls, a mini-bar, a tea and coffee maker as well as city views. The unit has 1 bed.",
+      "size_m2": 20.0,
+      "floors": [],
+      "bathrooms": 0,
+      "is_smoking": false,
+      "is_bigger_than_average": false,
+      "cribs_free": true,
+      "max_persons": 2,
+      "max_guests": 2,
+      "max_children": 0,
+      "privacy_level": "PRIVACY_LEVEL_1",
+      "bed_options": [
+        {
+          "configuration_id": 1,
+          "beds": [
+            {
+              "count": 1,
+              "type_id": null,
+              "bed_type": "LARGE_DOUBLE_BED"
+            }
+          ]
+        }
+      ],
+      "facilities": [
+        {
+          "category": "BATHROOM_PRIVATE",
+          "facilities": [
+            "Free toiletries",
+            "Bathrobe",
+            "Bidet",
+            "Toilet",
+            "Bath or shower",
+            "Towels",
+            "Slippers",
+            "Hairdryer",
+            "Toilet paper"
+          ]
+        },
+        {
+          "category": "VIEW",
+          "facilities": [
+            "City view"
+          ]
+        },
+        {
+          "category": "OTHER",
+          "facilities": [
+            "Air conditioning",
+            "Safety deposit box",
+            "Linens",
+            "Socket near the bed",
+            "Desk",
+            "Soundproofing",
+            "TV",
+            "Telephone",
+            "Ironing facilities",
+            "Satellite channels",
+            "Coffee machine",
+            "Tea/Coffee maker",
+            "Iron",
+            "Heating",
+            "Flat-screen TV",
+            "Minibar",
+            "Wake-up service/Alarm clock",
+            "Wake-up service",
+            "Alarm clock",
+            "Wardrobe or closet",
+            "Upper floors accessible by elevator",
+            "Hand sanitizer"
+          ]
+        }
+      ],
+      "highlights": [
+        "215.0",
+        "City view",
+        "Air conditioning",
+        "Private bathroom",
+        "Flat-screen TV",
+        "Soundproofing",
+        "Coffee machine",
+        "Minibar"
+      ],
+      "photos": [],
+      "rates": [
+        {
+          "block_id": "1121290506_384927375_2_2_0",
+          "room_id": 1121290506,
+          "rate_id": "384927375",
+          "occupancy": 2,
+          "meal_plan_index": 2,
+          "price": {
+            "display": "€ 1,602.82",
+            "amount": 1602.818199999,
+            "currency": "EUR",
+            "rounded": "€ 1,603"
+          },
+          "price_before_discount": {
+            "display": null,
+            "amount": 1780.909109089,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "price_per_night": {
+            "display": "€ 534.27",
+            "amount": 534.272733333,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "charges_info": "",
+          "info_message": "",
+          "discounts": [
+            {
+              "name": "Genius discount",
+              "description": "Get this Genius member rate if you sign in or join Genius for free.",
+              "item_type": "rate",
+              "amount": 178.09090909,
+              "currency": "EUR"
+            }
+          ],
+          "badges": [
+            "10% off",
+            "Genius reward"
+          ]
+        },
+        {
+          "block_id": "1121290506_384927375_2_1_0",
+          "room_id": 1121290506,
+          "rate_id": "384927375",
+          "occupancy": 2,
+          "meal_plan_index": 1,
+          "price": {
+            "display": "€ 1,738.31",
+            "amount": 1738.309099999,
+            "currency": "EUR",
+            "rounded": "€ 1,738"
+          },
+          "price_before_discount": {
+            "display": null,
+            "amount": 1931.454554544,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "price_per_night": {
+            "display": "€ 579.44",
+            "amount": 579.436366666333,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "charges_info": "",
+          "info_message": "",
+          "discounts": [
+            {
+              "name": "Genius discount",
+              "description": "Get this Genius member rate if you sign in or join Genius for free.",
+              "item_type": "rate",
+              "amount": 193.145454545,
+              "currency": "EUR"
+            }
+          ],
+          "badges": [
+            "10% off",
+            "Genius reward"
+          ]
+        },
+        {
+          "block_id": "1121290506_410897479_2_2_0",
+          "room_id": 1121290506,
+          "rate_id": "410897479",
+          "occupancy": 2,
+          "meal_plan_index": 2,
+          "price": {
+            "display": "€ 1,755",
+            "amount": 1755.0,
+            "currency": "EUR",
+            "rounded": "€ 1,755"
+          },
+          "price_before_discount": {
+            "display": null,
+            "amount": 1950.0,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "price_per_night": {
+            "display": "€ 585",
+            "amount": 585.0,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "charges_info": "",
+          "info_message": "",
+          "discounts": [
+            {
+              "name": "Genius discount",
+              "description": "Get this Genius member rate if you sign in or join Genius for free.",
+              "item_type": "rate",
+              "amount": 195.0,
+              "currency": "EUR"
+            }
+          ],
+          "badges": [
+            "10% off",
+            "Genius reward"
+          ]
+        },
+        {
+          "block_id": "1121290506_410897479_2_1_0",
+          "room_id": 1121290506,
+          "rate_id": "410897479",
+          "occupancy": 2,
+          "meal_plan_index": 1,
+          "price": {
+            "display": "€ 1,890.49",
+            "amount": 1890.4909,
+            "currency": "EUR",
+            "rounded": "€ 1,890"
+          },
+          "price_before_discount": {
+            "display": null,
+            "amount": 2100.545445454,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "price_per_night": {
+            "display": "€ 630.16",
+            "amount": 630.163633333333,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "charges_info": "",
+          "info_message": "",
+          "discounts": [
+            {
+              "name": "Genius discount",
+              "description": "Get this Genius member rate if you sign in or join Genius for free.",
+              "item_type": "rate",
+              "amount": 210.054545454,
+              "currency": "EUR"
+            }
+          ],
+          "badges": [
+            "10% off",
+            "Genius reward"
+          ]
+        },
+        {
+          "block_id": "1121290506_384927375_1_1_0",
+          "room_id": 1121290506,
+          "rate_id": "384927375",
+          "occupancy": 1,
+          "meal_plan_index": 1,
+          "price": {
+            "display": "€ 1,670.56",
+            "amount": 1670.563599999,
+            "currency": "EUR",
+            "rounded": "€ 1,671"
+          },
+          "price_before_discount": {
+            "display": null,
+            "amount": 1856.181781817,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "price_per_night": {
+            "display": "€ 556.85",
+            "amount": 556.854533333,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "charges_info": "",
+          "info_message": "",
+          "discounts": [
+            {
+              "name": "Genius discount",
+              "description": "Get this Genius member rate if you sign in or join Genius for free.",
+              "item_type": "rate",
+              "amount": 185.618181818,
+              "currency": "EUR"
+            }
+          ],
+          "badges": [
+            "10% off",
+            "Genius reward"
+          ]
+        },
+        {
+          "block_id": "1121290506_410897479_1_1_0",
+          "room_id": 1121290506,
+          "rate_id": "410897479",
+          "occupancy": 1,
+          "meal_plan_index": 1,
+          "price": {
+            "display": "€ 1,822.75",
+            "amount": 1822.7454,
+            "currency": "EUR",
+            "rounded": "€ 1,823"
+          },
+          "price_before_discount": {
+            "display": null,
+            "amount": 2025.272672727,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "price_per_night": {
+            "display": "€ 607.58",
+            "amount": 607.5818,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "charges_info": "",
+          "info_message": "",
+          "discounts": [
+            {
+              "name": "Genius discount",
+              "description": "Get this Genius member rate if you sign in or join Genius for free.",
+              "item_type": "rate",
+              "amount": 202.527272727,
+              "currency": "EUR"
+            }
+          ],
+          "badges": [
+            "10% off",
+            "Genius reward"
+          ]
+        }
+      ]
+    },
+    {
+      "room_id": 1121290507,
+      "room_type_id": 5,
+      "name": "Junior Suite with Terrace and City View",
+      "description": "The air-conditioned suite features 1 bedroom and 1 bathroom with a shower and a bidet. Featuring a terrace with city views, this suite also provides soundproof walls and a flat-screen TV with satellite channels. The unit offers 1 bed.",
+      "size_m2": 25.0,
+      "floors": [],
+      "bathrooms": 1,
+      "is_smoking": false,
+      "is_bigger_than_average": false,
+      "cribs_free": true,
+      "max_persons": 2,
+      "max_guests": 2,
+      "max_children": 0,
+      "privacy_level": "PRIVACY_LEVEL_1",
+      "bed_options": [],
+      "facilities": [
+        {
+          "category": "BATHROOM_PRIVATE",
+          "facilities": [
+            "Free toiletries",
+            "Bathrobe",
+            "Bidet",
+            "Toilet",
+            "Bath or shower",
+            "Towels",
+            "Slippers",
+            "Hairdryer",
+            "Toilet paper"
+          ]
+        },
+        {
+          "category": "VIEW",
+          "facilities": [
+            "City view"
+          ]
+        },
+        {
+          "category": "OTHER",
+          "facilities": [
+            "Balcony",
+            "Terrace",
+            "Air conditioning",
+            "Safety deposit box",
+            "Linens",
+            "Socket near the bed",
+            "Desk",
+            "Soundproofing",
+            "TV",
+            "Telephone",
+            "Ironing facilities",
+            "Satellite channels",
+            "Coffee machine",
+            "Tea/Coffee maker",
+            "Iron",
+            "Heating",
+            "Flat-screen TV",
+            "Minibar",
+            "Wake-up service/Alarm clock",
+            "Outdoor furniture",
+            "Outdoor dining area",
+            "Wake-up service",
+            "Alarm clock",
+            "Wardrobe or closet",
+            "Upper floors accessible by elevator",
+            "Hand sanitizer"
+          ]
+        }
+      ],
+      "highlights": [
+        "269.0",
+        "Balcony",
+        "City view",
+        "Air conditioning",
+        "Private bathroom",
+        "Flat-screen TV",
+        "Soundproofing",
+        "Terrace",
+        "Coffee machine",
+        "Minibar"
+      ],
+      "photos": [],
+      "rates": [
+        {
+          "block_id": "1121290507_384927375_2_2_0",
+          "room_id": 1121290507,
+          "rate_id": "384927375",
+          "occupancy": 2,
+          "meal_plan_index": 2,
+          "price": {
+            "display": "€ 3,279.27",
+            "amount": 3279.272699999,
+            "currency": "EUR",
+            "rounded": "€ 3,279"
+          },
+          "price_before_discount": {
+            "display": null,
+            "amount": 3643.636336362,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "price_per_night": {
+            "display": "€ 1,093.09",
+            "amount": 1093.09089999967,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "charges_info": "",
+          "info_message": "",
+          "discounts": [
+            {
+              "name": "Genius discount",
+              "description": "Get this Genius member rate if you sign in or join Genius for free.",
+              "item_type": "rate",
+              "amount": 364.363636363,
+              "currency": "EUR"
+            }
+          ],
+          "badges": [
+            "10% off",
+            "Genius reward"
+          ]
+        },
+        {
+          "block_id": "1121290507_384927375_2_1_0",
+          "room_id": 1121290507,
+          "rate_id": "384927375",
+          "occupancy": 2,
+          "meal_plan_index": 1,
+          "price": {
+            "display": "€ 3,414.76",
+            "amount": 3414.7636,
+            "currency": "EUR",
+            "rounded": "€ 3,415"
+          },
+          "price_before_discount": {
+            "display": null,
+            "amount": 3794.181781818,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "price_per_night": {
+            "display": "€ 1,138.25",
+            "amount": 1138.25453333333,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "charges_info": "",
+          "info_message": "",
+          "discounts": [
+            {
+              "name": "Genius discount",
+              "description": "Get this Genius member rate if you sign in or join Genius for free.",
+              "item_type": "rate",
+              "amount": 379.418181818,
+              "currency": "EUR"
+            }
+          ],
+          "badges": [
+            "10% off",
+            "Genius reward"
+          ]
+        },
+        {
+          "block_id": "1121290507_410897479_2_2_0",
+          "room_id": 1121290507,
+          "rate_id": "410897479",
+          "occupancy": 2,
+          "meal_plan_index": 2,
+          "price": {
+            "display": "€ 3,452.73",
+            "amount": 3452.7273,
+            "currency": "EUR",
+            "rounded": "€ 3,453"
+          },
+          "price_before_discount": {
+            "display": null,
+            "amount": 3836.363663636,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "price_per_night": {
+            "display": "€ 1,150.91",
+            "amount": 1150.9091,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "charges_info": "",
+          "info_message": "",
+          "discounts": [
+            {
+              "name": "Genius discount",
+              "description": "Get this Genius member rate if you sign in or join Genius for free.",
+              "item_type": "rate",
+              "amount": 383.636363636,
+              "currency": "EUR"
+            }
+          ],
+          "badges": [
+            "10% off",
+            "Genius reward"
+          ]
+        },
+        {
+          "block_id": "1121290507_410897479_2_1_0",
+          "room_id": 1121290507,
+          "rate_id": "410897479",
+          "occupancy": 2,
+          "meal_plan_index": 1,
+          "price": {
+            "display": "€ 3,588.22",
+            "amount": 3588.218199999,
+            "currency": "EUR",
+            "rounded": "€ 3,588"
+          },
+          "price_before_discount": {
+            "display": null,
+            "amount": 3986.909109089,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "price_per_night": {
+            "display": "€ 1,196.07",
+            "amount": 1196.072733333,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "charges_info": "",
+          "info_message": "",
+          "discounts": [
+            {
+              "name": "Genius discount",
+              "description": "Get this Genius member rate if you sign in or join Genius for free.",
+              "item_type": "rate",
+              "amount": 398.69090909,
+              "currency": "EUR"
+            }
+          ],
+          "badges": [
+            "10% off",
+            "Genius reward"
+          ]
+        },
+        {
+          "block_id": "1121290507_384927375_1_1_0",
+          "room_id": 1121290507,
+          "rate_id": "384927375",
+          "occupancy": 1,
+          "meal_plan_index": 1,
+          "price": {
+            "display": "€ 3,347.02",
+            "amount": 3347.018199999,
+            "currency": "EUR",
+            "rounded": "€ 3,347"
+          },
+          "price_before_discount": {
+            "display": null,
+            "amount": 3718.909109089,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "price_per_night": {
+            "display": "€ 1,115.67",
+            "amount": 1115.672733333,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "charges_info": "",
+          "info_message": "",
+          "discounts": [
+            {
+              "name": "Genius discount",
+              "description": "Get this Genius member rate if you sign in or join Genius for free.",
+              "item_type": "rate",
+              "amount": 371.89090909,
+              "currency": "EUR"
+            }
+          ],
+          "badges": [
+            "10% off",
+            "Genius reward"
+          ]
+        },
+        {
+          "block_id": "1121290507_410897479_1_1_0",
+          "room_id": 1121290507,
+          "rate_id": "410897479",
+          "occupancy": 1,
+          "meal_plan_index": 1,
+          "price": {
+            "display": "€ 3,520.47",
+            "amount": 3520.472699999,
+            "currency": "EUR",
+            "rounded": "€ 3,520"
+          },
+          "price_before_discount": {
+            "display": null,
+            "amount": 3911.636336362,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "price_per_night": {
+            "display": "€ 1,173.49",
+            "amount": 1173.49089999967,
+            "currency": "EUR",
+            "rounded": null
+          },
+          "charges_info": "",
+          "info_message": "",
+          "discounts": [
+            {
+              "name": "Genius discount",
+              "description": "Get this Genius member rate if you sign in or join Genius for free.",
+              "item_type": "rate",
+              "amount": 391.163636363,
+              "currency": "EUR"
+            }
+          ],
+          "badges": [
+            "10% off",
+            "Genius reward"
+          ]
+        }
+      ]
+    }
+  ],
+  "meal_plans": [
+    {
+      "meal_plan_id": 1,
+      "name": "BREAKFAST",
+      "meal_type": "BREAKFAST",
+      "breakfast_included": true,
+      "breakfast_price": null,
+      "lunch_included": null,
+      "lunch_price": null,
+      "dinner_included": null,
+      "dinner_price": null
+    },
+    {
+      "meal_plan_id": 2,
+      "name": "BREAKFAST_EXCLUDED",
+      "meal_type": "NONE",
+      "breakfast_included": false,
+      "breakfast_price": "€ 38",
+      "lunch_included": null,
+      "lunch_price": null,
+      "dinner_included": null,
+      "dinner_price": null
+    }
+  ],
+  "child_and_bed_policy": {
+    "children_allowed": true,
+    "min_children_age": 0,
+    "cribs_allowed": true,
+    "extra_beds_allowed": false,
+    "cribs_guaranteed": false,
+    "rules": [
+      {
+        "rule_id": "59844821",
+        "age_from": 0,
+        "age_to": 12,
+        "rule_type": "EXISTING_BED",
+        "price_type": "FREE",
+        "price_mode": "PER_NIGHT",
+        "price": "0.0",
+        "localized_price": "€ 0"
+      },
+      {
+        "rule_id": "59844822",
+        "age_from": 0,
+        "age_to": 2,
+        "rule_type": "CRIB",
+        "price_type": "FREE",
+        "price_mode": "PER_NIGHT",
+        "price": "0.0",
+        "localized_price": "€ 0"
+      }
+    ]
+  }
+}
