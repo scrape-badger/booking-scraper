@@ -3,15 +3,15 @@
   "name": "Radisson Collection Hotel, Roma Antica",
   "slug": "radisson-collection-roma-antica",
   "url": "https://www.booking.com/hotel/it/radisson-collection-roma-antica.html",
-  "checkin": "2026-12-31",
-  "checkout": "2027-01-03",
+  "checkin": "2027-01-01",
+  "checkout": "2027-01-04",
   "adults": 2,
   "children": 0,
   "rooms_requested": 1,
   "currency": "EUR",
   "is_sold_out": false,
   "area_unit": "SQUARE_FEET",
-  "rate_count": 24,
+  "rate_count": 20,
   "rooms": [
     {
       "room_id": 1121290501,
@@ -113,26 +113,26 @@
       "photos": [],
       "rates": [
         {
-          "block_id": "1121290501_384927375_2_2_0",
+          "block_id": "1121290501_384927375_2_1_0",
           "room_id": 1121290501,
           "rate_id": "384927375",
           "occupancy": 2,
-          "meal_plan_index": 2,
+          "meal_plan_index": 1,
           "price": {
-            "display": "€ 1,392.55",
-            "amount": 1392.545399999,
+            "display": "€ 1,067.53",
+            "amount": 1067.527299999,
             "currency": "EUR",
-            "rounded": "€ 1,393"
+            "rounded": "€ 1,068"
           },
           "price_before_discount": {
             "display": null,
-            "amount": 1547.272672726,
+            "amount": 1186.145481817,
             "currency": "EUR",
             "rounded": null
           },
           "price_per_night": {
-            "display": "€ 464.18",
-            "amount": 464.181799999667,
+            "display": "€ 355.84",
+            "amount": 355.842433333,
             "currency": "EUR",
             "rounded": null
           },
@@ -143,7 +143,7 @@
               "name": "Genius discount",
               "description": "Get this Genius member rate if you sign in or join Genius for free.",
               "item_type": "rate",
-              "amount": 154.727272727,
+              "amount": 118.618181818,
               "currency": "EUR"
             }
           ],
@@ -159,20 +159,20 @@
           "occupancy": 2,
           "meal_plan_index": 2,
           "price": {
-            "display": "€ 1,525.91",
-            "amount": 1525.9091,
+            "display": "€ 1,260",
+            "amount": 1260.0,
             "currency": "EUR",
-            "rounded": "€ 1,526"
+            "rounded": "€ 1,260"
           },
           "price_before_discount": {
             "display": null,
-            "amount": 1695.454554545,
+            "amount": 1400.0,
             "currency": "EUR",
             "rounded": null
           },
           "price_per_night": {
-            "display": "€ 508.64",
-            "amount": 508.636366666667,
+            "display": "€ 420",
+            "amount": 420.0,
             "currency": "EUR",
             "rounded": null
           },
@@ -183,47 +183,7 @@
               "name": "Genius discount",
               "description": "Get this Genius member rate if you sign in or join Genius for free.",
               "item_type": "rate",
-              "amount": 169.545454545,
-              "currency": "EUR"
-            }
-          ],
-          "badges": [
-            "10% off",
-            "Genius reward"
-          ]
-        },
-        {
-          "block_id": "1121290501_384927375_2_1_0",
-          "room_id": 1121290501,
-          "rate_id": "384927375",
-          "occupancy": 2,
-          "meal_plan_index": 1,
-          "price": {
-            "display": "€ 1,528.04",
-            "amount": 1528.036399999,
-            "currency": "EUR",
-            "rounded": "€ 1,528"
-          },
-          "price_before_discount": {
-            "display": null,
-            "amount": 1697.81821818,
-            "currency": "EUR",
-            "rounded": null
-          },
-          "price_per_night": {
-            "display": "€ 509.35",
-            "amount": 509.345466666333,
-            "currency": "EUR",
-            "rounded": null
-          },
-          "charges_info": "",
-          "info_message": "",
-          "discounts": [
-            {
-              "name": "Genius discount",
-              "description": "Get this Genius member rate if you sign in or join Genius for free.",
-              "item_type": "rate",
-              "amount": 169.781818181,
+              "amount": 140.0,
               "currency": "EUR"
             }
           ],
@@ -239,20 +199,20 @@
           "occupancy": 2,
           "meal_plan_index": 1,
           "price": {
-            "display": "€ 1,661.40",
-            "amount": 1661.4,
+            "display": "€ 1,395.49",
+            "amount": 1395.4909,
             "currency": "EUR",
-            "rounded": "€ 1,661"
+            "rounded": "€ 1,395"
           },
           "price_before_discount": {
             "display": null,
-            "amount": 1845.999999999,
+            "amount": 1550.545445454,
             "currency": "EUR",
             "rounded": null
           },
           "price_per_night": {
-            "display": "€ 553.80",
-            "amount": 553.8,
+            "display": "€ 465.16",
+            "amount": 465.163633333333,
             "currency": "EUR",
             "rounded": null
           },
@@ -263,7 +223,7 @@
               "name": "Genius discount",
               "description": "Get this Genius member rate if you sign in or join Genius for free.",
               "item_type": "rate",
-              "amount": 184.599999999,
+              "amount": 155.054545454,
               "currency": "EUR"
             }
           ],
@@ -279,20 +239,20 @@
           "occupancy": 1,
           "meal_plan_index": 1,
           "price": {
-            "display": "€ 1,460.29",
-            "amount": 1460.290899999,
+            "display": "€ 1,015.72",
+            "amount": 1015.7182,
             "currency": "EUR",
-            "rounded": "€ 1,460"
+            "rounded": "€ 1,016"
           },
           "price_before_discount": {
             "display": null,
-            "amount": 1622.545445453,
+            "amount": 1128.572745454,
             "currency": "EUR",
             "rounded": null
           },
           "price_per_night": {
-            "display": "€ 486.76",
-            "amount": 486.763633333,
+            "display": "€ 338.57",
+            "amount": 338.572733333333,
             "currency": "EUR",
             "rounded": null
           },
@@ -303,7 +263,7 @@
               "name": "Genius discount",
               "description": "Get this Genius member rate if you sign in or join Genius for free.",
               "item_type": "rate",
-              "amount": 162.254545454,
+              "amount": 112.854545454,
               "currency": "EUR"
             }
           ],
@@ -319,20 +279,20 @@
           "occupancy": 1,
           "meal_plan_index": 1,
           "price": {
-            "display": "€ 1,593.65",
-            "amount": 1593.6545,
+            "display": "€ 1,327.75",
+            "amount": 1327.7454,
             "currency": "EUR",
-            "rounded": "€ 1,594"
+            "rounded": "€ 1,328"
           },
           "price_before_discount": {
             "display": null,
-            "amount": 1770.727227272,
+            "amount": 1475.272672727,
             "currency": "EUR",
             "rounded": null
           },
           "price_per_night": {
-            "display": "€ 531.22",
-            "amount": 531.218166666667,
+            "display": "€ 442.58",
+            "amount": 442.5818,
             "currency": "EUR",
             "rounded": null
           },
@@ -343,7 +303,7 @@
               "name": "Genius discount",
               "description": "Get this Genius member rate if you sign in or join Genius for free.",
               "item_type": "rate",
-              "amount": 177.072727272,
+              "amount": 147.527272727,
               "currency": "EUR"
             }
           ],
@@ -455,66 +415,26 @@
       "photos": [],
       "rates": [
         {
-          "block_id": "1121290502_384927375_2_2_0",
-          "room_id": 1121290502,
-          "rate_id": "384927375",
-          "occupancy": 2,
-          "meal_plan_index": 2,
-          "price": {
-            "display": "€ 1,505.45",
-            "amount": 1505.4545,
-            "currency": "EUR",
-            "rounded": "€ 1,505"
-          },
-          "price_before_discount": {
-            "display": null,
-            "amount": 1672.727227272,
-            "currency": "EUR",
-            "rounded": null
-          },
-          "price_per_night": {
-            "display": "€ 501.82",
-            "amount": 501.818166666667,
-            "currency": "EUR",
-            "rounded": null
-          },
-          "charges_info": "",
-          "info_message": "",
-          "discounts": [
-            {
-              "name": "Genius discount",
-              "description": "Get this Genius member rate if you sign in or join Genius for free.",
-              "item_type": "rate",
-              "amount": 167.272727272,
-              "currency": "EUR"
-            }
-          ],
-          "badges": [
-            "10% off",
-            "Genius reward"
-          ]
-        },
-        {
           "block_id": "1121290502_384927375_2_1_0",
           "room_id": 1121290502,
           "rate_id": "384927375",
           "occupancy": 2,
           "meal_plan_index": 1,
           "price": {
-            "display": "€ 1,640.95",
-            "amount": 1640.9454,
+            "display": "€ 1,161.45",
+            "amount": 1161.4454,
             "currency": "EUR",
-            "rounded": "€ 1,641"
+            "rounded": "€ 1,161"
           },
           "price_before_discount": {
             "display": null,
-            "amount": 1823.272672727,
+            "amount": 1290.490854545,
             "currency": "EUR",
             "rounded": null
           },
           "price_per_night": {
-            "display": "€ 546.98",
-            "amount": 546.9818,
+            "display": "€ 387.15",
+            "amount": 387.148466666667,
             "currency": "EUR",
             "rounded": null
           },
@@ -525,7 +445,7 @@
               "name": "Genius discount",
               "description": "Get this Genius member rate if you sign in or join Genius for free.",
               "item_type": "rate",
-              "amount": 182.327272727,
+              "amount": 129.045454545,
               "currency": "EUR"
             }
           ],
@@ -541,20 +461,20 @@
           "occupancy": 2,
           "meal_plan_index": 2,
           "price": {
-            "display": "€ 1,648.64",
-            "amount": 1648.6364,
+            "display": "€ 1,382.73",
+            "amount": 1382.7273,
             "currency": "EUR",
-            "rounded": "€ 1,649"
+            "rounded": "€ 1,383"
           },
           "price_before_discount": {
             "display": null,
-            "amount": 1831.818218181,
+            "amount": 1536.363663636,
             "currency": "EUR",
             "rounded": null
           },
           "price_per_night": {
-            "display": "€ 549.55",
-            "amount": 549.545466666667,
+            "display": "€ 460.91",
+            "amount": 460.9091,
             "currency": "EUR",
             "rounded": null
           },
@@ -565,7 +485,7 @@
               "name": "Genius discount",
               "description": "Get this Genius member rate if you sign in or join Genius for free.",
               "item_type": "rate",
-              "amount": 183.181818181,
+              "amount": 153.636363636,
               "currency": "EUR"
             }
           ],
@@ -581,20 +501,20 @@
           "occupancy": 2,
           "meal_plan_index": 1,
           "price": {
-            "display": "€ 1,784.13",
-            "amount": 1784.1273,
+            "display": "€ 1,518.22",
+            "amount": 1518.2182,
             "currency": "EUR",
-            "rounded": "€ 1,784"
+            "rounded": "€ 1,518"
           },
           "price_before_discount": {
             "display": null,
-            "amount": 1982.363663636,
+            "amount": 1686.90910909,
             "currency": "EUR",
             "rounded": null
           },
           "price_per_night": {
-            "display": "€ 594.71",
-            "amount": 594.7091,
+            "display": "€ 506.07",
+            "amount": 506.072733333333,
             "currency": "EUR",
             "rounded": null
           },
@@ -605,7 +525,7 @@
               "name": "Genius discount",
               "description": "Get this Genius member rate if you sign in or join Genius for free.",
               "item_type": "rate",
-              "amount": 198.236363636,
+              "amount": 168.69090909,
               "currency": "EUR"
             }
           ],
@@ -621,20 +541,20 @@
           "occupancy": 1,
           "meal_plan_index": 1,
           "price": {
-            "display": "€ 1,573.20",
-            "amount": 1573.2,
+            "display": "€ 1,109.62",
+            "amount": 1109.618199999,
             "currency": "EUR",
-            "rounded": "€ 1,573"
+            "rounded": "€ 1,110"
           },
           "price_before_discount": {
             "display": null,
-            "amount": 1748.0,
+            "amount": 1232.909109089,
             "currency": "EUR",
             "rounded": null
           },
           "price_per_night": {
-            "display": "€ 524.40",
-            "amount": 524.4,
+            "display": "€ 369.87",
+            "amount": 369.872733333,
             "currency": "EUR",
             "rounded": null
           },
@@ -645,7 +565,7 @@
               "name": "Genius discount",
               "description": "Get this Genius member rate if you sign in or join Genius for free.",
               "item_type": "rate",
-              "amount": 174.8,
+              "amount": 123.29090909,
               "currency": "EUR"
             }
           ],
@@ -661,20 +581,20 @@
           "occupancy": 1,
           "meal_plan_index": 1,
           "price": {
-            "display": "€ 1,716.38",
-            "amount": 1716.3818,
+            "display": "€ 1,450.47",
+            "amount": 1450.4727,
             "currency": "EUR",
-            "rounded": "€ 1,716"
+            "rounded": "€ 1,450"
           },
           "price_before_discount": {
             "display": null,
-            "amount": 1907.090890909,
+            "amount": 1611.636336363,
             "currency": "EUR",
             "rounded": null
           },
           "price_per_night": {
-            "display": "€ 572.13",
-            "amount": 572.127266666667,
+            "display": "€ 483.49",
+            "amount": 483.4909,
             "currency": "EUR",
             "rounded": null
           },
@@ -685,7 +605,7 @@
               "name": "Genius discount",
               "description": "Get this Genius member rate if you sign in or join Genius for free.",
               "item_type": "rate",
-              "amount": 190.709090909,
+              "amount": 161.163636363,
               "currency": "EUR"
             }
           ],
@@ -1069,66 +989,26 @@
       "photos": [],
       "rates": [
         {
-          "block_id": "1121290506_384927375_2_2_0",
-          "room_id": 1121290506,
-          "rate_id": "384927375",
-          "occupancy": 2,
-          "meal_plan_index": 2,
-          "price": {
-            "display": "€ 1,602.82",
-            "amount": 1602.818199999,
-            "currency": "EUR",
-            "rounded": "€ 1,603"
-          },
-          "price_before_discount": {
-            "display": null,
-            "amount": 1780.909109089,
-            "currency": "EUR",
-            "rounded": null
-          },
-          "price_per_night": {
-            "display": "€ 534.27",
-            "amount": 534.272733333,
-            "currency": "EUR",
-            "rounded": null
-          },
-          "charges_info": "",
-          "info_message": "",
-          "discounts": [
-            {
-              "name": "Genius discount",
-              "description": "Get this Genius member rate if you sign in or join Genius for free.",
-              "item_type": "rate",
-              "amount": 178.09090909,
-              "currency": "EUR"
-            }
-          ],
-          "badges": [
-            "10% off",
-            "Genius reward"
-          ]
-        },
-        {
           "block_id": "1121290506_384927375_2_1_0",
           "room_id": 1121290506,
           "rate_id": "384927375",
           "occupancy": 2,
           "meal_plan_index": 1,
           "price": {
-            "display": "€ 1,738.31",
-            "amount": 1738.309099999,
+            "display": "€ 1,270.96",
+            "amount": 1270.9636,
             "currency": "EUR",
-            "rounded": "€ 1,738"
+            "rounded": "€ 1,271"
           },
           "price_before_discount": {
             "display": null,
-            "amount": 1931.454554544,
+            "amount": 1412.181781818,
             "currency": "EUR",
             "rounded": null
           },
           "price_per_night": {
-            "display": "€ 579.44",
-            "amount": 579.436366666333,
+            "display": "€ 423.65",
+            "amount": 423.654533333333,
             "currency": "EUR",
             "rounded": null
           },
@@ -1139,7 +1019,7 @@
               "name": "Genius discount",
               "description": "Get this Genius member rate if you sign in or join Genius for free.",
               "item_type": "rate",
-              "amount": 193.145454545,
+              "amount": 141.218181818,
               "currency": "EUR"
             }
           ],
@@ -1155,20 +1035,20 @@
           "occupancy": 2,
           "meal_plan_index": 2,
           "price": {
-            "display": "€ 1,755",
-            "amount": 1755.0,
+            "display": "€ 1,525.91",
+            "amount": 1525.9091,
             "currency": "EUR",
-            "rounded": "€ 1,755"
+            "rounded": "€ 1,526"
           },
           "price_before_discount": {
             "display": null,
-            "amount": 1950.0,
+            "amount": 1695.454554545,
             "currency": "EUR",
             "rounded": null
           },
           "price_per_night": {
-            "display": "€ 585",
-            "amount": 585.0,
+            "display": "€ 508.64",
+            "amount": 508.636366666667,
             "currency": "EUR",
             "rounded": null
           },
@@ -1179,7 +1059,7 @@
               "name": "Genius discount",
               "description": "Get this Genius member rate if you sign in or join Genius for free.",
               "item_type": "rate",
-              "amount": 195.0,
+              "amount": 169.545454545,
               "currency": "EUR"
             }
           ],
@@ -1195,20 +1075,20 @@
           "occupancy": 2,
           "meal_plan_index": 1,
           "price": {
-            "display": "€ 1,890.49",
-            "amount": 1890.4909,
+            "display": "€ 1,661.40",
+            "amount": 1661.4,
             "currency": "EUR",
-            "rounded": "€ 1,890"
+            "rounded": "€ 1,661"
           },
           "price_before_discount": {
             "display": null,
-            "amount": 2100.545445454,
+            "amount": 1845.999999999,
             "currency": "EUR",
             "rounded": null
           },
           "price_per_night": {
-            "display": "€ 630.16",
-            "amount": 630.163633333333,
+            "display": "€ 553.80",
+            "amount": 553.8,
             "currency": "EUR",
             "rounded": null
           },
@@ -1219,7 +1099,7 @@
               "name": "Genius discount",
               "description": "Get this Genius member rate if you sign in or join Genius for free.",
               "item_type": "rate",
-              "amount": 210.054545454,
+              "amount": 184.599999999,
               "currency": "EUR"
             }
           ],
@@ -1235,20 +1115,20 @@
           "occupancy": 1,
           "meal_plan_index": 1,
           "price": {
-            "display": "€ 1,670.56",
-            "amount": 1670.563599999,
+            "display": "€ 1,219.14",
+            "amount": 1219.1364,
             "currency": "EUR",
-            "rounded": "€ 1,671"
+            "rounded": "€ 1,219"
           },
           "price_before_discount": {
             "display": null,
-            "amount": 1856.181781817,
+            "amount": 1354.600036363,
             "currency": "EUR",
             "rounded": null
           },
           "price_per_night": {
-            "display": "€ 556.85",
-            "amount": 556.854533333,
+            "display": "€ 406.38",
+            "amount": 406.3788,
             "currency": "EUR",
             "rounded": null
           },
@@ -1259,7 +1139,7 @@
               "name": "Genius discount",
               "description": "Get this Genius member rate if you sign in or join Genius for free.",
               "item_type": "rate",
-              "amount": 185.618181818,
+              "amount": 135.463636363,
               "currency": "EUR"
             }
           ],
@@ -1275,20 +1155,20 @@
           "occupancy": 1,
           "meal_plan_index": 1,
           "price": {
-            "display": "€ 1,822.75",
-            "amount": 1822.7454,
+            "display": "€ 1,593.65",
+            "amount": 1593.6545,
             "currency": "EUR",
-            "rounded": "€ 1,823"
+            "rounded": "€ 1,594"
           },
           "price_before_discount": {
             "display": null,
-            "amount": 2025.272672727,
+            "amount": 1770.727227272,
             "currency": "EUR",
             "rounded": null
           },
           "price_per_night": {
-            "display": "€ 607.58",
-            "amount": 607.5818,
+            "display": "€ 531.22",
+            "amount": 531.218166666667,
             "currency": "EUR",
             "rounded": null
           },
@@ -1299,7 +1179,7 @@
               "name": "Genius discount",
               "description": "Get this Genius member rate if you sign in or join Genius for free.",
               "item_type": "rate",
-              "amount": 202.527272727,
+              "amount": 177.072727272,
               "currency": "EUR"
             }
           ],
@@ -1394,66 +1274,26 @@
       "photos": [],
       "rates": [
         {
-          "block_id": "1121290507_384927375_2_2_0",
-          "room_id": 1121290507,
-          "rate_id": "384927375",
-          "occupancy": 2,
-          "meal_plan_index": 2,
-          "price": {
-            "display": "€ 3,279.27",
-            "amount": 3279.272699999,
-            "currency": "EUR",
-            "rounded": "€ 3,279"
-          },
-          "price_before_discount": {
-            "display": null,
-            "amount": 3643.636336362,
-            "currency": "EUR",
-            "rounded": null
-          },
-          "price_per_night": {
-            "display": "€ 1,093.09",
-            "amount": 1093.09089999967,
-            "currency": "EUR",
-            "rounded": null
-          },
-          "charges_info": "",
-          "info_message": "",
-          "discounts": [
-            {
-              "name": "Genius discount",
-              "description": "Get this Genius member rate if you sign in or join Genius for free.",
-              "item_type": "rate",
-              "amount": 364.363636363,
-              "currency": "EUR"
-            }
-          ],
-          "badges": [
-            "10% off",
-            "Genius reward"
-          ]
-        },
-        {
           "block_id": "1121290507_384927375_2_1_0",
           "room_id": 1121290507,
           "rate_id": "384927375",
           "occupancy": 2,
           "meal_plan_index": 1,
           "price": {
-            "display": "€ 3,414.76",
-            "amount": 3414.7636,
+            "display": "€ 2,597.89",
+            "amount": 2597.890899999,
             "currency": "EUR",
-            "rounded": "€ 3,415"
+            "rounded": "€ 2,598"
           },
           "price_before_discount": {
             "display": null,
-            "amount": 3794.181781818,
+            "amount": 2886.545445453,
             "currency": "EUR",
             "rounded": null
           },
           "price_per_night": {
-            "display": "€ 1,138.25",
-            "amount": 1138.25453333333,
+            "display": "€ 865.96",
+            "amount": 865.963633333,
             "currency": "EUR",
             "rounded": null
           },
@@ -1464,7 +1304,7 @@
               "name": "Genius discount",
               "description": "Get this Genius member rate if you sign in or join Genius for free.",
               "item_type": "rate",
-              "amount": 379.418181818,
+              "amount": 288.654545454,
               "currency": "EUR"
             }
           ],
@@ -1480,20 +1320,20 @@
           "occupancy": 2,
           "meal_plan_index": 2,
           "price": {
-            "display": "€ 3,452.73",
-            "amount": 3452.7273,
+            "display": "€ 3,260.45",
+            "amount": 3260.454499999,
             "currency": "EUR",
-            "rounded": "€ 3,453"
+            "rounded": "€ 3,260"
           },
           "price_before_discount": {
             "display": null,
-            "amount": 3836.363663636,
+            "amount": 3622.727227271,
             "currency": "EUR",
             "rounded": null
           },
           "price_per_night": {
-            "display": "€ 1,150.91",
-            "amount": 1150.9091,
+            "display": "€ 1,086.82",
+            "amount": 1086.81816666633,
             "currency": "EUR",
             "rounded": null
           },
@@ -1504,7 +1344,7 @@
               "name": "Genius discount",
               "description": "Get this Genius member rate if you sign in or join Genius for free.",
               "item_type": "rate",
-              "amount": 383.636363636,
+              "amount": 362.272727272,
               "currency": "EUR"
             }
           ],
@@ -1520,20 +1360,20 @@
           "occupancy": 2,
           "meal_plan_index": 1,
           "price": {
-            "display": "€ 3,588.22",
-            "amount": 3588.218199999,
+            "display": "€ 3,395.95",
+            "amount": 3395.9454,
             "currency": "EUR",
-            "rounded": "€ 3,588"
+            "rounded": "€ 3,396"
           },
           "price_before_discount": {
             "display": null,
-            "amount": 3986.909109089,
+            "amount": 3773.272672727,
             "currency": "EUR",
             "rounded": null
           },
           "price_per_night": {
-            "display": "€ 1,196.07",
-            "amount": 1196.072733333,
+            "display": "€ 1,131.98",
+            "amount": 1131.9818,
             "currency": "EUR",
             "rounded": null
           },
@@ -1544,7 +1384,7 @@
               "name": "Genius discount",
               "description": "Get this Genius member rate if you sign in or join Genius for free.",
               "item_type": "rate",
-              "amount": 398.69090909,
+              "amount": 377.327272727,
               "currency": "EUR"
             }
           ],
@@ -1560,20 +1400,20 @@
           "occupancy": 1,
           "meal_plan_index": 1,
           "price": {
-            "display": "€ 3,347.02",
-            "amount": 3347.018199999,
+            "display": "€ 2,546.07",
+            "amount": 2546.0727,
             "currency": "EUR",
-            "rounded": "€ 3,347"
+            "rounded": "€ 2,546"
           },
           "price_before_discount": {
             "display": null,
-            "amount": 3718.909109089,
+            "amount": 2828.9727,
             "currency": "EUR",
             "rounded": null
           },
           "price_per_night": {
-            "display": "€ 1,115.67",
-            "amount": 1115.672733333,
+            "display": "€ 848.69",
+            "amount": 848.6909,
             "currency": "EUR",
             "rounded": null
           },
@@ -1584,7 +1424,7 @@
               "name": "Genius discount",
               "description": "Get this Genius member rate if you sign in or join Genius for free.",
               "item_type": "rate",
-              "amount": 371.89090909,
+              "amount": 282.9,
               "currency": "EUR"
             }
           ],
@@ -1600,20 +1440,20 @@
           "occupancy": 1,
           "meal_plan_index": 1,
           "price": {
-            "display": "€ 3,520.47",
-            "amount": 3520.472699999,
+            "display": "€ 3,328.20",
+            "amount": 3328.199999999,
             "currency": "EUR",
-            "rounded": "€ 3,520"
+            "rounded": "€ 3,328"
           },
           "price_before_discount": {
             "display": null,
-            "amount": 3911.636336362,
+            "amount": 3697.999999998,
             "currency": "EUR",
             "rounded": null
           },
           "price_per_night": {
-            "display": "€ 1,173.49",
-            "amount": 1173.49089999967,
+            "display": "€ 1,109.40",
+            "amount": 1109.39999999967,
             "currency": "EUR",
             "rounded": null
           },
@@ -1624,7 +1464,7 @@
               "name": "Genius discount",
               "description": "Get this Genius member rate if you sign in or join Genius for free.",
               "item_type": "rate",
-              "amount": 391.163636363,
+              "amount": 369.799999999,
               "currency": "EUR"
             }
           ],

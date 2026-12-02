@@ -16,10 +16,10 @@
     "home_count": null,
     "image_url": null
   },
-  "checkin": "2027-01-15",
-  "checkout": "2027-01-17",
+  "checkin": "2027-01-16",
+  "checkout": "2027-01-18",
   "currency": "EUR",
-  "total_results": 146,
+  "total_results": 147,
   "offset": 0,
   "count": 25,
   "properties": [
@@ -65,20 +65,20 @@
       "meal_plan": "Breakfast included",
       "charges_info": null,
       "price": {
-        "display": "€ 214.22",
-        "amount": 214.2168,
+        "display": "€ 204.81",
+        "amount": 204.8086,
         "currency": "EUR",
-        "rounded": "€ 214"
+        "rounded": "€ 205"
       },
       "price_before_discount": {
-        "display": "€ 238.02",
-        "amount": 238.0186,
+        "display": "€ 227.57",
+        "amount": 227.5652,
         "currency": "EUR",
         "rounded": null
       },
       "price_per_night": {
-        "display": "€ 107.11",
-        "amount": 107.1084,
+        "display": "€ 102.40",
+        "amount": 102.4043,
         "currency": "EUR",
         "rounded": null
       },
@@ -113,17 +113,17 @@
           "meal_plan": "Breakfast included",
           "price": {
             "display": null,
-            "amount": 214.2168,
+            "amount": 204.8086,
             "currency": "EUR",
             "rounded": null
           },
           "original_price": {
             "display": null,
-            "amount": 214.2168,
+            "amount": 204.8086,
             "currency": "EUR",
             "rounded": null
           },
-          "free_cancellation_until": "2026-12-31T23:00:00Z"
+          "free_cancellation_until": "2027-01-01T23:00:00Z"
         }
       ],
       "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/322755616.jpg?k=ef0c6581c380a9f9f39e77e8b9fdafbc6f1004e7fee1167c1482b57942e137a3&o=",
@@ -224,7 +224,7 @@
             "currency": "EUR",
             "rounded": null
           },
-          "free_cancellation_until": "2026-12-17T23:00:00Z"
+          "free_cancellation_until": "2026-12-18T23:00:00Z"
         }
       ],
       "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/149264472.jpg?k=79940398b3aa4041cf0e9a3c0c224a16eee839575a54b41e0b359392a34c4392&o=",
@@ -251,7 +251,7 @@
       "public_transport_distance": null,
       "beach_distance": null,
       "review_score": 9.3,
-      "review_count": 1744,
+      "review_count": 1745,
       "review_score_word": "Wonderful",
       "star_rating": 4.0,
       "star_rating_symbol": "STARS",
@@ -276,20 +276,20 @@
       "meal_plan": "Breakfast included",
       "charges_info": null,
       "price": {
-        "display": "€ 333.22",
-        "amount": 333.2232,
+        "display": "€ 324.74",
+        "amount": 324.7438,
         "currency": "EUR",
-        "rounded": "€ 333"
+        "rounded": "€ 325"
       },
       "price_before_discount": {
-        "display": "€ 370.25",
-        "amount": 370.247933884298,
+        "display": "€ 360.83",
+        "amount": 360.826446280992,
         "currency": "EUR",
         "rounded": null
       },
       "price_per_night": {
-        "display": "€ 166.61",
-        "amount": 166.61155,
+        "display": "€ 162.37",
+        "amount": 162.3719,
         "currency": "EUR",
         "rounded": null
       },
@@ -321,17 +321,17 @@
           "meal_plan": "Breakfast included",
           "price": {
             "display": null,
-            "amount": 333.2232,
+            "amount": 324.7438,
             "currency": "EUR",
             "rounded": null
           },
           "original_price": {
             "display": null,
-            "amount": 333.2232,
+            "amount": 324.7438,
             "currency": "EUR",
             "rounded": null
           },
-          "free_cancellation_until": "2026-12-31T23:00:00Z"
+          "free_cancellation_until": "2027-01-01T23:00:00Z"
         }
       ],
       "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/257042335.jpg?k=acfca04ea038d73262c3dc83d66074f876e618d65ee8e01263b1a39e4ef7af59&o=",
@@ -379,20 +379,20 @@
       "meal_plan": "Breakfast included",
       "charges_info": null,
       "price": {
-        "display": "€ 496.04",
-        "amount": 496.0413,
+        "display": "€ 471.57",
+        "amount": 471.5703,
         "currency": "EUR",
-        "rounded": "€ 496"
+        "rounded": "€ 472"
       },
       "price_before_discount": {
-        "display": "€ 551.16",
-        "amount": 551.157024793389,
-        "currency": "EUR",
+        "display": "",
+        "amount": 0.0,
+        "currency": "",
         "rounded": null
       },
       "price_per_night": {
-        "display": "€ 248.02",
-        "amount": 248.02065,
+        "display": "€ 235.79",
+        "amount": 235.7851,
         "currency": "EUR",
         "rounded": null
       },
@@ -416,19 +416,19 @@
       },
       "blocks": [
         {
-          "room_id": 527718014,
+          "room_id": 527718004,
           "occupancy": 0,
           "meal_plan_id": 1,
           "meal_plan": "Breakfast included",
           "price": {
             "display": null,
-            "amount": 496.0413,
+            "amount": 471.5703,
             "currency": "EUR",
             "rounded": null
           },
           "original_price": {
             "display": null,
-            "amount": 496.0413,
+            "amount": 471.5703,
             "currency": "EUR",
             "rounded": null
           },
@@ -480,10 +480,10 @@
       "meal_plan": "Breakfast included",
       "charges_info": null,
       "price": {
-        "display": "€ 585.12",
-        "amount": 585.124,
+        "display": "€ 601.65",
+        "amount": 601.6529,
         "currency": "EUR",
-        "rounded": "€ 585"
+        "rounded": "€ 602"
       },
       "price_before_discount": {
         "display": "",
@@ -492,8 +492,8 @@
         "rounded": null
       },
       "price_per_night": {
-        "display": "€ 292.56",
-        "amount": 292.562,
+        "display": "€ 300.83",
+        "amount": 300.82645,
         "currency": "EUR",
         "rounded": null
       },
@@ -525,17 +525,17 @@
           "meal_plan": "Breakfast included",
           "price": {
             "display": null,
-            "amount": 585.124,
+            "amount": 601.6529,
             "currency": "EUR",
             "rounded": null
           },
           "original_price": {
             "display": null,
-            "amount": 585.124,
+            "amount": 601.6529,
             "currency": "EUR",
             "rounded": null
           },
-          "free_cancellation_until": "2027-01-11T23:00:00Z"
+          "free_cancellation_until": "2027-01-12T23:00:00Z"
         }
       ],
       "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/185644628.jpg?k=582d47e4380395d5e5d57e62d68356ec86cf8540ad83f0570c969e344cbb0d4a&o=",
@@ -583,20 +583,20 @@
       "meal_plan": "Breakfast included",
       "charges_info": null,
       "price": {
-        "display": "€ 521.78",
-        "amount": 521.7769,
+        "display": "€ 438.81",
+        "amount": 438.8099,
         "currency": "EUR",
-        "rounded": "€ 522"
+        "rounded": "€ 439"
       },
       "price_before_discount": {
-        "display": "€ 579.75",
-        "amount": 579.752066115703,
+        "display": "€ 487.56",
+        "amount": 487.561983471075,
         "currency": "EUR",
         "rounded": null
       },
       "price_per_night": {
-        "display": "€ 260.89",
-        "amount": 260.8884,
+        "display": "€ 219.40",
+        "amount": 219.40495,
         "currency": "EUR",
         "rounded": null
       },
@@ -605,12 +605,12 @@
         "unit_types": [],
         "beds": [
           {
-            "count": 1,
-            "type_id": 6,
+            "count": 2,
+            "type_id": 1,
             "bed_type": null
           }
         ],
-        "total_beds": 1,
+        "total_beds": 2,
         "bedrooms": 0,
         "bathrooms": 0,
         "kitchens": 0,
@@ -620,23 +620,23 @@
       },
       "blocks": [
         {
-          "room_id": 244451303,
+          "room_id": 244451302,
           "occupancy": 0,
           "meal_plan_id": 1,
           "meal_plan": "Breakfast included",
           "price": {
             "display": null,
-            "amount": 521.7769,
+            "amount": 438.8099,
             "currency": "EUR",
             "rounded": null
           },
           "original_price": {
             "display": null,
-            "amount": 521.7769,
+            "amount": 438.8099,
             "currency": "EUR",
             "rounded": null
           },
-          "free_cancellation_until": "2027-01-13T23:00:00Z"
+          "free_cancellation_until": "2027-01-14T23:00:00Z"
         }
       ],
       "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/102171148.jpg?k=5b826e7f6a417972654a55542301db2290b6902b665e4632fc8e40c2e329b824&o=",
@@ -686,20 +686,20 @@
       "meal_plan": "Breakfast included",
       "charges_info": null,
       "price": {
-        "display": "€ 587.98",
-        "amount": 587.9752,
+        "display": "€ 578.68",
+        "amount": 578.6777,
         "currency": "EUR",
-        "rounded": "€ 588"
+        "rounded": "€ 579"
       },
       "price_before_discount": {
-        "display": "€ 653.31",
-        "amount": 653.305785123967,
+        "display": "€ 642.98",
+        "amount": 642.97520661157,
         "currency": "EUR",
         "rounded": null
       },
       "price_per_night": {
-        "display": "€ 293.99",
-        "amount": 293.9876,
+        "display": "€ 289.34",
+        "amount": 289.33885,
         "currency": "EUR",
         "rounded": null
       },
@@ -734,17 +734,17 @@
           "meal_plan": "Breakfast included",
           "price": {
             "display": null,
-            "amount": 587.9752,
+            "amount": 578.6777,
             "currency": "EUR",
             "rounded": null
           },
           "original_price": {
             "display": null,
-            "amount": 587.9752,
+            "amount": 578.6777,
             "currency": "EUR",
             "rounded": null
           },
-          "free_cancellation_until": "2027-01-07T23:00:00Z"
+          "free_cancellation_until": "2027-01-08T23:00:00Z"
         }
       ],
       "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/68146936.jpg?k=b14f712f96cbe21a90e50c43a00207702a0fe0270b46cf6fa9b5d924fa7f7ad9&o=",
@@ -794,20 +794,20 @@
       "meal_plan": "Breakfast included",
       "charges_info": null,
       "price": {
-        "display": "€ 391.98",
-        "amount": 391.9835,
+        "display": "€ 338.28",
+        "amount": 338.281,
         "currency": "EUR",
-        "rounded": "€ 392"
+        "rounded": "€ 338"
       },
       "price_before_discount": {
-        "display": "€ 435.54",
-        "amount": 435.537190082645,
+        "display": "€ 375.87",
+        "amount": 375.867768595041,
         "currency": "EUR",
         "rounded": null
       },
       "price_per_night": {
-        "display": "€ 195.99",
-        "amount": 195.99175,
+        "display": "€ 169.14",
+        "amount": 169.1405,
         "currency": "EUR",
         "rounded": null
       },
@@ -839,17 +839,17 @@
           "meal_plan": "Breakfast included",
           "price": {
             "display": null,
-            "amount": 391.9835,
+            "amount": 338.281,
             "currency": "EUR",
             "rounded": null
           },
           "original_price": {
             "display": null,
-            "amount": 391.9835,
+            "amount": 338.281,
             "currency": "EUR",
             "rounded": null
           },
-          "free_cancellation_until": "2026-12-31T23:00:00Z"
+          "free_cancellation_until": "2027-01-01T23:00:00Z"
         }
       ],
       "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/115269954.jpg?k=7ddcc43818de5f5dd50bb11c7dc2ff9bee30b37f1301859d1a559c2f89b078a8&o=",
@@ -897,20 +897,20 @@
       "meal_plan": "Breakfast included",
       "charges_info": null,
       "price": {
-        "display": "€ 313.88",
-        "amount": 313.8843,
+        "display": "€ 282.64",
+        "amount": 282.6446,
         "currency": "EUR",
-        "rounded": "€ 314"
+        "rounded": "€ 283"
       },
       "price_before_discount": {
-        "display": "€ 348.76",
-        "amount": 348.760330578513,
+        "display": "€ 314.05",
+        "amount": 314.04958677686,
         "currency": "EUR",
         "rounded": null
       },
       "price_per_night": {
-        "display": "€ 156.94",
-        "amount": 156.94215,
+        "display": "€ 141.32",
+        "amount": 141.3223,
         "currency": "EUR",
         "rounded": null
       },
@@ -945,17 +945,17 @@
           "meal_plan": "Breakfast included",
           "price": {
             "display": null,
-            "amount": 313.8843,
+            "amount": 282.6446,
             "currency": "EUR",
             "rounded": null
           },
           "original_price": {
             "display": null,
-            "amount": 313.8843,
+            "amount": 282.6446,
             "currency": "EUR",
             "rounded": null
           },
-          "free_cancellation_until": "2027-01-12T23:00:00Z"
+          "free_cancellation_until": "2027-01-13T23:00:00Z"
         }
       ],
       "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/779490498.jpg?k=2a476fcb8f97c9f5f6c0018329a594815faa5e37656477da058ddbdc04093c27&o=",
@@ -1005,10 +1005,10 @@
       "meal_plan": "Breakfast included",
       "charges_info": null,
       "price": {
-        "display": "€ 444.63",
-        "amount": 444.6281,
+        "display": "€ 411.57",
+        "amount": 411.5703,
         "currency": "EUR",
-        "rounded": "€ 445"
+        "rounded": "€ 412"
       },
       "price_before_discount": {
         "display": "",
@@ -1017,8 +1017,8 @@
         "rounded": null
       },
       "price_per_night": {
-        "display": "€ 222.31",
-        "amount": 222.31405,
+        "display": "€ 205.79",
+        "amount": 205.7851,
         "currency": "EUR",
         "rounded": null
       },
@@ -1048,17 +1048,17 @@
           "meal_plan": "Breakfast included",
           "price": {
             "display": null,
-            "amount": 444.6281,
+            "amount": 411.5703,
             "currency": "EUR",
             "rounded": null
           },
           "original_price": {
             "display": null,
-            "amount": 444.6281,
+            "amount": 411.5703,
             "currency": "EUR",
             "rounded": null
           },
-          "free_cancellation_until": "2027-01-12T23:00:00Z"
+          "free_cancellation_until": "2027-01-13T23:00:00Z"
         }
       ],
       "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/918553239.jpg?k=61ad124a769899e2670636117baa29bd8a4d5b52a23631994e4b60084c86acaf&o=",
@@ -1106,20 +1106,20 @@
       "meal_plan": "Breakfast included",
       "charges_info": null,
       "price": {
-        "display": "€ 575.65",
-        "amount": 575.6529,
+        "display": "€ 471.20",
+        "amount": 471.1984,
         "currency": "EUR",
-        "rounded": "€ 576"
+        "rounded": "€ 471"
       },
       "price_before_discount": {
-        "display": "€ 822.36",
-        "amount": 822.355371900827,
+        "display": "€ 673.14",
+        "amount": 673.140495867769,
         "currency": "EUR",
         "rounded": null
       },
       "price_per_night": {
-        "display": "€ 287.83",
-        "amount": 287.82645,
+        "display": "€ 235.60",
+        "amount": 235.59915,
         "currency": "EUR",
         "rounded": null
       },
@@ -1149,17 +1149,17 @@
           "meal_plan": "Breakfast included",
           "price": {
             "display": null,
-            "amount": 575.6529,
+            "amount": 471.1984,
             "currency": "EUR",
             "rounded": null
           },
           "original_price": {
             "display": null,
-            "amount": 575.6529,
+            "amount": 471.1984,
             "currency": "EUR",
             "rounded": null
           },
-          "free_cancellation_until": "2027-01-12T23:00:00Z"
+          "free_cancellation_until": "2027-01-13T23:00:00Z"
         }
       ],
       "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/215924840.jpg?k=4acb1f7e983f9b3bf12b9c0a6ceb3b9d164d22d67320e87d968995e0a3908634&o=",
@@ -1186,7 +1186,7 @@
       "public_transport_distance": "Noord station is within 100 yards",
       "beach_distance": null,
       "review_score": 9.0,
-      "review_count": 5469,
+      "review_count": 5465,
       "review_score_word": "Wonderful",
       "star_rating": 4.0,
       "star_rating_symbol": "STARS",
@@ -1209,10 +1209,10 @@
       "meal_plan": "Breakfast included",
       "charges_info": null,
       "price": {
-        "display": "€ 381.98",
-        "amount": 381.9835,
+        "display": "€ 348.93",
+        "amount": 348.9256,
         "currency": "EUR",
-        "rounded": "€ 382"
+        "rounded": "€ 349"
       },
       "price_before_discount": {
         "display": "",
@@ -1221,8 +1221,8 @@
         "rounded": null
       },
       "price_per_night": {
-        "display": "€ 180.99",
-        "amount": 180.99175,
+        "display": "€ 164.46",
+        "amount": 164.4628,
         "currency": "EUR",
         "rounded": null
       },
@@ -1252,17 +1252,17 @@
           "meal_plan": "Breakfast included",
           "price": {
             "display": null,
-            "amount": 381.9835,
+            "amount": 348.9256,
             "currency": "EUR",
             "rounded": null
           },
           "original_price": {
             "display": null,
-            "amount": 381.9835,
+            "amount": 348.9256,
             "currency": "EUR",
             "rounded": null
           },
-          "free_cancellation_until": "2027-01-14T23:00:00Z"
+          "free_cancellation_until": "2027-01-15T23:00:00Z"
         }
       ],
       "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/880172813.jpg?k=cc0f76ff21dfa50b79903f651b230859a319273cf5667e6c26ae45ee418e047d&o=",
@@ -1312,10 +1312,10 @@
       "meal_plan": "Breakfast included",
       "charges_info": null,
       "price": {
-        "display": "€ 381.98",
-        "amount": 381.9835,
+        "display": "€ 332.40",
+        "amount": 332.3967,
         "currency": "EUR",
-        "rounded": "€ 382"
+        "rounded": "€ 332"
       },
       "price_before_discount": {
         "display": "",
@@ -1324,8 +1324,8 @@
         "rounded": null
       },
       "price_per_night": {
-        "display": "€ 180.99",
-        "amount": 180.99175,
+        "display": "€ 156.20",
+        "amount": 156.19835,
         "currency": "EUR",
         "rounded": null
       },
@@ -1334,12 +1334,12 @@
         "unit_types": [],
         "beds": [
           {
-            "count": 2,
-            "type_id": 1,
+            "count": 1,
+            "type_id": 6,
             "bed_type": null
           }
         ],
-        "total_beds": 2,
+        "total_beds": 1,
         "bedrooms": 0,
         "bathrooms": 0,
         "kitchens": 0,
@@ -1349,23 +1349,23 @@
       },
       "blocks": [
         {
-          "room_id": 783584607,
+          "room_id": 783584603,
           "occupancy": 2,
           "meal_plan_id": 1,
           "meal_plan": "Breakfast included",
           "price": {
             "display": null,
-            "amount": 381.9835,
+            "amount": 332.3967,
             "currency": "EUR",
             "rounded": null
           },
           "original_price": {
             "display": null,
-            "amount": 381.9835,
+            "amount": 332.3967,
             "currency": "EUR",
             "rounded": null
           },
-          "free_cancellation_until": "2027-01-14T23:00:00Z"
+          "free_cancellation_until": "2027-01-15T23:00:00Z"
         }
       ],
       "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/874445073.jpg?k=70ed3cd46eef256e0e0843f5f406c9b3eb84574ccb06b41a2b3393f0336aa110&o=",
@@ -1417,20 +1417,20 @@
       "meal_plan": "Breakfast included",
       "charges_info": null,
       "price": {
-        "display": "€ 315.07",
-        "amount": 315.0744,
+        "display": "€ 294.99",
+        "amount": 294.9917,
         "currency": "EUR",
-        "rounded": "€ 315"
+        "rounded": "€ 295"
       },
       "price_before_discount": {
-        "display": "€ 350.08",
-        "amount": 350.082644628099,
+        "display": "€ 327.77",
+        "amount": 327.768595041322,
         "currency": "EUR",
         "rounded": null
       },
       "price_per_night": {
-        "display": "€ 157.54",
-        "amount": 157.5372,
+        "display": "€ 147.50",
+        "amount": 147.49585,
         "currency": "EUR",
         "rounded": null
       },
@@ -1465,17 +1465,17 @@
           "meal_plan": "Breakfast included",
           "price": {
             "display": null,
-            "amount": 315.0744,
+            "amount": 294.9917,
             "currency": "EUR",
             "rounded": null
           },
           "original_price": {
             "display": null,
-            "amount": 315.0744,
+            "amount": 294.9917,
             "currency": "EUR",
             "rounded": null
           },
-          "free_cancellation_until": "2027-01-07T23:00:00Z"
+          "free_cancellation_until": "2027-01-08T23:00:00Z"
         }
       ],
       "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/895479327.jpg?k=62d7b712eccf95e1f0305ceed1b51942a2b3eca19bd3a48a96434a51ccad5169&o=",
@@ -1502,7 +1502,7 @@
       "public_transport_distance": null,
       "beach_distance": null,
       "review_score": 9.0,
-      "review_count": 2284,
+      "review_count": 2285,
       "review_score_word": "Wonderful",
       "star_rating": 4.0,
       "star_rating_symbol": "STARS",
@@ -1525,10 +1525,10 @@
       "meal_plan": "Breakfast included",
       "charges_info": null,
       "price": {
-        "display": "€ 279.34",
-        "amount": 279.3389,
+        "display": "€ 254.55",
+        "amount": 254.5455,
         "currency": "EUR",
-        "rounded": "€ 279"
+        "rounded": "€ 255"
       },
       "price_before_discount": {
         "display": "",
@@ -1537,8 +1537,8 @@
         "rounded": null
       },
       "price_per_night": {
-        "display": "€ 139.67",
-        "amount": 139.6694,
+        "display": "€ 127.27",
+        "amount": 127.2727,
         "currency": "EUR",
         "rounded": null
       },
@@ -1568,17 +1568,17 @@
           "meal_plan": "Breakfast included",
           "price": {
             "display": null,
-            "amount": 279.3389,
+            "amount": 254.5455,
             "currency": "EUR",
             "rounded": null
           },
           "original_price": {
             "display": null,
-            "amount": 279.3389,
+            "amount": 254.5455,
             "currency": "EUR",
             "rounded": null
           },
-          "free_cancellation_until": "2027-01-14T23:00:00Z"
+          "free_cancellation_until": "2027-01-15T23:00:00Z"
         }
       ],
       "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/607361179.jpg?k=72faf981bb9b28c76a6263b75dec628cd03e1bdaec8038ef89fbfbd0647c4ded&o=",
@@ -1623,16 +1623,16 @@
       ],
       "badges": [],
       "wishlist_count": 0,
-      "free_cancellation": false,
-      "no_prepayment": false,
+      "free_cancellation": true,
+      "no_prepayment": true,
       "pets_allowed_free": false,
       "meal_plan": "Breakfast included",
       "charges_info": null,
       "price": {
-        "display": "€ 365.63",
-        "amount": 365.6278713499,
+        "display": "€ 421.07",
+        "amount": 421.0744,
         "currency": "EUR",
-        "rounded": "€ 366"
+        "rounded": "€ 421"
       },
       "price_before_discount": {
         "display": "",
@@ -1641,8 +1641,8 @@
         "rounded": null
       },
       "price_per_night": {
-        "display": "€ 182.81",
-        "amount": 182.81393567495,
+        "display": "€ 210.54",
+        "amount": 210.5372,
         "currency": "EUR",
         "rounded": null
       },
@@ -1651,12 +1651,17 @@
         "unit_types": [],
         "beds": [
           {
+            "count": 2,
+            "type_id": 1,
+            "bed_type": null
+          },
+          {
             "count": 1,
             "type_id": 6,
             "bed_type": null
           }
         ],
-        "total_beds": 1,
+        "total_beds": 2,
         "bedrooms": 0,
         "bathrooms": 0,
         "kitchens": 0,
@@ -1666,23 +1671,23 @@
       },
       "blocks": [
         {
-          "room_id": 321719501,
+          "room_id": 321719510,
           "occupancy": 2,
           "meal_plan_id": 1,
           "meal_plan": "Breakfast included",
           "price": {
             "display": null,
-            "amount": 365.6278713499,
+            "amount": 421.0744,
             "currency": "EUR",
             "rounded": null
           },
           "original_price": {
             "display": null,
-            "amount": 365.6278713499,
+            "amount": 421.0744,
             "currency": "EUR",
             "rounded": null
           },
-          "free_cancellation_until": null
+          "free_cancellation_until": "2027-01-14T23:00:00Z"
         }
       ],
       "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/362132237.jpg?k=052c3f92d765545c32f28ad1eff4fa45e7815289b9b22378ad86121ea151866e&o=",
@@ -1783,7 +1788,7 @@
             "currency": "EUR",
             "rounded": null
           },
-          "free_cancellation_until": "2027-01-11T23:00:00Z"
+          "free_cancellation_until": "2027-01-12T23:00:00Z"
         }
       ],
       "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/348997244.jpg?k=0c229d28582fcfe8a05148306c90c9d27bcb5e11fcb30ff0f3a4a54f9a20c222&o=",
@@ -1831,10 +1836,10 @@
       "meal_plan": "Breakfast included",
       "charges_info": null,
       "price": {
-        "display": "€ 272.56",
-        "amount": 272.562,
+        "display": "€ 247.98",
+        "amount": 247.9752,
         "currency": "EUR",
-        "rounded": "€ 273"
+        "rounded": "€ 248"
       },
       "price_before_discount": {
         "display": "",
@@ -1843,8 +1848,8 @@
         "rounded": null
       },
       "price_per_night": {
-        "display": "€ 136.28",
-        "amount": 136.281,
+        "display": "€ 123.99",
+        "amount": 123.9876,
         "currency": "EUR",
         "rounded": null
       },
@@ -1874,17 +1879,17 @@
           "meal_plan": "Breakfast included",
           "price": {
             "display": null,
-            "amount": 272.562,
+            "amount": 247.9752,
             "currency": "EUR",
             "rounded": null
           },
           "original_price": {
             "display": null,
-            "amount": 272.562,
+            "amount": 247.9752,
             "currency": "EUR",
             "rounded": null
           },
-          "free_cancellation_until": "2027-01-12T23:00:00Z"
+          "free_cancellation_until": "2027-01-13T23:00:00Z"
         }
       ],
       "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/239948524.jpg?k=8ae56af007655832c6b798c763f2f953f56a2cea4b7a4be5c5ce616cfedd24d1&o=",
@@ -1932,20 +1937,20 @@
       "meal_plan": "Breakfast included",
       "charges_info": null,
       "price": {
-        "display": "€ 417.27",
-        "amount": 417.2727,
+        "display": "€ 409.83",
+        "amount": 409.8347,
         "currency": "EUR",
-        "rounded": "€ 417"
+        "rounded": "€ 410"
       },
       "price_before_discount": {
-        "display": "€ 463.64",
-        "amount": 463.636363636364,
+        "display": "€ 455.37",
+        "amount": 455.371900826446,
         "currency": "EUR",
         "rounded": null
       },
       "price_per_night": {
-        "display": "€ 208.64",
-        "amount": 208.63635,
+        "display": "€ 204.92",
+        "amount": 204.91735,
         "currency": "EUR",
         "rounded": null
       },
@@ -1975,17 +1980,17 @@
           "meal_plan": "Breakfast included",
           "price": {
             "display": null,
-            "amount": 417.2727,
+            "amount": 409.8347,
             "currency": "EUR",
             "rounded": null
           },
           "original_price": {
             "display": null,
-            "amount": 417.2727,
+            "amount": 409.8347,
             "currency": "EUR",
             "rounded": null
           },
-          "free_cancellation_until": "2027-01-07T23:00:00Z"
+          "free_cancellation_until": "2027-01-08T23:00:00Z"
         }
       ],
       "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/384103021.jpg?k=b97e10ca29eb46da11f955fd790c013e5aa4ba7588cf97dc2ee52b3ea252ab5a&o=",
@@ -2086,7 +2091,7 @@
             "currency": "EUR",
             "rounded": null
           },
-          "free_cancellation_until": "2027-01-07T23:00:00Z"
+          "free_cancellation_until": "2027-01-08T23:00:00Z"
         }
       ],
       "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/214882538.jpg?k=b5a012d4d9ed51f1c6ca1d6ae264808ad50c8d0f721e0b0177f0a7127ebbc141&o=",
@@ -2134,20 +2139,20 @@
       "meal_plan": "Breakfast included",
       "charges_info": null,
       "price": {
-        "display": "€ 389.17",
-        "amount": 389.1736,
+        "display": "€ 347.46",
+        "amount": 347.4628,
         "currency": "EUR",
-        "rounded": "€ 389"
+        "rounded": "€ 347"
       },
       "price_before_discount": {
-        "display": "€ 555.97",
-        "amount": 555.96694214876,
+        "display": "€ 496.38",
+        "amount": 496.380165289256,
         "currency": "EUR",
         "rounded": null
       },
       "price_per_night": {
-        "display": "€ 194.59",
-        "amount": 194.58675,
+        "display": "€ 173.73",
+        "amount": 173.7314,
         "currency": "EUR",
         "rounded": null
       },
@@ -2179,17 +2184,17 @@
           "meal_plan": "Breakfast included",
           "price": {
             "display": null,
-            "amount": 389.1736,
+            "amount": 347.4628,
             "currency": "EUR",
             "rounded": null
           },
           "original_price": {
             "display": null,
-            "amount": 389.1736,
+            "amount": 347.4628,
             "currency": "EUR",
             "rounded": null
           },
-          "free_cancellation_until": "2027-01-13T23:00:00Z"
+          "free_cancellation_until": "2027-01-14T23:00:00Z"
         }
       ],
       "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/64768746.jpg?k=b0a62a2eb299aaa31553ffcb9887d54cb5ea112e81a7a942a45aa25f88c84921&o=",
@@ -2216,7 +2221,7 @@
       "public_transport_distance": null,
       "beach_distance": null,
       "review_score": 8.9,
-      "review_count": 2871,
+      "review_count": 2872,
       "review_score_word": "Excellent",
       "star_rating": 4.0,
       "star_rating_symbol": "STARS",
@@ -2239,20 +2244,20 @@
       "meal_plan": "Breakfast included",
       "charges_info": null,
       "price": {
-        "display": "€ 305.20",
-        "amount": 305.1984,
+        "display": "€ 288.34",
+        "amount": 288.3389,
         "currency": "EUR",
-        "rounded": "€ 305"
+        "rounded": "€ 288"
       },
       "price_before_discount": {
-        "display": "€ 339.11",
-        "amount": 339.107438016529,
+        "display": "€ 320.37",
+        "amount": 320.371900826446,
         "currency": "EUR",
         "rounded": null
       },
       "price_per_night": {
-        "display": "€ 152.60",
-        "amount": 152.59915,
+        "display": "€ 144.17",
+        "amount": 144.1694,
         "currency": "EUR",
         "rounded": null
       },
@@ -2287,17 +2292,17 @@
           "meal_plan": "Breakfast included",
           "price": {
             "display": null,
-            "amount": 305.1984,
+            "amount": 288.3389,
             "currency": "EUR",
             "rounded": null
           },
           "original_price": {
             "display": null,
-            "amount": 305.1984,
+            "amount": 288.3389,
             "currency": "EUR",
             "rounded": null
           },
-          "free_cancellation_until": "2027-01-12T23:00:00Z"
+          "free_cancellation_until": "2027-01-13T23:00:00Z"
         }
       ],
       "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/257044924.jpg?k=230da3ffced37d96e5106bb842937f34072f90a45acf905683452ef23cbe451f&o=",
@@ -2347,10 +2352,10 @@
       "meal_plan": "Breakfast included",
       "charges_info": null,
       "price": {
-        "display": "€ 422",
-        "amount": 421.9985275015,
+        "display": "€ 384.21",
+        "amount": 384.2114943009,
         "currency": "EUR",
-        "rounded": "€ 422"
+        "rounded": "€ 384"
       },
       "price_before_discount": {
         "display": "",
@@ -2359,8 +2364,8 @@
         "rounded": null
       },
       "price_per_night": {
-        "display": "€ 211",
-        "amount": 210.99926375075,
+        "display": "€ 192.11",
+        "amount": 192.10574715045,
         "currency": "EUR",
         "rounded": null
       },
@@ -2390,13 +2395,13 @@
           "meal_plan": "Breakfast included",
           "price": {
             "display": null,
-            "amount": 421.9985275015,
+            "amount": 384.2114943009,
             "currency": "EUR",
             "rounded": null
           },
           "original_price": {
             "display": null,
-            "amount": 421.9985275015,
+            "amount": 384.2114943009,
             "currency": "EUR",
             "rounded": null
           },
@@ -2427,7 +2432,7 @@
       "public_transport_distance": "De Pijp station is within 450 yards",
       "beach_distance": null,
       "review_score": 8.9,
-      "review_count": 1885,
+      "review_count": 1886,
       "review_score_word": "Excellent",
       "star_rating": 4.0,
       "star_rating_symbol": "STARS",
@@ -2451,20 +2456,20 @@
       "meal_plan": "Breakfast included",
       "charges_info": null,
       "price": {
-        "display": "€ 405.82",
-        "amount": 405.8182,
+        "display": "€ 360.45",
+        "amount": 360.4463,
         "currency": "EUR",
-        "rounded": "€ 406"
+        "rounded": "€ 360"
       },
       "price_before_discount": {
-        "display": "€ 450.91",
-        "amount": 450.909090909091,
+        "display": "€ 400.50",
+        "amount": 400.495867768595,
         "currency": "EUR",
         "rounded": null
       },
       "price_per_night": {
-        "display": "€ 202.91",
-        "amount": 202.9091,
+        "display": "€ 180.22",
+        "amount": 180.22315,
         "currency": "EUR",
         "rounded": null
       },
@@ -2473,17 +2478,12 @@
         "unit_types": [],
         "beds": [
           {
-            "count": 2,
-            "type_id": 1,
-            "bed_type": null
-          },
-          {
             "count": 1,
-            "type_id": 2,
+            "type_id": 6,
             "bed_type": null
           }
         ],
-        "total_beds": 2,
+        "total_beds": 1,
         "bedrooms": 0,
         "bathrooms": 0,
         "kitchens": 0,
@@ -2493,23 +2493,23 @@
       },
       "blocks": [
         {
-          "room_id": 1062710,
+          "room_id": 1062722,
           "occupancy": 0,
           "meal_plan_id": 1,
           "meal_plan": "Breakfast included",
           "price": {
             "display": null,
-            "amount": 405.8182,
+            "amount": 360.4463,
             "currency": "EUR",
             "rounded": null
           },
           "original_price": {
             "display": null,
-            "amount": 405.8182,
+            "amount": 360.4463,
             "currency": "EUR",
             "rounded": null
           },
-          "free_cancellation_until": "2027-01-07T23:00:00Z"
+          "free_cancellation_until": "2027-01-08T23:00:00Z"
         }
       ],
       "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/563806316.jpg?k=b47453e2308df4c78976d8db2afced9fdd1a2c35a2163bedea4a6328843214bb&o=",
@@ -2559,20 +2559,20 @@
       "meal_plan": "Breakfast included",
       "charges_info": null,
       "price": {
-        "display": "€ 319.83",
-        "amount": 319.8347,
+        "display": "€ 304.96",
+        "amount": 304.9587,
         "currency": "EUR",
-        "rounded": "€ 320"
+        "rounded": "€ 305"
       },
       "price_before_discount": {
-        "display": "€ 355.37",
-        "amount": 355.371900826446,
+        "display": "€ 338.84",
+        "amount": 338.842975206612,
         "currency": "EUR",
         "rounded": null
       },
       "price_per_night": {
-        "display": "€ 159.92",
-        "amount": 159.91735,
+        "display": "€ 152.48",
+        "amount": 152.47935,
         "currency": "EUR",
         "rounded": null
       },
@@ -2607,17 +2607,17 @@
           "meal_plan": "Breakfast included",
           "price": {
             "display": null,
-            "amount": 319.8347,
+            "amount": 304.9587,
             "currency": "EUR",
             "rounded": null
           },
           "original_price": {
             "display": null,
-            "amount": 319.8347,
+            "amount": 304.9587,
             "currency": "EUR",
             "rounded": null
           },
-          "free_cancellation_until": "2027-01-13T23:00:00Z"
+          "free_cancellation_until": "2027-01-14T23:00:00Z"
         }
       ],
       "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/909293705.jpg?k=f5b6e2d07cfbbc12f1c95d355c902bfabc9e88e783084bf2a3fa1990973a6ae1&o=",

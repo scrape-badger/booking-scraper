@@ -351,7 +351,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/rooms.mjs) · [cURL](examples/curl/rooms.sh) · [Output sample](output-samples/rooms.json) (46 KB)
+[Node.js](examples/nodejs/rooms.mjs) · [cURL](examples/curl/rooms.sh) · [Output sample](output-samples/rooms.json) (41 KB)
 
 ### Get guest reviews
 
@@ -403,34 +403,34 @@ A real response from `GET /v1/booking/search`, trimmed to the first items of eac
 ```json
 {
   "query": "Rome",
-  "checkin": "2026-12-31",
-  "checkout": "2027-01-03",
+  "checkin": "2027-01-01",
+  "checkout": "2027-01-04",
   "currency": "EUR",
-  "total_results": 4758,
+  "total_results": 5853,
   "properties": [
     {
-      "property_id": 235422,
-      "name": "Residenza Gens Julia",
-      "slug": "residenza-gens-julia",
-      "url": "https://www.booking.com/hotel/it/residenza-gens-julia.html",
-      "accommodation_type_id": 208,
+      "property_id": 13835869,
+      "name": "Circle6 Rome Hotel",
+      "slug": "circle6-rome",
+      "url": "https://www.booking.com/hotel/it/circle6-rome.html",
+      "accommodation_type_id": 204,
       "description": null,
       "generated_title": null,
-      "address": "Via Florida 24",
-      "city": "Rome",
+      "address": "Via del Tritone, 68",
+      "city": "Roma",
       "country_code": "it",
-      "latitude": 41.8948417837535,
-      "longitude": 12.4767907708883,
+      "latitude": 41.9028498,
+      "longitude": 12.4852291,
       "ufi": -126693,
-      "display_location": "Pantheon, Rome",
-      "distance_to_centre": "0.3 miles from downtown",
+      "display_location": "Spagna, Rome",
+      "distance_to_centre": "0.5 miles from downtown",
       "distance_to_centre_metres": null,
       "is_centrally_located": true,
-      "public_transport_distance": null,
+      "public_transport_distance": "Barberini station is within 400 yards",
       "beach_distance": null,
-      "review_score": 9.8,
-      "review_count": 422,
-      "review_score_word": "Exceptional",
+      "review_score": 9.1,
+      "review_count": 466,
+      "review_score_word": "Wonderful",
       "star_rating": 4.0,
       "star_rating_symbol": "NONE",
       "is_preferred": true,
@@ -444,21 +444,21 @@ A real response from `GET /v1/booking/search`, trimmed to the first items of eac
       "sustainability_certifications": [],
       "badges": [],
       "wishlist_count": 0,
-      "free_cancellation": true,
-      "no_prepayment": true,
+      "free_cancellation": false,
+      "no_prepayment": false,
       "pets_allowed_free": false,
-      "meal_plan": "Breakfast included",
+      "meal_plan": null,
       "charges_info": null,
       "price": {
-        "display": "€ 736.36",
-        "amount": 736.3636,
+        "display": "€ 1,023.03",
+        "amount": 1023.0252874842,
         "currency": "EUR",
-        "rounded": "€ 736"
+        "rounded": "€ 1,023"
       },
       "price_before_discount": {
-        "display": "€ 818.18",
-        "amount": 818.181818181818,
-        "currency": "EUR",
+        "display": "",
+        "amount": 0.0,
+        "currency": "",
         "rounded": null
       },
   …
